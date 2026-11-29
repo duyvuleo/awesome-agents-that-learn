@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-228 unique works. Catalog updated: 2026-11-27; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+230 unique works. Catalog updated: 2026-11-30; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -14,6 +14,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-25 | **Skill Lift Audit**<br>[What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](https://arxiv.org/abs/2611.33943) | The authors pair trials by agent configuration and task, shuffle condition labels within cells and compare replay estimates with estimates using separate decision and… | Analysis / no retained update | preprint · full-text | [Notes](#skill-lift-audit) · [Code](https://github.com/rrrrr4788/skillsbench-lift-reanalysis) |
+| 2026-11-25 | **IRTIQA**<br>[IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](https://arxiv.org/abs/2611.34303) | IRTIQA freezes the English-evolved agents and changes the language of the task request across aligned English, translated Urdu and Urdu–English code-switched inputs.… | Model weights, Prompts / context, Tools, Memory | preprint · full-text | [Notes](#irtiqa) |
 | 2026-11-24 | **VISE**<br>[VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations](https://arxiv.org/abs/2611.32480) | VISE extracts tool capabilities, calling conditions and outputs from implementation code. It uses that evidence to edit specific instructions in a Markdown skill. The… | Skills | preprint · full-text | [Notes](#vise) |
 | 2026-11-24 | **RecurSciBench**<br>[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) | Four scientific agents retain changes in research memory, skills or harness code. The benchmark freezes each evolved state and its initial counterpart, then starts a… | Memory, Skills, Agent code | preprint · full-text | [Notes](#recurscibench) |
 | 2026-11-24 | **Leto**<br>[Leto: Utility-Centric Agent Memory](https://arxiv.org/abs/2611.33005) | Leto retains conversations, indexes their source spans by extracted facts, and builds a standing user profile and task state between requests. A weighted average of an… | Memory | preprint · full-text | [Notes](#leto) |
@@ -128,6 +129,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2026-08-04 | **GDPevo**<br>[GDPevo: Evaluating Agent Self-Evolution on Real Business Tasks](https://arxiv.org/abs/2608.03764) | Constructs synthetic enterprise workflows by splitting business rules across five training tasks and recombining them in five test tasks per group. Frozen-model agents… | Skills, Memory | preprint · full-text | [Notes](#gdpevo) · [Code](https://github.com/Prism-Shadow/GDPevo) |
 | 2026-07-31 | **AgentStream**<br>[AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?](https://arxiv.org/abs/2608.00155) | Carries prompts, memories, skills or a custom harness between tasks with frozen foundation-model weights. Isolated streams maintain separate state, Sequential carries it… | Memory, Skills, Prompts / context, Workflows | preprint · full-text | [Notes](#agentstream) · [Code](https://github.com/microsoft/Sico/tree/main/labs/AgentStream) |
 | 2026-07-14 | **Agent self-improvement survey**<br>[Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) | Models the agent as foundation-model parameters plus a persistent scaffold of prompts, memory, tools and control logic, distinct from ephemeral execution state. It… | Analysis / no retained update | preprint · full-text | [Notes](#modern-self-improvement-survey) · [Code](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) |
+| 2026-06-12 | **StreamMemBench**<br>[StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance](https://aclanthology.org/2026.findings-emnlp.992/) | Two different requests depend on the same earlier observation. The benchmark checks whether the system stored that observation, used it on the first request, used… | Memory | peer-reviewed · full-text | [Notes](#streammembench) · [Code](https://github.com/landian60/StreamMemBench) |
 | 2026-06-06 | **PACE**<br>[PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents](https://arxiv.org/abs/2606.08106) | Wraps prompt-edit acceptance in a paired sequential betting test. Discordant candidate/incumbent outcomes update an e-process; an edit persists only if wealth crosses… | Prompts / context | preprint · full-text | [Notes](#pace) |
 | 2026-06-04 | **Membrane**<br>[Membrane: A Self-Evolving Contrastive Safety Memory for LLM Agent Defense](https://arxiv.org/abs/2606.05743) | Uses fixed language models to maintain contrastive safety cells pairing unsafe conditions with nearby benign exemptions. A planner creates, revises or deletes cells… | Memory | peer-reviewed · full-text | [Notes](#membrane) · [Code](https://github.com/brightjade/membrane) |
 | 2026-05-31 | **Self-evolution gap**<br>[On the Generalization Gap in Self-Evolving Language Model Reasoning](https://arxiv.org/abs/2606.01075) | Uses one instruction-tuned model as both generator and verifier, collecting self-labeled preference pairs for full-parameter offline DPO. It compares thresholded voting… | Model weights | peer-reviewed · full-text | [Notes](#self-evolution-generalization-gap) |
@@ -265,6 +267,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** evaluation, skills. **Reviewed:** full-text · 2026-11-27.
 
 [Source 1](https://arxiv.org/abs/2611.33943) · [Source 2](https://arxiv.org/pdf/2611.33943v1) · [Source 3](https://github.com/rrrrr4788/skillsbench-lift-reanalysis)
+
+<a id="irtiqa"></a>
+
+## IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?
+
+**2026-11-25 · preprint · core · benchmark**
+
+[Primary source](https://arxiv.org/abs/2611.34303)
+
+**Mechanism.** IRTIQA freezes the English-evolved agents and changes the language of the task request across aligned English, translated Urdu and Urdu–English code-switched inputs. Executable goals, tool schemas and environment state are held fixed. Each agent is compared with its own base model, with an additional comparison on a shared Gemma backbone.
+
+**What changes:** Model weights, Prompts / context, Tools, Memory. **Persistence:** across-tasks. **Learning signal:** English self-play or experience-guided reinforcement learning updates weights in two systems. Autogenesis evaluates proposed changes to reusable prompts, tools and memory with fixed model weights.
+
+**Evaluation.** On 168 AppWorld tasks, AgentEvolver raised goal completion over its native Qwen-2.5 7B base from 2.38% to 35.71% in English, from 0% to 20.24% in translated Urdu and from 0.60% to 24.40% on code-switched requests. On the shared Gemma backbone, both RL recipes reduced DROP F1 in all three language conditions.
+
+**Boundary.** Gemma generated the Urdu variants and also served as the shared evaluation backbone. Human raters audited a sample. AppWorld used a single greedy run per task and condition. The language-gap changes are descriptive and one Urdu register limits generalization. End scores cannot locate the step at which a language mismatch caused a failure.
+
+**Code / data.** The authors describe a release. The reviewed v1 and public records did not establish a paper-specific repository, license or runnable setup.
+
+**Topics:** evaluation, model-training, workflows, applications. **Reviewed:** full-text · 2026-11-30.
+
+[Source 1](https://arxiv.org/abs/2611.34303) · [Source 2](https://arxiv.org/pdf/2611.34303v1)
 
 <a id="vise"></a>
 
@@ -2781,6 +2805,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** surveys, model-training, architecture, recursive-improvement. **Reviewed:** full-text · 2026-11-09.
 
 [Source 1](https://arxiv.org/abs/2607.13104) · [Source 2](https://arxiv.org/pdf/2607.13104v1) · [Source 3](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) · [Source 4](https://selfimproving-agent.github.io/)
+
+<a id="streammembench"></a>
+
+## StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance
+
+**2026-06-12 · peer-reviewed · Findings of EMNLP 2026 · core · benchmark**
+
+[Primary source](https://aclanthology.org/2026.findings-emnlp.992/)
+
+**Mechanism.** Two different requests depend on the same earlier observation. The benchmark checks whether the system stored that observation, used it on the first request, used feedback immediately and used the evidence on the second request. A paired comparison branches from the same memory state before saving the first exchange.
+
+**What changes:** Memory. **Persistence:** across-tasks. **Learning signal:** Chronological observations and dialogue supply evidence. After the first request, a simulated user confirms the answer or supplies missing evidence. The completed exchange can then be written to memory.
+
+**Evaluation.** The proceedings paper derives 7,760 anchors from seven days of observations of six participants. Across 160 paired trajectories (20 per system), writing the first exchange raised average follow-up success from 27.5% to 40.6%. Without that write, follow-up success already exceeded initial success by 4.4 percentage points.
+
+**Boundary.** The intervention writes the whole exchange, including the response and feedback, so their individual effects remain unresolved. The two tasks share an evidence anchor. This immediate follow-up and model-judged success leave longer retention and real-user benefit open. Systems retaining the raw text can achieve perfect storage fidelity with low initial evidence use.
+
+**Code / data.** [Official artifact](https://github.com/landian60/StreamMemBench) — The MIT-licensed Python 3.10+ scaffold documents 8,107 released evidence anchors. The proceedings paper reports 7,760. Third-party adapters need their upstream packages or services. EgoLife-derived data have separate terms.
+
+**Topics:** memory, evaluation, applications. **Reviewed:** full-text · 2026-11-30.
+
+[Source 1](https://aclanthology.org/2026.findings-emnlp.992/) · [Source 2](https://aclanthology.org/2026.findings-emnlp.992.pdf) · [Source 3](https://arxiv.org/abs/2606.14571) · [Source 4](https://github.com/landian60/StreamMemBench) · [Source 5](https://github.com/landian60/StreamMemBench/blob/b32965525da5f982599af9794954c616ddeb34ff/README.md) · [Source 6](https://github.com/landian60/StreamMemBench/blob/b32965525da5f982599af9794954c616ddeb34ff/LICENSE) · [Source 7](https://github.com/landian60/StreamMemBench/blob/b32965525da5f982599af9794954c616ddeb34ff/pyproject.toml)
 
 <a id="pace"></a>
 

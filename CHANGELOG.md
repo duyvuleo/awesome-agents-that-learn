@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-30 — Which gains survive a second test?
+
+- Published the [November 23–29 weekly issue](docs/weekly/2026-11-23.md) with four readings on repeated trials, skill selection, scientific transfer and multilingual evaluation.
+- Added IRTIQA and StreamMemBench, bringing the catalog to 230 works, including 23 benchmarks. The memory reading route now includes a paired test of saving an interaction.
+
 ## 2026-11-27 — Testing what a retained change improves
 
 - Added VISE, RecurSciBench and Skill Lift Audit, bringing the catalog to 228 works, including 21 benchmarks.

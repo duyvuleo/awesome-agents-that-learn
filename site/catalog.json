@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-11-27",
+    "updated": "2026-11-30",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -75,6 +75,43 @@
       "limitations": "At most three trials per condition limit power. Cells selected for apparent harm still averaged −9.9 points on held-out trials. Only 1,202 cells qualified for trial splitting, and earlier exploration informed the policy choices. The audit estimates policy value on two historical exports. Prospective agent behavior under revised instructions remains untested.",
       "review_depth": "full-text",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "irtiqa",
+      "title": "IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?",
+      "short_name": "IRTIQA",
+      "date": "2026-11-25",
+      "year": 2026,
+      "kind": "benchmark",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2611.34303",
+      "sources": [
+        "https://arxiv.org/abs/2611.34303",
+        "https://arxiv.org/pdf/2611.34303v1"
+      ],
+      "code_url": null,
+      "code_note": "The authors describe a release. The reviewed v1 and public records did not establish a paper-specific repository, license or runnable setup.",
+      "topics": [
+        "evaluation",
+        "model-training",
+        "workflows",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights",
+        "prompts",
+        "tools",
+        "memory"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "English self-play or experience-guided reinforcement learning updates weights in two systems. Autogenesis evaluates proposed changes to reusable prompts, tools and memory with fixed model weights.",
+      "mechanism": "IRTIQA freezes the English-evolved agents and changes the language of the task request across aligned English, translated Urdu and Urdu–English code-switched inputs. Executable goals, tool schemas and environment state are held fixed. Each agent is compared with its own base model, with an additional comparison on a shared Gemma backbone.",
+      "evaluation": "On 168 AppWorld tasks, AgentEvolver raised goal completion over its native Qwen-2.5 7B base from 2.38% to 35.71% in English, from 0% to 20.24% in translated Urdu and from 0.60% to 24.40% on code-switched requests. On the shared Gemma backbone, both RL recipes reduced DROP F1 in all three language conditions.",
+      "limitations": "Gemma generated the Urdu variants and also served as the shared evaluation backbone. Human raters audited a sample. AppWorld used a single greedy run per task and condition. The language-gap changes are descriptive and one Urdu register limits generalization. End scores cannot locate the step at which a language mismatch caused a failure.",
+      "review_depth": "full-text",
+      "checked": "2026-11-30"
     },
     {
       "id": "vise",
@@ -4323,6 +4360,44 @@
       "review_depth": "full-text",
       "checked": "2026-11-09",
       "short_name": "Agent self-improvement survey"
+    },
+    {
+      "id": "streammembench",
+      "title": "StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance",
+      "short_name": "StreamMemBench",
+      "date": "2026-06-12",
+      "year": 2026,
+      "kind": "benchmark",
+      "status": "peer-reviewed",
+      "venue": "Findings of EMNLP 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.992/",
+      "sources": [
+        "https://aclanthology.org/2026.findings-emnlp.992/",
+        "https://aclanthology.org/2026.findings-emnlp.992.pdf",
+        "https://arxiv.org/abs/2606.14571",
+        "https://github.com/landian60/StreamMemBench",
+        "https://github.com/landian60/StreamMemBench/blob/b32965525da5f982599af9794954c616ddeb34ff/README.md",
+        "https://github.com/landian60/StreamMemBench/blob/b32965525da5f982599af9794954c616ddeb34ff/LICENSE",
+        "https://github.com/landian60/StreamMemBench/blob/b32965525da5f982599af9794954c616ddeb34ff/pyproject.toml"
+      ],
+      "code_url": "https://github.com/landian60/StreamMemBench",
+      "code_note": "The MIT-licensed Python 3.10+ scaffold documents 8,107 released evidence anchors. The proceedings paper reports 7,760. Third-party adapters need their upstream packages or services. EgoLife-derived data have separate terms.",
+      "topics": [
+        "memory",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "memory"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Chronological observations and dialogue supply evidence. After the first request, a simulated user confirms the answer or supplies missing evidence. The completed exchange can then be written to memory.",
+      "mechanism": "Two different requests depend on the same earlier observation. The benchmark checks whether the system stored that observation, used it on the first request, used feedback immediately and used the evidence on the second request. A paired comparison branches from the same memory state before saving the first exchange.",
+      "evaluation": "The proceedings paper derives 7,760 anchors from seven days of observations of six participants. Across 160 paired trajectories (20 per system), writing the first exchange raised average follow-up success from 27.5% to 40.6%. Without that write, follow-up success already exceeded initial success by 4.4 percentage points.",
+      "limitations": "The intervention writes the whole exchange, including the response and feedback, so their individual effects remain unresolved. The two tasks share an evidence anchor. This immediate follow-up and model-judged success leave longer retention and real-user benefit open. Systems retaining the raw text can achieve perfect storage fidelity with low initial evidence use.",
+      "review_depth": "full-text",
+      "checked": "2026-11-30"
     },
     {
       "id": "pace",
@@ -9669,6 +9744,10 @@
         {
           "paper": "leto",
           "why": "Compare an item’s feedback-based priority with the observed benefit of serving memory. Track which earlier messages can reach the agent through the fact index."
+        },
+        {
+          "paper": "streammembench",
+          "why": "Compare two follow-up answers from the same memory checkpoint. How much does saving the preceding exchange add beyond the observations already stored?"
         },
         {
           "paper": "rag-in-a-trenchcoat",

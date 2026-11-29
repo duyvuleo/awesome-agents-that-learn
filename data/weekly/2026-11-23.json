@@ -1,0 +1,161 @@
+{
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "published_on": "2026-11-30",
+  "title": "Which gains survive a second test?",
+  "takeaway": "A revised skill can succeed more reliably on familiar tasks while gains shrink on fresh trials, unseen scientific tasks or requests in another language.",
+  "introduction": "A better average leaves a practical question for the next user. Will the change help on their task? This week’s four papers change one part of that question at a time. They rerun a finished skill, reserve trials to score a selection decision, move a scientific agent to unseen task families, and ask an English-trained agent to work in Urdu. Read together, the results show why a report of improvement needs to say exactly what was held out.",
+  "picks": [
+    {
+      "paper_id": "vise",
+      "why_now": "The new preprint asks whether revising a skill lets it reach more tasks or succeed more often on tasks already within reach.",
+      "problem": "Instructions may describe a helper incorrectly even when its implementation contains the information needed to use it.",
+      "mechanism": "VISE combines source-backed tool descriptions with an ungraded trace to edit the skill instructions, then freezes them.",
+      "evidence": "In the authors’ 60-task TraceEvo comparison, mean success rose from 49.45% to 57.78%. Each condition solved 46 tasks at least once in three executions.",
+      "limitation": "The headline comparison gives VISE another refinement stage and uses complete scores on 177 or 179 of 183 tasks. A paper-specific software release could not be verified.",
+      "citation": {
+        "title": "VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations",
+        "short_name": "VISE",
+        "date": "2026-11-24",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2611.32480",
+        "review_depth": "full-text",
+        "checked": "2026-11-27",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2611.32480v1",
+            "version": "arXiv v1",
+            "sections": "Sections 4–6, Tables 2–3 and Appendices A–C on variants, component comparisons and execution coverage."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-11-24",
+        "occurred_at": "2026-11-24T12:08:40Z",
+        "source": "https://arxiv.org/abs/2611.32480"
+      },
+      "connections": [
+        {
+          "paper_id": "skillopt",
+          "short_name": "SkillOpt",
+          "why": "Compare verifier-guided skill edits with edits grounded in what helper scripts can do."
+        }
+      ]
+    },
+    {
+      "paper_id": "skill-lift-audit",
+      "why_now": "This reanalysis gives readers a direct check on whether a rule for loading skills adds value.",
+      "problem": "Reusing a noisy baseline trial to choose a skill and credit the fallback can reward a policy even after skill labels have been shuffled.",
+      "mechanism": "The authors pair trials by configuration and task, then reserve different trials for scoring the decision.",
+      "evidence": "The cutoff policy gained 2.92 percentage points over always loading the skill on replay. Its held-out gain was 0.12 points, with a 95% interval from −0.67 to +0.93.",
+      "limitation": "Only 1,202 paired cells had enough trials for this check, and earlier exploration informed the policies. The authors provide an MIT-licensed analysis artifact.",
+      "citation": {
+        "title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
+        "short_name": "Skill Lift Audit",
+        "date": "2026-11-25",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2611.33943",
+        "review_depth": "full-text",
+        "checked": "2026-11-27",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2611.33943v1",
+            "version": "arXiv v1",
+            "sections": "Sections IV–IX and Table V on selection, shuffled labels, held-out trials and limitations."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-11-25",
+        "occurred_at": "2026-11-25T08:02:04Z",
+        "source": "https://arxiv.org/abs/2611.33943"
+      },
+      "connections": [
+        {
+          "paper_id": "phantom-gains",
+          "short_name": "Phantom Gains",
+          "why": "Compare how noisy selection affects a skill-loading decision and the apparent value of an optimizer."
+        }
+      ]
+    },
+    {
+      "paper_id": "recurscibench",
+      "why_now": "This new benchmark reports what individual scientific tasks lose when an evolved agent’s average improves.",
+      "problem": "A research strategy that works on one dataset can impose a poor modeling choice on another.",
+      "mechanism": "Four agents evolve on source tasks. The authors test fresh copies of each initial and evolved state on held-out scientific modeling tasks.",
+      "evidence": "Half of 24 evolved states declined overall. EvoScientist improved its mean task-relative score by 1.42% after evolving on modeling tasks, yet lost on 11 of 20 test tasks.",
+      "limitation": "The systems receive different source feedback and budgets. Repeating test executions leaves uncertainty about independent evolution runs. The named platform did not establish a runnable release.",
+      "citation": {
+        "title": "RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research",
+        "short_name": "RecurSciBench",
+        "date": "2026-11-24",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2611.32508",
+        "review_depth": "full-text",
+        "checked": "2026-11-27",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2611.32508v1",
+            "version": "arXiv v1",
+            "sections": "Sections 3–5, Tables 1–3 and Appendix A on held-out task families and score uncertainty."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-11-24",
+        "occurred_at": "2026-11-24T12:38:22Z",
+        "source": "https://arxiv.org/abs/2611.32508"
+      },
+      "connections": [
+        {
+          "paper_id": "hyperagents",
+          "short_name": "Hyperagents",
+          "why": "Trace which systems can change their improvement procedure and which retain a memory or harness update."
+        }
+      ]
+    },
+    {
+      "paper_id": "irtiqa",
+      "why_now": "The new preprint tests a kind of transfer that English-only evaluations miss.",
+      "problem": "An agent can become better at using tools and still leave users who ask in Urdu at a disadvantage.",
+      "mechanism": "IRTIQA holds executable goals fixed and varies the language of the request. Two frameworks update model weights in English. A third revises reusable resources with fixed weights.",
+      "evidence": "On AppWorld, the authors report that native AgentEvolver moved from 0% to 20.24% completion in translated Urdu and from 2.38% to 35.71% in English.",
+      "limitation": "The shared Gemma backbone also generated the Urdu variants. AppWorld used one greedy run per task. A primary proceedings record and a paper-specific code release could not be verified.",
+      "citation": {
+        "title": "IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?",
+        "short_name": "IRTIQA",
+        "date": "2026-11-25",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2611.34303",
+        "review_depth": "full-text",
+        "checked": "2026-11-30",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2611.34303v1",
+            "version": "arXiv v1",
+            "sections": "Sections 3–5, Tables 2 and 5, limitations and Appendices A–D on alignment, paired subsets, settings and task difficulty."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-11-25",
+        "occurred_at": "2026-11-25T12:56:41Z",
+        "source": "https://arxiv.org/abs/2611.34303"
+      },
+      "connections": [
+        {
+          "paper_id": "self-evolving-survey",
+          "short_name": "What/when/how survey",
+          "why": "Use the survey’s distinction between adaptation and generalization to ask whether English training narrows a language gap already present in the base model."
+        }
+      ]
+    }
+  ],
+  "older_paper": null,
+  "study_question": "If you could afford one more independent test of a promising agent update, would you repeat its training, resample execution trials, or change the task family or language? Which uncertainty would your choice leave unresolved?",
+  "corrections": []
+}

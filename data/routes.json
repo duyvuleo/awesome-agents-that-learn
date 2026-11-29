@@ -61,6 +61,10 @@
         "why": "Compare an item’s feedback-based priority with the observed benefit of serving memory. Track which earlier messages can reach the agent through the fact index."
       },
       {
+        "paper": "streammembench",
+        "why": "Compare two follow-up answers from the same memory checkpoint. How much does saving the preceding exchange add beyond the observations already stored?"
+      },
+      {
         "paper": "rag-in-a-trenchcoat",
         "why": "Separate competitive recall from applying stored rules; inspect stateless controls, partial-constraint denominators and multi-turn protocol consistency."
       },
