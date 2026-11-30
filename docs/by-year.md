@@ -5,6 +5,7 @@
 ## 2026
 - 2026-11-25 — [What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](papers.md#skill-lift-audit)
 - 2026-11-25 — [IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](papers.md#irtiqa)
+- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness)
 - 2026-11-24 — [VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations](papers.md#vise)
 - 2026-11-24 — [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](papers.md#recurscibench)
 - 2026-11-24 — [Leto: Utility-Centric Agent Memory](papers.md#leto)
@@ -121,6 +122,7 @@
 - 2026-07-14 — [Self-Improvements in Modern Agentic Systems: A Survey](papers.md#modern-self-improvement-survey)
 - 2026-06-12 — [StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance](papers.md#streammembench)
 - 2026-06-06 — [PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents](papers.md#pace)
+- 2026-06-04 — [RECAP: Regression Evaluation for Continual Adaptation of Prompts](papers.md#recap)
 - 2026-06-04 — [Membrane: A Self-Evolving Contrastive Safety Memory for LLM Agent Defense](papers.md#membrane)
 - 2026-05-31 — [On the Generalization Gap in Self-Evolving Language Model Reasoning](papers.md#self-evolution-generalization-gap)
 - 2026-05-26 — [PEAM: Parametric Embodied Agent Memory for Continual Skill Learning via Internalization of Experience in Minecraft](papers.md#peam)

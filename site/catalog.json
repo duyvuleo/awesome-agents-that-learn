@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -112,6 +112,48 @@
       "limitations": "Gemma generated the Urdu variants and also served as the shared evaluation backbone. Human raters audited a sample. AppWorld used a single greedy run per task and condition. The language-gap changes are descriptive and one Urdu register limits generalization. End scores cannot locate the step at which a language mismatch caused a failure.",
       "review_depth": "full-text",
       "checked": "2026-11-30"
+    },
+    {
+      "id": "home-memory-harness",
+      "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+      "short_name": "HoMe",
+      "date": "2026-11-25",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2611.34624",
+      "sources": [
+        "https://arxiv.org/abs/2611.34624",
+        "https://arxiv.org/pdf/2611.34624v1",
+        "https://github.com/agentscope-ai/ReMe",
+        "https://reme.agentscope.io/en/plugins/home",
+        "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/README.md",
+        "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/LICENSE",
+        "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/pyproject.toml",
+        "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/benchmark/longmemeval/config_home.yaml"
+      ],
+      "code_url": "https://github.com/agentscope-ai/ReMe",
+      "code_note": "The authors identify HoMe as a ReMe plugin. The inspected Apache-2.0 repository specifies Python 3.11+, a benchmark configuration and model endpoints. The plugin guide describes Linux sandbox requirements. The inspected checkout was not established as the one used in the paper.",
+      "topics": [
+        "memory",
+        "workflows",
+        "architecture",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "agent-code",
+        "prompts",
+        "workflows"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Training-case answer grades, token use and execution traces inform diagnoses of memory construction, retrieval and answering. Candidate revisions and their evaluation history persist during search.",
+      "mechanism": "An external optimizer edits a memory harness within a fixed ReMe runtime. It can change how notes are written, indexed and queried. The manager prioritizes difficult training cases and can reuse stored memory when a revision preserves the construction logic. The selected harness is evaluated on held-out histories.",
+      "evaluation": "Compared with the starting ReMe harness, the authors report a BEAM-1M score of 0.704 versus 0.650, with 60.4K versus 101.8K query-stage tokens. On LongMemEval-S the score rose from 0.888 to 0.916, but the reported 95% interval on the difference includes zero. A harness selected on LongMemEval-S used fewer tokens on BEAM-1M while scoring below the starting harness (0.639 versus 0.650).",
+      "limitations": "The search starts from a benchmark-tuned harness and uses a model judge. Different candidates see different training subsets. The reported token savings per query exclude search and memory construction. BEAM-1M has 35 histories with 20 questions each, so query-level uncertainty does not quantify variability across new histories or independent searches.",
+      "review_depth": "full-text",
+      "checked": "2026-12-01"
     },
     {
       "id": "vise",
@@ -4433,6 +4475,40 @@
       "short_name": "PACE"
     },
     {
+      "id": "recap",
+      "title": "RECAP: Regression Evaluation for Continual Adaptation of Prompts",
+      "short_name": "RECAP",
+      "date": "2026-06-04",
+      "year": 2026,
+      "kind": "benchmark",
+      "status": "peer-reviewed",
+      "venue": "EMNLP 2026",
+      "url": "https://aclanthology.org/2026.emnlp-main.1684/",
+      "sources": [
+        "https://aclanthology.org/2026.emnlp-main.1684/",
+        "https://aclanthology.org/2026.emnlp-main.1684.pdf",
+        "https://arxiv.org/abs/2606.06698"
+      ],
+      "code_url": null,
+      "code_note": "The proceedings paper supplies the protocol, constraint schedules, judge instructions and hyperparameters. A paper-specific executable release and its license could not be verified.",
+      "topics": [
+        "prompts",
+        "continual-learning",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "prompts"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "A stream of added, edited or deleted constraints drives prompt updates. Optimizers may generate and judge synthetic trials. Held-out requests and their grades are hidden during adaptation.",
+      "mechanism": "Methods retain demonstrations, instructions or a playbook across updates to a frozen model. A baseline supplies the current constraints at serving time. Evaluators also score superseded requirements after generation to detect stale behavior.",
+      "evaluation": "Across five backbones and three schedules, none of five adaptation methods improved mean constraint satisfaction over supplying the active constraints directly. Dynamic Cheatsheet was closest (−0.006 on a 0–1 scale, 95% interval −0.017 to +0.004). On GPT-OSS-120B, giving ACE all constraint values during adaptation raised satisfaction from 0.454 to 0.614 versus 0.630 for the baseline.",
+      "limitations": "The standard adaptation interface shows the current change and active type names, limiting access to earlier values. The aggregate covers 15 backbone–schedule combinations. Thirteen of 21 constraint types use a model judge. The full-information ablation covers one method and one backbone, and the tasks concern general instruction following.",
+      "review_depth": "full-text",
+      "checked": "2026-12-01"
+    },
+    {
       "id": "membrane",
       "title": "Membrane: A Self-Evolving Contrastive Safety Memory for LLM Agent Defense",
       "date": "2026-06-04",
@@ -5055,15 +5131,16 @@
       "date": "2026-03-19",
       "year": 2026,
       "kind": "paper",
-      "status": "preprint",
-      "venue": "",
+      "status": "peer-reviewed",
+      "venue": "NeurIPS 2026 (poster)",
       "url": "https://arxiv.org/abs/2603.19461",
       "sources": [
         "https://arxiv.org/abs/2603.19461",
         "https://arxiv.org/html/2603.19461v1",
         "https://arxiv.org/pdf/2603.19461v2",
         "https://github.com/facebookresearch/Hyperagents",
-        "https://github.com/facebookresearch/Hyperagents/blob/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/analysis_utils.py"
+        "https://github.com/facebookresearch/Hyperagents/blob/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/analysis_utils.py",
+        "https://neurips.cc/virtual/2026/poster/153670"
       ],
       "code_url": "https://github.com/facebookresearch/Hyperagents",
       "code_note": "Official README and analysis code at 59a68f672dfb92c74aeb7e61535d776fb36e172d inspected on 2026-11-09. The current statistical helper uses one-sided tests; its identity with the paper-run version was not established. No research code, model calls, simulator or benchmarks were executed.",
@@ -5583,13 +5660,14 @@
       "date": "2026-01-06",
       "year": 2026,
       "kind": "paper",
-      "status": "preprint",
-      "venue": "",
+      "status": "peer-reviewed",
+      "venue": "NeurIPS 2026 (poster)",
       "url": "https://arxiv.org/abs/2601.03192",
       "sources": [
         "https://arxiv.org/abs/2601.03192",
         "https://github.com/MemTensor/MemRL",
-        "https://arxiv.org/pdf/2601.03192v2"
+        "https://arxiv.org/pdf/2601.03192v2",
+        "https://neurips.cc/virtual/2026/poster/154245"
       ],
       "code_url": "https://github.com/MemTensor/MemRL",
       "code_note": "Official repository linked and its public page inspected; not executed.",
@@ -9746,6 +9824,10 @@
           "why": "Compare an item’s feedback-based priority with the observed benefit of serving memory. Track which earlier messages can reach the agent through the fact index."
         },
         {
+          "paper": "home-memory-harness",
+          "why": "Compare changes to the memory harness with changes to individual memories. Count search cost separately from the tokens saved on later queries."
+        },
+        {
           "paper": "streammembench",
           "why": "Compare two follow-up answers from the same memory checkpoint. How much does saving the preceding exchange add beyond the observations already stored?"
         },
@@ -9832,6 +9914,10 @@
         {
           "paper": "ace",
           "why": "Contrast whole-prompt replacement with incremental context updates."
+        },
+        {
+          "paper": "recap",
+          "why": "Compare a growing playbook with supplying the active constraints directly. Check how much the optimizer knows about earlier edits."
         },
         {
           "paper": "skillplumber",

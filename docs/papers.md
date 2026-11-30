@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-230 unique works. Catalog updated: 2026-11-30; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+232 unique works. Catalog updated: 2026-12-01; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -15,6 +15,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-25 | **Skill Lift Audit**<br>[What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](https://arxiv.org/abs/2611.33943) | The authors pair trials by agent configuration and task, shuffle condition labels within cells and compare replay estimates with estimates using separate decision and… | Analysis / no retained update | preprint · full-text | [Notes](#skill-lift-audit) · [Code](https://github.com/rrrrr4788/skillsbench-lift-reanalysis) |
 | 2026-11-25 | **IRTIQA**<br>[IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](https://arxiv.org/abs/2611.34303) | IRTIQA freezes the English-evolved agents and changes the language of the task request across aligned English, translated Urdu and Urdu–English code-switched inputs.… | Model weights, Prompts / context, Tools, Memory | preprint · full-text | [Notes](#irtiqa) |
+| 2026-11-25 | **HoMe**<br>[HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](https://arxiv.org/abs/2611.34624) | An external optimizer edits a memory harness within a fixed ReMe runtime. It can change how notes are written, indexed and queried. The manager prioritizes difficult… | Agent code, Prompts / context, Workflows | preprint · full-text | [Notes](#home-memory-harness) · [Code](https://github.com/agentscope-ai/ReMe) |
 | 2026-11-24 | **VISE**<br>[VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations](https://arxiv.org/abs/2611.32480) | VISE extracts tool capabilities, calling conditions and outputs from implementation code. It uses that evidence to edit specific instructions in a Markdown skill. The… | Skills | preprint · full-text | [Notes](#vise) |
 | 2026-11-24 | **RecurSciBench**<br>[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) | Four scientific agents retain changes in research memory, skills or harness code. The benchmark freezes each evolved state and its initial counterpart, then starts a… | Memory, Skills, Agent code | preprint · full-text | [Notes](#recurscibench) |
 | 2026-11-24 | **Leto**<br>[Leto: Utility-Centric Agent Memory](https://arxiv.org/abs/2611.33005) | Leto retains conversations, indexes their source spans by extracted facts, and builds a standing user profile and task state between requests. A weighted average of an… | Memory | preprint · full-text | [Notes](#leto) |
@@ -131,6 +132,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2026-07-14 | **Agent self-improvement survey**<br>[Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) | Models the agent as foundation-model parameters plus a persistent scaffold of prompts, memory, tools and control logic, distinct from ephemeral execution state. It… | Analysis / no retained update | preprint · full-text | [Notes](#modern-self-improvement-survey) · [Code](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents) |
 | 2026-06-12 | **StreamMemBench**<br>[StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance](https://aclanthology.org/2026.findings-emnlp.992/) | Two different requests depend on the same earlier observation. The benchmark checks whether the system stored that observation, used it on the first request, used… | Memory | peer-reviewed · full-text | [Notes](#streammembench) · [Code](https://github.com/landian60/StreamMemBench) |
 | 2026-06-06 | **PACE**<br>[PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents](https://arxiv.org/abs/2606.08106) | Wraps prompt-edit acceptance in a paired sequential betting test. Discordant candidate/incumbent outcomes update an e-process; an edit persists only if wealth crosses… | Prompts / context | preprint · full-text | [Notes](#pace) |
+| 2026-06-04 | **RECAP**<br>[RECAP: Regression Evaluation for Continual Adaptation of Prompts](https://aclanthology.org/2026.emnlp-main.1684/) | Methods retain demonstrations, instructions or a playbook across updates to a frozen model. A baseline supplies the current constraints at serving time. Evaluators also… | Prompts / context | peer-reviewed · full-text | [Notes](#recap) |
 | 2026-06-04 | **Membrane**<br>[Membrane: A Self-Evolving Contrastive Safety Memory for LLM Agent Defense](https://arxiv.org/abs/2606.05743) | Uses fixed language models to maintain contrastive safety cells pairing unsafe conditions with nearby benign exemptions. A planner creates, revises or deletes cells… | Memory | peer-reviewed · full-text | [Notes](#membrane) · [Code](https://github.com/brightjade/membrane) |
 | 2026-05-31 | **Self-evolution gap**<br>[On the Generalization Gap in Self-Evolving Language Model Reasoning](https://arxiv.org/abs/2606.01075) | Uses one instruction-tuned model as both generator and verifier, collecting self-labeled preference pairs for full-parameter offline DPO. It compares thresholded voting… | Model weights | peer-reviewed · full-text | [Notes](#self-evolution-generalization-gap) |
 | 2026-05-26 | **PEAM**<br>[PEAM: Parametric Embodied Agent Memory for Continual Skill Learning via Internalization of Experience in Minecraft](https://aclanthology.org/2026.findings-emnlp.1326/) | Uses a slow GPT-4o agent to acquire and verify executable Minecraft programs, then consolidates selected successes and matched failure–correction pairs into… | Memory, Model weights | peer-reviewed · full-text | [Notes](#peam) |
@@ -147,7 +149,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2026-03-31 | **APEX-EM**<br>[APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay](https://arxiv.org/abs/2603.29093) | Stores structured procedural traces, failures and repairs in a typed graph. A fixed workflow combines semantic, operation-sequence and graph retrieval, uses retrieved… | Memory | peer-reviewed · full-text | [Notes](#apex-em) |
 | 2026-03-30 | **Meta-Harness**<br>[Meta-Harness: End-to-End Optimization of Model Harnesses](https://arxiv.org/abs/2603.28052) | The proposer writes reusable Python harnesses that change context construction, memory retrieval and tool-loop behavior around frozen models. An interface gate and fixed… | Agent code, Prompts / context, Workflows | peer-reviewed · full-text | [Notes](#meta-harness) · [Code](https://github.com/stanford-iris-lab/meta-harness) |
 | 2026-03-23 | **Workflow optimization survey**<br>[From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents](https://arxiv.org/abs/2603.22386) | Represents workflows as agentic computation graphs while distinguishing reusable templates, per-run realized graphs and execution traces. Six families span offline… | Analysis / no retained update | peer-reviewed · full-text | [Notes](#workflow-optimization-survey) |
-| 2026-03-19 | **Hyperagents**<br>[Hyperagents](https://arxiv.org/abs/2603.19461) | An editable Python program contains both the task agent and the meta agent that modifies it. Prompts, tools, parsing, memory and modification logic can persist across… | Agent code, Workflows, Memory | preprint · full-text | [Notes](#hyperagents) · [Code](https://github.com/facebookresearch/Hyperagents) |
+| 2026-03-19 | **Hyperagents**<br>[Hyperagents](https://arxiv.org/abs/2603.19461) | An editable Python program contains both the task agent and the meta agent that modifies it. Prompts, tools, parsing, memory and modification logic can persist across… | Agent code, Workflows, Memory | peer-reviewed · full-text | [Notes](#hyperagents) · [Code](https://github.com/facebookresearch/Hyperagents) |
 | 2026-03-18 | **ExpRAG**<br>[Retrieval-Augmented LLM Agents: Learning to Learn from Experience](https://arxiv.org/abs/2603.18272) | Supervises LoRA agents on successful easy-task trajectories while also inserting retrieved full episodes into the training context. A frozen embedding retriever reads a… | Model weights | peer-reviewed · full-text | [Notes](#exprag) |
 | 2026-03-01 | **AutoSkill**<br>[AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution](https://arxiv.org/abs/2603.01145) | Uses fixed prompted modules to rewrite queries, retrieve instruction skills with hybrid dense/lexical search, and update a persistent versioned skill bank. A… | Skills, Memory, Prompts / context | preprint · full-text | [Notes](#autoskill) · [Code](https://github.com/ECNU-ICALK/AutoSkill) |
 | 2026-02-26 | **EvoX**<br>[EvoX: Meta-Evolution for Automated Discovery](https://arxiv.org/abs/2602.23413) | Co-evolves candidate solutions and executable search strategies within each optimization problem. A strategy chooses parents, variation operators and inspiration… | Agent code, Prompts / context | peer-reviewed · full-text | [Notes](#evox) · [Code](https://github.com/skydiscover-ai/skydiscover) |
@@ -161,7 +163,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2026-01-29 | **MCE**<br>[Meta Context Engineering via Agentic Skill Evolution](https://arxiv.org/abs/2601.21557) | A meta agent revises context-engineering skills, and a base agent executes them to build context files and retrieval code. A fixed history-informed evolutionary loop… | Prompts / context, Skills, Agent code | peer-reviewed · full-text | [Notes](#meta-context-engineering) · [Code](https://github.com/metaevo-ai/meta-context-engineering) |
 | 2026-01-11 | **Dr. Zero**<br>[Dr. Zero: Self-Evolving Search Agents without Training Data](https://arxiv.org/abs/2601.07055) | Alternately trains a search-enabled question proposer and solver. Hop-grouped relative policy optimization normalizes proposer rewards across structurally similar… | Model weights | peer-reviewed · full-text | [Notes](#dr-zero) · [Code](https://github.com/facebookresearch/drzero) |
 | 2026-01-08 | **AgentDevel**<br>[AgentDevel: Reframing Self-Evolving LLM Agents as Release Engineering](https://arxiv.org/abs/2601.04620) | A fixed development engine generates diagnostic scripts and one prompt/code/tool-wrapper release candidate per iteration. A configurable regression gate retains accepted… | Agent code, Workflows | preprint · full-text | [Notes](#agentdevel) |
-| 2026-01-06 | **MemRL**<br>[MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory](https://arxiv.org/abs/2601.03192) | Keeps model weights fixed and stores intent, experience and utility triplets. Similarity filtering precedes utility-weighted ranking; a constant-step moving average… | Memory | preprint · full-text | [Notes](#memrl) · [Code](https://github.com/MemTensor/MemRL) |
+| 2026-01-06 | **MemRL**<br>[MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory](https://arxiv.org/abs/2601.03192) | Keeps model weights fixed and stores intent, experience and utility triplets. Similarity filtering precedes utility-weighted ranking; a constant-step moving average… | Memory | peer-reviewed · full-text | [Notes](#memrl) · [Code](https://github.com/MemTensor/MemRL) |
 | 2026-01-05 | **AgeMem**<br>[Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](https://arxiv.org/abs/2601.01885) | Uses RL to train a language-model policy over six fixed long- and short-term memory operations. A three-stage curriculum creates memories, distracts the agent after… | Model weights, Memory, Prompts / context | peer-reviewed · full-text | [Notes](#agemem) · [Code](https://github.com/y1y5/AgeMem) |
 | 2026 | **SkillRubricsRL**<br>[SkillRubricsRL: Evolving Skill-Grounded Agents with Rubric-Guided Reinforcement Learning](https://aclanthology.org/2026.findings-emnlp.471/) | Pairs skills with applicability-aware rubrics. Trajectory fulfillment contributes to policy reward, while skill-perturbation outcome differences update retrieval weights… | Model weights, Skills, Memory | peer-reviewed · full-text | [Notes](#skillrubricsrl) · [Code](https://github.com/gminiheimdallr-a11y/SkillRubricsRL) |
 | 2026 | **PerMemSafe**<br>[PerMemSafe: Benchmarking Implicit Personalized Safety of Long Horizon Self-Evolving Agents](https://aclanthology.org/2026.findings-acl.320/) | Benchmarks retrieval and response reasoning about implicit user risks, separating current-risk perception from tracking a previously resolved risk. Its SentinelMem… | Memory | peer-reviewed · full-text | [Notes](#permemsafe) · [Code](https://github.com/Greysahy/permemsafe) |
@@ -289,6 +291,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** evaluation, model-training, workflows, applications. **Reviewed:** full-text · 2026-11-30.
 
 [Source 1](https://arxiv.org/abs/2611.34303) · [Source 2](https://arxiv.org/pdf/2611.34303v1)
+
+<a id="home-memory-harness"></a>
+
+## HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants
+
+**2026-11-25 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2611.34624)
+
+**Mechanism.** An external optimizer edits a memory harness within a fixed ReMe runtime. It can change how notes are written, indexed and queried. The manager prioritizes difficult training cases and can reuse stored memory when a revision preserves the construction logic. The selected harness is evaluated on held-out histories.
+
+**What changes:** Agent code, Prompts / context, Workflows. **Persistence:** across-tasks. **Learning signal:** Training-case answer grades, token use and execution traces inform diagnoses of memory construction, retrieval and answering. Candidate revisions and their evaluation history persist during search.
+
+**Evaluation.** Compared with the starting ReMe harness, the authors report a BEAM-1M score of 0.704 versus 0.650, with 60.4K versus 101.8K query-stage tokens. On LongMemEval-S the score rose from 0.888 to 0.916, but the reported 95% interval on the difference includes zero. A harness selected on LongMemEval-S used fewer tokens on BEAM-1M while scoring below the starting harness (0.639 versus 0.650).
+
+**Boundary.** The search starts from a benchmark-tuned harness and uses a model judge. Different candidates see different training subsets. The reported token savings per query exclude search and memory construction. BEAM-1M has 35 histories with 20 questions each, so query-level uncertainty does not quantify variability across new histories or independent searches.
+
+**Code / data.** [Official artifact](https://github.com/agentscope-ai/ReMe) — The authors identify HoMe as a ReMe plugin. The inspected Apache-2.0 repository specifies Python 3.11+, a benchmark configuration and model endpoints. The plugin guide describes Linux sandbox requirements. The inspected checkout was not established as the one used in the paper.
+
+**Topics:** memory, workflows, architecture, evaluation. **Reviewed:** full-text · 2026-12-01.
+
+[Source 1](https://arxiv.org/abs/2611.34624) · [Source 2](https://arxiv.org/pdf/2611.34624v1) · [Source 3](https://github.com/agentscope-ai/ReMe) · [Source 4](https://reme.agentscope.io/en/plugins/home) · [Source 5](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/README.md) · [Source 6](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/LICENSE) · [Source 7](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/pyproject.toml) · [Source 8](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/benchmark/longmemeval/config_home.yaml)
 
 <a id="vise"></a>
 
@@ -2850,6 +2874,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 [Source 1](https://arxiv.org/abs/2606.08106) · [Source 2](https://arxiv.org/html/2606.08106v1) · [Source 3](https://arxiv.org/pdf/2606.08106v1)
 
+<a id="recap"></a>
+
+## RECAP: Regression Evaluation for Continual Adaptation of Prompts
+
+**2026-06-04 · peer-reviewed · EMNLP 2026 · core · benchmark**
+
+[Primary source](https://aclanthology.org/2026.emnlp-main.1684/)
+
+**Mechanism.** Methods retain demonstrations, instructions or a playbook across updates to a frozen model. A baseline supplies the current constraints at serving time. Evaluators also score superseded requirements after generation to detect stale behavior.
+
+**What changes:** Prompts / context. **Persistence:** across-tasks. **Learning signal:** A stream of added, edited or deleted constraints drives prompt updates. Optimizers may generate and judge synthetic trials. Held-out requests and their grades are hidden during adaptation.
+
+**Evaluation.** Across five backbones and three schedules, none of five adaptation methods improved mean constraint satisfaction over supplying the active constraints directly. Dynamic Cheatsheet was closest (−0.006 on a 0–1 scale, 95% interval −0.017 to +0.004). On GPT-OSS-120B, giving ACE all constraint values during adaptation raised satisfaction from 0.454 to 0.614 versus 0.630 for the baseline.
+
+**Boundary.** The standard adaptation interface shows the current change and active type names, limiting access to earlier values. The aggregate covers 15 backbone–schedule combinations. Thirteen of 21 constraint types use a model judge. The full-information ablation covers one method and one backbone, and the tasks concern general instruction following.
+
+**Code / data.** The proceedings paper supplies the protocol, constraint schedules, judge instructions and hyperparameters. A paper-specific executable release and its license could not be verified.
+
+**Topics:** prompts, continual-learning, evaluation. **Reviewed:** full-text · 2026-12-01.
+
+[Source 1](https://aclanthology.org/2026.emnlp-main.1684/) · [Source 2](https://aclanthology.org/2026.emnlp-main.1684.pdf) · [Source 3](https://arxiv.org/abs/2606.06698)
+
 <a id="membrane"></a>
 
 ## Membrane: A Self-Evolving Contrastive Safety Memory for LLM Agent Defense
@@ -3206,7 +3252,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## Hyperagents
 
-**2026-03-19 · preprint · core · paper**
+**2026-03-19 · peer-reviewed · NeurIPS 2026 (poster) · core · paper**
 
 [Primary source](https://arxiv.org/abs/2603.19461)
 
@@ -3222,7 +3268,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **Topics:** recursive-improvement, architecture, evaluation. **Reviewed:** full-text · 2026-11-09.
 
-[Source 1](https://arxiv.org/abs/2603.19461) · [Source 2](https://arxiv.org/html/2603.19461v1) · [Source 3](https://arxiv.org/pdf/2603.19461v2) · [Source 4](https://github.com/facebookresearch/Hyperagents) · [Source 5](https://github.com/facebookresearch/Hyperagents/blob/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/analysis_utils.py)
+[Source 1](https://arxiv.org/abs/2603.19461) · [Source 2](https://arxiv.org/html/2603.19461v1) · [Source 3](https://arxiv.org/pdf/2603.19461v2) · [Source 4](https://github.com/facebookresearch/Hyperagents) · [Source 5](https://github.com/facebookresearch/Hyperagents/blob/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/analysis_utils.py) · [Source 6](https://neurips.cc/virtual/2026/poster/153670)
 
 **Related software:** [HyperAgents](systems.md#system-hyperagents). See each system's relationship note before equating it with the evaluated paper version.
 
@@ -3518,7 +3564,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory
 
-**2026-01-06 · preprint · core · paper**
+**2026-01-06 · peer-reviewed · NeurIPS 2026 (poster) · core · paper**
 
 [Primary source](https://arxiv.org/abs/2601.03192)
 
@@ -3534,7 +3580,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **Topics:** memory, continual-learning. **Reviewed:** full-text · 2026-11-09.
 
-[Source 1](https://arxiv.org/abs/2601.03192) · [Source 2](https://github.com/MemTensor/MemRL) · [Source 3](https://arxiv.org/pdf/2601.03192v2)
+[Source 1](https://arxiv.org/abs/2601.03192) · [Source 2](https://github.com/MemTensor/MemRL) · [Source 3](https://arxiv.org/pdf/2601.03192v2) · [Source 4](https://neurips.cc/virtual/2026/poster/154245)
 
 **Related software:** [MemRL](systems.md#system-memrl). See each system's relationship note before equating it with the evaluated paper version.
 

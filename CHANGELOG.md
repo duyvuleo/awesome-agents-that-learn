@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-01 — Prompt regressions and memory harness optimization
+
+- Added RECAP and HoMe, bringing the catalog to 232 works, including 24 benchmarks. Extended the agent-design and memory reading routes.
+- Updated Hyperagents and MemRL to NeurIPS 2026 posters after checking their individual conference records.
+
 ## 2026-11-30 — Which gains survive a second test?
 
 - Published the [November 23–29 weekly issue](docs/weekly/2026-11-23.md) with four readings on repeated trials, skill selection, scientific transfer and multilingual evaluation.

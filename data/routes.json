@@ -61,6 +61,10 @@
         "why": "Compare an item’s feedback-based priority with the observed benefit of serving memory. Track which earlier messages can reach the agent through the fact index."
       },
       {
+        "paper": "home-memory-harness",
+        "why": "Compare changes to the memory harness with changes to individual memories. Count search cost separately from the tokens saved on later queries."
+      },
+      {
         "paper": "streammembench",
         "why": "Compare two follow-up answers from the same memory checkpoint. How much does saving the preceding exchange add beyond the observations already stored?"
       },
@@ -147,6 +151,10 @@
       {
         "paper": "ace",
         "why": "Contrast whole-prompt replacement with incremental context updates."
+      },
+      {
+        "paper": "recap",
+        "why": "Compare a growing playbook with supplying the active constraints directly. Check how much the optimizer knows about earlier edits."
       },
       {
         "paper": "skillplumber",
