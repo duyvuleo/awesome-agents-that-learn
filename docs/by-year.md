@@ -3,6 +3,9 @@
 # Papers by year
 [Overview](../README.md) · [Full annotations](papers.md)
 ## 2026
+- 2026-11-27 — [Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test)
+- 2026-11-26 — [Agent Learning from Single-Feedback Deployment Experience](papers.md#self-rewarded-exploration)
+- 2026-11-26 — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi)
 - 2026-11-25 — [What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](papers.md#skill-lift-audit)
 - 2026-11-25 — [IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](papers.md#irtiqa)
 - 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness)

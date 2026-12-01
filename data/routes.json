@@ -297,6 +297,10 @@
         "why": "Trace which meta-agent components become editable and which outer controls remain fixed."
       },
       {
+        "paper": "memrsi",
+        "why": "Follow a single proposed change to the memory manager’s training rule. Compare its development-set promotion score with transfer to another dataset."
+      },
+      {
         "paper": "self-improvement-memory",
         "why": "Compare memory for a fixed optimizer with optimizer-code evolution; inspect same-harness continuation controls and unmatched context costs."
       },
@@ -475,6 +479,10 @@
       {
         "paper": "skill-state-maintenance",
         "why": "Compare runtime compensation with validated skill repair; count detector misses, rebuilds, negative outcomes and conditional maintenance payback."
+      },
+      {
+        "paper": "self-regression-test",
+        "why": "Compare how a retained test suite protects old skills with what it costs on new tasks. Check whether separate suites detect edits to shared helpers."
       }
     ],
     "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."

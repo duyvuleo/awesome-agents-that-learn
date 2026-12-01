@@ -184,21 +184,23 @@ Does a method change only the solver, or also the process that improves it?
 
 5. **[Hyperagents](papers.md#hyperagents)** — Trace which meta-agent components become editable and which outer controls remain fixed.
 
-6. **[Self-Improvement Memory Enables Continual Recursive Self-Improvement](papers.md#self-improvement-memory)** — Compare memory for a fixed optimizer with optimizer-code evolution; inspect same-harness continuation controls and unmatched context costs.
+6. **[MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi)** — Follow a single proposed change to the memory manager’s training rule. Compare its development-set promotion score with transfer to another dataset.
 
-7. **[Exo: An Architecture for Self-Improving Systems at Runtime](papers.md#exo-runtime)** — Compare runtime harness edits with the fixed mechanisms that retain history and activate replacements.
+7. **[Self-Improvement Memory Enables Continual Recursive Self-Improvement](papers.md#self-improvement-memory)** — Compare memory for a fixed optimizer with optimizer-code evolution; inspect same-harness continuation controls and unmatched context costs.
 
-8. **[ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement](papers.md#modularrsi)** — Inspect modular evolution and frozen downstream evaluation.
+8. **[Exo: An Architecture for Self-Improving Systems at Runtime](papers.md#exo-runtime)** — Compare runtime harness edits with the fixed mechanisms that retain history and activate replacements.
 
-9. **[Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks](papers.md#trusting-trust-agents)** — Test the assumption that an optimization benchmark is a trustworthy teacher.
+9. **[ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement](papers.md#modularrsi)** — Inspect modular evolution and frozen downstream evaluation.
 
-10. **[Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](papers.md#rsi-evaluation-audit)** — Distinguish final-system gains from repeated loops and same-start comparisons of improvers.
+10. **[Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks](papers.md#trusting-trust-agents)** — Test the assumption that an optimization benchmark is a trustworthy teacher.
 
-11. **[CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](papers.md#coevobench)** — Evaluate a fixed researcher developing target weights and harnesses together; distinguish held-out system gains from improving the researcher, and audit scoring, trajectory selection and integrity penalties.
+11. **[Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](papers.md#rsi-evaluation-audit)** — Distinguish final-system gains from repeated loops and same-start comparisons of improvers.
 
-12. **[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](papers.md#recurscibench)** — Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves.
+12. **[CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](papers.md#coevobench)** — Evaluate a fixed researcher developing target weights and harnesses together; distinguish held-out system gains from improving the researcher, and audit scoring, trajectory selection and integrity penalties.
 
-13. **[RSIBench-Infra: Can Agents Optimize Training and Inference Infrastructure at Production Scale?](papers.md#rsibench-infra)** — Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries.
+13. **[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](papers.md#recurscibench)** — Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves.
+
+14. **[RSIBench-Infra: Can Agents Optimize Training and Inference Infrastructure at Production Scale?](papers.md#rsibench-infra)** — Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries.
 
 
 **Study exercise:** Draw the solver, proposer, selector, and evaluator separately. Highlight what can change and what evidence would demonstrate improvement of the improver.
@@ -283,6 +285,8 @@ Does learning persist when tasks and environments change?
 15. **[Experience Rot: Experienced Agents Fail Where Novices Succeed](papers.md#experience-rot)** — Test stale self-generated experience after silent tool changes; contrast deterministic state checks with completion claims and count verification costs.
 
 16. **[When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in Evolving Environments](papers.md#skill-state-maintenance)** — Compare runtime compensation with validated skill repair; count detector misses, rebuilds, negative outcomes and conditional maintenance payback.
+
+17. **[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test)** — Compare how a retained test suite protects old skills with what it costs on new tasks. Check whether separate suites detect edits to shared helpers.
 
 
 **Study exercise:** Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score.

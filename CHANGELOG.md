@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02 — Learning rules, persistent tests and deployment feedback
+
+- Added MemRSI, Self-Regression-Test and Self-Rewarded Exploration, bringing the catalog to 235 works.
+- Extended the recursive-improvement and continual-learning routes with controls for search cost and verifier budget. Documented the public availability of the linked research artifacts.
+- Updated Skill Lift Audit’s timeout accounting and IRTIQA’s artifact record. Appended dated corrections to the [November 23–29 issue](docs/weekly/2026-11-23.md).
+
 ## 2026-12-01 — Prompt regressions and memory harness optimization
 
 - Added RECAP and HoMe, bringing the catalog to 232 works, including 24 benchmarks. Extended the agent-design and memory reading routes.

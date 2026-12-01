@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -44,6 +44,114 @@
   },
   "papers": [
     {
+      "id": "self-regression-test",
+      "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
+      "short_name": "Self-Regression-Test",
+      "date": "2026-11-27",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2611.36802",
+      "sources": [
+        "https://arxiv.org/abs/2611.36802",
+        "https://arxiv.org/pdf/2611.36802v1",
+        "https://github.com/xinjian-Yi/SRT",
+        "https://github.com/xinjian-Yi/SRT/blob/712526d8bb1f89fa9509181a48d05512af2b9cad/README.md"
+      ],
+      "code_url": null,
+      "code_note": "The paper links an author repository. At revision 712526d it contained only a short placeholder README. The review artifact described in Appendix V, its license and its runnable configuration were unavailable there.",
+      "topics": [
+        "skills",
+        "continual-learning",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "skills"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Past skill executions supply cached inputs and expected outcomes, traces and prohibited behaviors. Verdicts against these tests determine whether to accept, repair or roll back a proposed skill edit.",
+      "mechanism": "Each skill retains a versioned regression suite. A controller runs the suite on candidate edits, allows bounded repair, and periodically refreshes tests as usage changes. The upstream edit operator and policy weights stay fixed.",
+      "evaluation": "Across four editing methods and three benchmark streams, the authors report 8.3–11.4 percentage points more accuracy on retained tasks at a cost of 0.8–1.5 points on adaptation. With the same verifier budget and repair loop on Lifelong AgentBench with SkillRL, persistent tests reduced erosion from 8.9 to 7.3 points.",
+      "limitations": "Coverage depends on the cached inputs and the reliability of semantic judgments. When two edits shared a helper, both skills survived in 71.2% of episodes under separate checks and 81.6% under joint checks. The 204-pull-request study retrospectively replayed decisions, so it cannot establish how many live regressions the controller would prevent.",
+      "review_depth": "full-text",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "self-rewarded-exploration",
+      "title": "Agent Learning from Single-Feedback Deployment Experience",
+      "short_name": "Self-Rewarded Exploration",
+      "date": "2026-11-26",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2611.35765",
+      "sources": [
+        "https://arxiv.org/abs/2611.35765",
+        "https://arxiv.org/pdf/2611.35765v1",
+        "https://github.com/trxcc/SRE",
+        "https://github.com/trxcc/SRE/blob/16cfbb27b387728f11b2c6c9aceeba207b5caf5a/README.md",
+        "https://github.com/trxcc/SRE/blob/16cfbb27b387728f11b2c6c9aceeba207b5caf5a/LICENSE"
+      ],
+      "code_url": "https://github.com/trxcc/SRE",
+      "code_note": "The author-linked Apache-2.0 implementation documents Linux x86-64, Python 3.12, CUDA 12.9, model serving and task-specific judge dependencies. The README links datasets and final checkpoints. Documentation and license inspected at 16cfbb2.",
+      "topics": [
+        "model-training",
+        "continual-learning",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "A simulated user scores one live deliverable and supplies written feedback. A frozen base model uses that evidence to construct a rubric and grade additional trajectories from isolated copies of the initial task state.",
+      "mechanism": "Self-Rewarded Exploration updates the policy across a stream of tasks. The actor receives the original task in each replay. The trainer normalizes self-rewards among the replayed trajectories, keeping the live user score out of that group. DEAL supplies research and workspace tasks with restorable environments.",
+      "evaluation": "On the DEAL research stream with Gemma4-E4B-IT, reported online utility gain over the base was 10.66 points versus 5.63 for single-rollout REINFORCE++. The final policy scored 41.22 versus 36.95 on held-out research tasks. The workspace-trained policy scored 52.87 on the seven-benchmark general-capability average versus 52.91 for the base.",
+      "limitations": "The evaluator simulates a user and the environment must support faithful replay. In the reported 113-step research run, seven extra rollouts used 192.5 GPU-hours versus 144.2 for single-rollout training. Held-out simulator gains leave real-user preference learning and performance under irreversible actions open.",
+      "review_depth": "full-text",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "memrsi",
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "short_name": "MemRSI",
+      "date": "2026-11-26",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2611.36706",
+      "sources": [
+        "https://arxiv.org/abs/2611.36706",
+        "https://arxiv.org/pdf/2611.36706v1"
+      ],
+      "code_url": null,
+      "code_note": "The v1 describes the training and selection protocol. A paper-specific public implementation, license and runnable configuration could not be verified.",
+      "topics": [
+        "memory",
+        "model-training",
+        "recursive-improvement",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights",
+        "workflows",
+        "memory"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Question-answer outcomes train a manager to write evidence-linked memory. Training traces and bank errors guide proposals to change how the manager receives feedback or learns from it.",
+      "mechanism": "The current manager proposes a harness revision, trains a candidate from its retained checkpoint, and keeps the new policy and harness together if validation utility rises. In the reported 9B search, four retained revisions changed credit assignment or policy updates. The comparison protocol for reading the resulting bank stayed fixed.",
+      "evaluation": "On Mem-Gallery, the 9B manager scored 85.62 before harness evolution and 88.03 after it. Matched continuation reached 84.36 and training with the final harness fixed reached 86.33. A manager trained only on Mem-Gallery also outscored the untrained manager in seven unseen settings without target adaptation.",
+      "limitations": "Candidate selection reused 426 questions from four development conversations. The continuation budget matches the retained path and excludes rejected proposals. One rejected candidate transferred better to MemEye. The small source panel and fixed promotion rule limit claims about open-ended improvement.",
+      "review_depth": "full-text",
+      "checked": "2026-12-02"
+    },
+    {
       "id": "skill-lift-audit",
       "title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
       "short_name": "Skill Lift Audit",
@@ -56,10 +164,12 @@
       "sources": [
         "https://arxiv.org/abs/2611.33943",
         "https://arxiv.org/pdf/2611.33943v1",
-        "https://github.com/rrrrr4788/skillsbench-lift-reanalysis"
+        "https://github.com/rrrrr4788/skillsbench-lift-reanalysis",
+        "https://arxiv.org/pdf/2611.33943v2",
+        "https://github.com/rrrrr4788/skillsbench-lift-reanalysis/blob/d2899e556c420a96af7c3d86074676d1a900c24d/README.md"
       ],
       "code_url": "https://github.com/rrrrr4788/skillsbench-lift-reanalysis",
-      "code_note": "The paper links its MIT-licensed reanalysis. The README specifies Python 3.10+ and five scientific Python dependencies. Controlled grader checks also require upstream task files. Inspected release documentation at eef0fae. Raw upstream trajectories and original review exports are external.",
+      "code_note": "The paper links its MIT-licensed reanalysis. The README specifies Python 3.10+ and five scientific Python dependencies. Controlled grader checks also require upstream task files. Inspected release documentation at eef0fae. Raw upstream trajectories and original review exports are external. The December 2 check of the newer README at d2899e5 verified the revised timeout convention. The scientific figures here use the November 28 v2 paper.",
       "topics": [
         "evaluation",
         "skills"
@@ -71,8 +181,8 @@
       "persistence": "not-applicable",
       "learning_signal": "The audit uses existing trials with and without skills, source inspection of task graders, and held-out trials for estimating the value of a skill-selection decision.",
       "mechanism": "The authors pair trials by agent configuration and task, shuffle condition labels within cells and compare replay estimates with estimates using separate decision and scoring trials. The study measures how sparse outcomes affect conclusions about individual skills and policies for loading them.",
-      "evaluation": "Across 7,554 trials and 1,421 paired cells, 26 of 83 tasks showed a positive effect after multiple-testing correction. None showed a significant decrease. One baseline-cutoff policy gained 2.92 percentage points over always loading skills on same-trial replay. Its held-out gain was 0.12 points (95% interval −0.67 to +0.93).",
-      "limitations": "At most three trials per condition limit power. Cells selected for apparent harm still averaged −9.9 points on held-out trials. Only 1,202 cells qualified for trial splitting, and earlier exploration informed the policy choices. The audit estimates policy value on two historical exports. Prospective agent behavior under revised instructions remains untested.",
+      "evaluation": "The revised analysis counts 8,769 paired trials in 1,531 configuration–task cells, scoring 1,013 unscored paired timeouts as failures. Of 83 tasks, 30 showed a significant positive effect after multiple-testing correction and none a significant decrease. A baseline-cutoff gate gained 2.65 percentage points over always loading skills on replay and 0.02 points on held-out trials (95% interval −0.85 to +0.90).",
+      "limitations": "The first export filtered timeouts upstream. Cells selected for apparent harm still averaged −6.9 points on held-out trials despite substantial regression toward the mean. Only 1,448 cells qualified for trial splitting. The estimates cover two historical exports and policies informed by earlier exploration.",
       "review_depth": "full-text",
       "checked": "2026-11-27"
     },
@@ -88,10 +198,15 @@
       "url": "https://arxiv.org/abs/2611.34303",
       "sources": [
         "https://arxiv.org/abs/2611.34303",
-        "https://arxiv.org/pdf/2611.34303v1"
+        "https://arxiv.org/pdf/2611.34303v1",
+        "https://arxiv.org/pdf/2611.34303v2",
+        "https://github.com/Hashmat02/IRTIQA",
+        "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/README.md",
+        "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/LICENSE",
+        "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/MANIFEST.md"
       ],
-      "code_url": null,
-      "code_note": "The authors describe a release. The reviewed v1 and public records did not establish a paper-specific repository, license or runnable setup.",
+      "code_url": "https://github.com/Hashmat02/IRTIQA",
+      "code_note": "The v2 paper links an MIT-licensed repository with generation scripts, an annotation interface and framework wrappers. The manifest at 81d7799 excludes model checkpoints, external data, logs and results. Upstream benchmarks have separate terms. Release documentation inspected December 2.",
       "topics": [
         "evaluation",
         "model-training",
@@ -10060,6 +10175,10 @@
           "why": "Trace which meta-agent components become editable and which outer controls remain fixed."
         },
         {
+          "paper": "memrsi",
+          "why": "Follow a single proposed change to the memory manager’s training rule. Compare its development-set promotion score with transfer to another dataset."
+        },
+        {
           "paper": "self-improvement-memory",
           "why": "Compare memory for a fixed optimizer with optimizer-code evolution; inspect same-harness continuation controls and unmatched context costs."
         },
@@ -10238,6 +10357,10 @@
         {
           "paper": "skill-state-maintenance",
           "why": "Compare runtime compensation with validated skill repair; count detector misses, rebuilds, negative outcomes and conditional maintenance payback."
+        },
+        {
+          "paper": "self-regression-test",
+          "why": "Compare how a retained test suite protects old skills with what it costs on new tasks. Check whether separate suites detect edits to shared helpers."
         }
       ],
       "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."

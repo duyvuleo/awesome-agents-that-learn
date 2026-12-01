@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T22:20:36.978426+00:00",
+  "checked_at_utc": "2026-12-01T22:07:05.501101+00:00",
   "scope": "all-catalog-and-weekly-sources",
   "limitations": "HTTP success and title matching do not validate scientific claims, code completeness, licensing, or reproducibility. Restricted/transient and inconclusive responses require manual review.",
   "results": [
@@ -2596,6 +2596,36 @@
       "title_check": "match"
     },
     {
+      "url": "https://arxiv.org/abs/2611.35765",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.35765",
+      "status": "reachable",
+      "expected_title": "Agent Learning from Single-Feedback Deployment Experience",
+      "observed_title": "Agent Learning from Single-Feedback Deployment Experience",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.36706",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.36706",
+      "status": "reachable",
+      "expected_title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "observed_title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.36802",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.36802",
+      "status": "reachable",
+      "expected_title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
+      "observed_title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
       "url": "https://arxiv.org/abs/cs/0309048",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/cs/0309048",
@@ -4868,15 +4898,45 @@
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2611.33943v2",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2611.33943v2",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2611.34303v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2611.34303v1",
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2611.34303v2",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2611.34303v2",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2611.34624v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2611.34624v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.35765v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2611.35765v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.36706v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2611.36706v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.36802v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2611.36802v1",
       "status": "reachable"
     },
     {
@@ -5031,8 +5091,9 @@
     },
     {
       "url": "https://github.com/ANative-Lab/EvoAgentX/blob/main/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ANative-Lab/EvoAgentX/blob/main/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/AgibotTech/LIFE",
@@ -5042,8 +5103,9 @@
     },
     {
       "url": "https://github.com/AgibotTech/LIFE/blob/a63e763c515136a5090f9fb251f7b72f702ad93a/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/AgibotTech/LIFE/blob/a63e763c515136a5090f9fb251f7b72f702ad93a/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/AgibotTech/LIFE/blob/a63e763c515136a5090f9fb251f7b72f702ad93a/README.md",
@@ -5053,8 +5115,9 @@
     },
     {
       "url": "https://github.com/AgibotTech/LIFE/blob/a63e763c515136a5090f9fb251f7b72f702ad93a/sss_bench/data/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/AgibotTech/LIFE/blob/a63e763c515136a5090f9fb251f7b72f702ad93a/sss_bench/data/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/AlibabaResearch/CoEvoBench",
@@ -5064,13 +5127,15 @@
     },
     {
       "url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/THIRD_PARTY_NOTICES.md",
@@ -5086,13 +5151,15 @@
     },
     {
       "url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/docs/protocol.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/docs/protocol.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/pyproject.toml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/pyproject.toml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Arvid-pku/Godel_Agent",
@@ -5144,13 +5211,15 @@
     },
     {
       "url": "https://github.com/ChihHsuan-Yang/AAMAS2027-ConditionalMemory/blob/386ac65a8b5fc46414abdd2755375f2a52d4d3b8/docs/RELEASE_COVERAGE.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ChihHsuan-Yang/AAMAS2027-ConditionalMemory/blob/386ac65a8b5fc46414abdd2755375f2a52d4d3b8/docs/RELEASE_COVERAGE.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/ChihHsuan-Yang/AAMAS2027-ConditionalMemory/blob/386ac65a8b5fc46414abdd2755375f2a52d4d3b8/pyproject.toml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ChihHsuan-Yang/AAMAS2027-ConditionalMemory/blob/386ac65a8b5fc46414abdd2755375f2a52d4d3b8/pyproject.toml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Continual-Intelligence/SEAL",
@@ -5160,13 +5229,15 @@
     },
     {
       "url": "https://github.com/Continual-Intelligence/SEAL/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Continual-Intelligence/SEAL/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Continual-Intelligence/SEAL/blob/main/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Continual-Intelligence/SEAL/blob/main/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Continual-Intelligence/SEAL/blob/main/general-knowledge/README.md",
@@ -5182,8 +5253,9 @@
     },
     {
       "url": "https://github.com/DEFENSE-SEU/FlowEvo/blob/36e81efd4d1fdbabca7366200b15808ebef157fa/src/code_math/runner.py",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/DEFENSE-SEU/FlowEvo/blob/36e81efd4d1fdbabca7366200b15808ebef157fa/src/code_math/runner.py",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/DaRL-GenAI/MASkills",
@@ -5223,8 +5295,9 @@
     },
     {
       "url": "https://github.com/ECNU-ICALK/ELL-StuLife/blob/025741eb0e0954064338bb35d0822390ca7ddad8/Stulife/calculate_stulife_metrics.py",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ECNU-ICALK/ELL-StuLife/blob/025741eb0e0954064338bb35d0822390ca7ddad8/Stulife/calculate_stulife_metrics.py",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/EdinburghNLP/OpenSIR",
@@ -5252,8 +5325,9 @@
     },
     {
       "url": "https://github.com/FoundationAgents/AFlow/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/FoundationAgents/AFlow/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/FoundationAgents/AFlow/blob/main/README.md",
@@ -5281,13 +5355,15 @@
     },
     {
       "url": "https://github.com/Gen-Verse/PAST-Bench/blob/0b56a9877d5bbd0680803614672f33375181d2b6/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Gen-Verse/PAST-Bench/blob/0b56a9877d5bbd0680803614672f33375181d2b6/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Gen-Verse/PAST-Bench/blob/f8223517ae7491e776b69793d9f11e9d074ab42e/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Gen-Verse/PAST-Bench/blob/f8223517ae7491e776b69793d9f11e9d074ab42e/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Greysahy/permemsafe",
@@ -5297,8 +5373,33 @@
     },
     {
       "url": "https://github.com/Greysahy/permemsafe/blob/58e73467bb70d773cd3d1133deed8b78b91dedeb/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Greysahy/permemsafe/blob/58e73467bb70d773cd3d1133deed8b78b91dedeb/README.md",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Hashmat02/IRTIQA",
+      "http_status": 200,
+      "final_url": "https://github.com/Hashmat02/IRTIQA",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/LICENSE",
+      "http_status": 200,
+      "final_url": "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/LICENSE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/MANIFEST.md",
+      "http_status": 200,
+      "final_url": "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/MANIFEST.md",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/IQuestLab/ModularRSI",
@@ -5362,8 +5463,9 @@
     },
     {
       "url": "https://github.com/Jingyu6/rag-in-a-trenchcoat/blob/e9652c4984880787599df3117fde8fd5a0c0af46/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Jingyu6/rag-in-a-trenchcoat/blob/e9652c4984880787599df3117fde8fd5a0c0af46/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Jingyu6/rag-in-a-trenchcoat/blob/e9652c4984880787599df3117fde8fd5a0c0af46/README.md",
@@ -5379,13 +5481,15 @@
     },
     {
       "url": "https://github.com/Jingyu6/rag-in-a-trenchcoat/blob/e9652c4984880787599df3117fde8fd5a0c0af46/adversarial/runner/run_dm_pipeline.py",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Jingyu6/rag-in-a-trenchcoat/blob/e9652c4984880787599df3117fde8fd5a0c0af46/adversarial/runner/run_dm_pipeline.py",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Jingyu6/rag-in-a-trenchcoat/blob/e9652c4984880787599df3117fde8fd5a0c0af46/requirements.txt",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Jingyu6/rag-in-a-trenchcoat/blob/e9652c4984880787599df3117fde8fd5a0c0af46/requirements.txt",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/JoeYing1019/ReScopeBench",
@@ -5419,8 +5523,9 @@
     },
     {
       "url": "https://github.com/LeapLabTHU/ExpeL/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/LeapLabTHU/ExpeL/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/LitaoGuo/How-Self-Evolution-Reshapes-Skills",
@@ -5436,8 +5541,9 @@
     },
     {
       "url": "https://github.com/LitaoGuo/How-Self-Evolution-Reshapes-Skills/blob/db2cdbde29e752ebc9cc81817f17400b64056c40/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/LitaoGuo/How-Self-Evolution-Reshapes-Skills/blob/db2cdbde29e752ebc9cc81817f17400b64056c40/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/LitaoGuo/How-Self-Evolution-Reshapes-Skills/blob/db2cdbde29e752ebc9cc81817f17400b64056c40/experiments/distance.py",
@@ -5447,8 +5553,9 @@
     },
     {
       "url": "https://github.com/LitaoGuo/How-Self-Evolution-Reshapes-Skills/blob/db2cdbde29e752ebc9cc81817f17400b64056c40/requirements.txt",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/LitaoGuo/How-Self-Evolution-Reshapes-Skills/blob/db2cdbde29e752ebc9cc81817f17400b64056c40/requirements.txt",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Makr-Xie/MemComposer",
@@ -5458,8 +5565,9 @@
     },
     {
       "url": "https://github.com/Makr-Xie/MemComposer/blob/d5ae0af809348d40d774127107ac6bd56418f504/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/Makr-Xie/MemComposer/blob/d5ae0af809348d40d774127107ac6bd56418f504/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Makr-Xie/MemComposer/blob/d5ae0af809348d40d774127107ac6bd56418f504/README.md",
@@ -5475,8 +5583,9 @@
     },
     {
       "url": "https://github.com/MaximeRobeyns/self_improving_coding_agent/blob/ed8275dca4d3c5dbf77229964351fe9b424797dc/base_agent/src/benchmarks/swebench_verified.py",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/MaximeRobeyns/self_improving_coding_agent/blob/ed8275dca4d3c5dbf77229964351fe9b424797dc/base_agent/src/benchmarks/swebench_verified.py",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/MaximeRobeyns/self_improving_coding_agent/blob/master/LICENSE",
@@ -5504,8 +5613,9 @@
     },
     {
       "url": "https://github.com/MemTensor/MemRL/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/MemTensor/MemRL/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Memento-Teams/Memento",
@@ -5521,8 +5631,9 @@
     },
     {
       "url": "https://github.com/MineDojo/Voyager/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/MineDojo/Voyager/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/NLPerWS/COLLABMEM",
@@ -5604,8 +5715,9 @@
     },
     {
       "url": "https://github.com/ShengranHu/ADAS/blob/main/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ShengranHu/ADAS/blob/main/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/Solvro/ml-wojtek-ued",
@@ -5627,8 +5739,9 @@
     },
     {
       "url": "https://github.com/THU-Agent/continual-harness-evolution/blob/bb84e4a68fe0b51d7420ef4413c5061f4f074c04/agentic-harness-engineering/configs/mini_swe/evaluation_lock.yaml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/THU-Agent/continual-harness-evolution/blob/bb84e4a68fe0b51d7420ef4413c5061f4f074c04/agentic-harness-engineering/configs/mini_swe/evaluation_lock.yaml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/THUDM/ReST-MCTS",
@@ -5680,8 +5793,9 @@
     },
     {
       "url": "https://github.com/WujiangXu/A-mem-sys/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/WujiangXu/A-mem-sys/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/WujiangXu/Flex-Amem",
@@ -5697,13 +5811,15 @@
     },
     {
       "url": "https://github.com/ZexueHe/MemoryArena/blob/main/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ZexueHe/MemoryArena/blob/main/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/ZexueHe/MemoryArena/blob/main/setup_formal_reasoning.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ZexueHe/MemoryArena/blob/main/setup_formal_reasoning.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/ZhangZi-a/SkillFlow",
@@ -5725,23 +5841,27 @@
     },
     {
       "url": "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/benchmark/longmemeval/config_home.yaml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/benchmark/longmemeval/config_home.yaml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/pyproject.toml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/pyproject.toml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/aiming-lab/Agent0",
@@ -5751,8 +5871,9 @@
     },
     {
       "url": "https://github.com/aiming-lab/Agent0/blob/main/Agent0/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/aiming-lab/Agent0/blob/main/Agent0/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/aiming-lab/Agent0/blob/main/LICENSE",
@@ -5774,8 +5895,9 @@
     },
     {
       "url": "https://github.com/aiming-lab/SkillRL/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/aiming-lab/SkillRL/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/airbnb/agent-harness-optimizer",
@@ -5791,8 +5913,9 @@
     },
     {
       "url": "https://github.com/airbnb/agent-harness-optimizer/blob/main/REPRODUCIBILITY.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/airbnb/agent-harness-optimizer/blob/main/REPRODUCIBILITY.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/aiwaves-cn/agents",
@@ -5808,8 +5931,9 @@
     },
     {
       "url": "https://github.com/artificer-ai-lab/ASCENT/blob/55fb32d4081f665371cdcaf9a89f927a43470897/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/artificer-ai-lab/ASCENT/blob/55fb32d4081f665371cdcaf9a89f927a43470897/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/artificer-ai-lab/ASCENT/tree/55fb32d4081f665371cdcaf9a89f927a43470897",
@@ -5825,18 +5949,21 @@
     },
     {
       "url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/NOTICE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/NOTICE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/core/memo_class.py",
@@ -5846,18 +5973,21 @@
     },
     {
       "url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/docs/reproduction.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/docs/reproduction.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/docs/third_party.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/docs/third_party.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/pyproject.toml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/ash-ding/MAPE/blob/9d356362094b1048a05655002059a191c8ff3d22/pyproject.toml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/bhc6/DCPS",
@@ -5879,8 +6009,9 @@
     },
     {
       "url": "https://github.com/bhc6/DCPS/blob/1a4e51cd8df766aa269496e409648e971be9f6c5/THIRD_PARTY_NOTICES.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/bhc6/DCPS/blob/1a4e51cd8df766aa269496e409648e971be9f6c5/THIRD_PARTY_NOTICES.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/bhc6/DCPS/blob/1a4e51cd8df766aa269496e409648e971be9f6c5/dcps-compound/gepa-artifact/pyproject.toml",
@@ -5890,8 +6021,9 @@
     },
     {
       "url": "https://github.com/bhc6/DCPS/blob/1a4e51cd8df766aa269496e409648e971be9f6c5/reproduction/pyproject.toml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/bhc6/DCPS/blob/1a4e51cd8df766aa269496e409648e971be9f6c5/reproduction/pyproject.toml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/bhc6/DCPS/blob/1a4e51cd8df766aa269496e409648e971be9f6c5/stableprompt-dcps/README.md",
@@ -5925,8 +6057,9 @@
     },
     {
       "url": "https://github.com/brightjade/membrane/blob/8d9c08aa352da0424b9d7c6122cc78e32b38477d/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/brightjade/membrane/blob/8d9c08aa352da0424b9d7c6122cc78e32b38477d/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/caixd-220529/LifelongAgentBench",
@@ -5978,13 +6111,15 @@
     },
     {
       "url": "https://github.com/facebookresearch/HyperAgents/blob/main/LICENSE.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/HyperAgents/blob/main/LICENSE.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/HyperAgents/blob/main/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/HyperAgents/blob/main/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/Hyperagents",
@@ -5994,8 +6129,9 @@
     },
     {
       "url": "https://github.com/facebookresearch/Hyperagents/blob/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/analysis_utils.py",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/Hyperagents/blob/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/analysis_utils.py",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models",
@@ -6005,8 +6141,9 @@
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/NOTICE",
@@ -6016,8 +6153,9 @@
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/clm/clm_contextbench/README.md",
@@ -6027,13 +6165,15 @@
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/clm/clm_harness/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/clm/clm_harness/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/clm/clm_icl/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/clm/clm_icl/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/clm/clm_rl/README.md",
@@ -6049,13 +6189,15 @@
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/suffix_cache_reuse/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/suffix_cache_reuse/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/suffix_cache_reuse/sglang/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/suffix_cache_reuse/sglang/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/facebookresearch/context-language-models/blob/483198229ab7b90c0eed4651306ab3b3505aaf50/suffix_cache_reuse/vllm/README.md",
@@ -6089,13 +6231,15 @@
     },
     {
       "url": "https://github.com/gepa-ai/gepa/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/gepa-ai/gepa/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/gepa-ai/gepa/blob/main/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/gepa-ai/gepa/blob/main/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/gepa-ai/gepa/issues/395",
@@ -6153,8 +6297,9 @@
     },
     {
       "url": "https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/README.md",
@@ -6182,8 +6327,9 @@
     },
     {
       "url": "https://github.com/google-research/reasoning-bank/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/google-research/reasoning-bank/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/hexuan21/MemoryTax",
@@ -6211,8 +6357,9 @@
     },
     {
       "url": "https://github.com/jennyzzt/dgm/blob/main/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/jennyzzt/dgm/blob/main/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/joonspk-research/generative_agents",
@@ -6252,8 +6399,9 @@
     },
     {
       "url": "https://github.com/landian60/StreamMemBench/blob/b32965525da5f982599af9794954c616ddeb34ff/pyproject.toml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/landian60/StreamMemBench/blob/b32965525da5f982599af9794954c616ddeb34ff/pyproject.toml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/langchain-ai/langmem",
@@ -6263,8 +6411,9 @@
     },
     {
       "url": "https://github.com/langchain-ai/langmem/blob/main/LICENSE",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/langchain-ai/langmem/blob/main/LICENSE",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/letta-ai/letta",
@@ -6310,8 +6459,9 @@
     },
     {
       "url": "https://github.com/limenlp/GrepMem/blob/b7e3744c2f7489feac4060b379be6936960dc7bd/docs/method.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/limenlp/GrepMem/blob/b7e3744c2f7489feac4060b379be6936960dc7bd/docs/method.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/limenlp/GrepMem/blob/b7e3744c2f7489feac4060b379be6936960dc7bd/docs/reproduction.md",
@@ -6321,8 +6471,9 @@
     },
     {
       "url": "https://github.com/limenlp/GrepMem/blob/b7e3744c2f7489feac4060b379be6936960dc7bd/requirements.txt",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/limenlp/GrepMem/blob/b7e3744c2f7489feac4060b379be6936960dc7bd/requirements.txt",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/mem0ai/mem0",
@@ -6362,8 +6513,9 @@
     },
     {
       "url": "https://github.com/microsoft/SkillOpt/blob/ccfdcdf7ab50456e2556200499f2bccf1e1b43b2/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/microsoft/SkillOpt/blob/ccfdcdf7ab50456e2556200499f2bccf1e1b43b2/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/microsoft/agent-lightning",
@@ -6397,8 +6549,9 @@
     },
     {
       "url": "https://github.com/microsoft/stop/blob/0d6780c54306b2486dd36e9c4ae9b49aceb27ea4/tasks/modified_quadratic_assignment/seed_algorithm.py",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/microsoft/stop/blob/0d6780c54306b2486dd36e9c4ae9b49aceb27ea4/tasks/modified_quadratic_assignment/seed_algorithm.py",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/mll-lab-nu/RAGEN",
@@ -6432,8 +6585,9 @@
     },
     {
       "url": "https://github.com/physicsru/self_harmony/blob/fb1eb13d6c2e4860347b59fbd4eb35489b6fec6c/verl/workers/reward_manager/self_harmony.py",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/physicsru/self_harmony/blob/fb1eb13d6c2e4860347b59fbd4eb35489b6fec6c/verl/workers/reward_manager/self_harmony.py",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/qiancheng0/CREATOR",
@@ -6445,6 +6599,12 @@
       "url": "https://github.com/rrrrr4788/skillsbench-lift-reanalysis",
       "http_status": 200,
       "final_url": "https://github.com/rrrrr4788/skillsbench-lift-reanalysis",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/rrrrr4788/skillsbench-lift-reanalysis/blob/d2899e556c420a96af7c3d86074676d1a900c24d/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/rrrrr4788/skillsbench-lift-reanalysis/blob/d2899e556c420a96af7c3d86074676d1a900c24d/README.md",
       "status": "reachable"
     },
     {
@@ -6473,8 +6633,9 @@
     },
     {
       "url": "https://github.com/skydiscover-ai/skydiscover/blob/0d932b690670a7e544388ad362e9876c8bd256a0/skydiscover/optimize/search/evox/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/skydiscover-ai/skydiscover/blob/0d932b690670a7e544388ad362e9876c8bd256a0/skydiscover/optimize/search/evox/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/snap-research/LoCoMo",
@@ -6490,13 +6651,15 @@
     },
     {
       "url": "https://github.com/sparklabutah/MiniWeb/blob/47714809a4ca7c35424677b42c180b0d26787c4f/REPRODUCE.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/sparklabutah/MiniWeb/blob/47714809a4ca7c35424677b42c180b0d26787c4f/REPRODUCE.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/sparklabutah/MiniWeb/blob/47714809a4ca7c35424677b42c180b0d26787c4f/scripts/paper.yaml",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/sparklabutah/MiniWeb/blob/47714809a4ca7c35424677b42c180b0d26787c4f/scripts/paper.yaml",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/spiral-rl/spiral",
@@ -6571,6 +6734,24 @@
       "status": "reachable"
     },
     {
+      "url": "https://github.com/trxcc/SRE",
+      "http_status": 200,
+      "final_url": "https://github.com/trxcc/SRE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/trxcc/SRE/blob/16cfbb27b387728f11b2c6c9aceeba207b5caf5a/LICENSE",
+      "http_status": 200,
+      "final_url": "https://github.com/trxcc/SRE/blob/16cfbb27b387728f11b2c6c9aceeba207b5caf5a/LICENSE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/trxcc/SRE/blob/16cfbb27b387728f11b2c6c9aceeba207b5caf5a/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/trxcc/SRE/blob/16cfbb27b387728f11b2c6c9aceeba207b5caf5a/README.md",
+      "status": "reachable"
+    },
+    {
       "url": "https://github.com/tsinghua-fib-lab/AgentSquare",
       "http_status": 200,
       "final_url": "https://github.com/tsinghua-fib-lab/AgentSquare",
@@ -6602,8 +6783,9 @@
     },
     {
       "url": "https://github.com/unifyai/continual-arc/blob/b7886cfb10337e74dccb3c1e5b74dde244df2c2f/experiments/engine/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/unifyai/continual-arc/blob/b7886cfb10337e74dccb3c1e5b74dde244df2c2f/experiments/engine/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/unifyai/continual-arc/blob/b7886cfb10337e74dccb3c1e5b74dde244df2c2f/paper/README.md",
@@ -6619,8 +6801,9 @@
     },
     {
       "url": "https://github.com/unifyai/continual-arc/blob/b7886cfb10337e74dccb3c1e5b74dde244df2c2f/training/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/unifyai/continual-arc/blob/b7886cfb10337e74dccb3c1e5b74dde244df2c2f/training/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/wangyu-ustc/Mem-alpha",
@@ -6648,8 +6831,9 @@
     },
     {
       "url": "https://github.com/wzekai/VERSE/blob/d8ff0adab0cf82e13d7878f84ff84f823cb2f6c9/results/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/wzekai/VERSE/blob/d8ff0adab0cf82e13d7878f84ff84f823cb2f6c9/results/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/xaddwell/awesome-self-evolving-agent-safety",
@@ -6667,6 +6851,18 @@
       "url": "https://github.com/xiaowu0162/LongMemEval-V2",
       "http_status": 200,
       "final_url": "https://github.com/xiaowu0162/LongMemEval-V2",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/xinjian-Yi/SRT",
+      "http_status": 200,
+      "final_url": "https://github.com/xinjian-Yi/SRT",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/xinjian-Yi/SRT/blob/712526d8bb1f89fa9509181a48d05512af2b9cad/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/xinjian-Yi/SRT/blob/712526d8bb1f89fa9509181a48d05512af2b9cad/README.md",
       "status": "reachable"
     },
     {
@@ -6689,8 +6885,9 @@
     },
     {
       "url": "https://github.com/yuntian-group/cdsep/blob/c0d7d0ae4cc14ac54a5e97eba393273f5c7add52/README.md",
-      "http_status": 503,
-      "status": "restricted-or-transient"
+      "http_status": 200,
+      "final_url": "https://github.com/yuntian-group/cdsep/blob/c0d7d0ae4cc14ac54a5e97eba393273f5c7add52/README.md",
+      "status": "reachable"
     },
     {
       "url": "https://github.com/zedong-peng/memorytax",
@@ -6797,14 +6994,14 @@
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=23376172-33bd-4a44-bbba-9975e859a693",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=816fbb00-d79e-4f9e-b1e0-c0131887dad6",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=ccca22b5-337c-443d-8d7c-7ccf638e1704",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=74a88a47-60ec-4bee-9c99-ffc2f70cfb37",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -7459,21 +7656,21 @@
     {
       "url": "https://www.nature.com/articles/nature24270",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=01c25ce1-b311-4422-b692-4247ad758c76",
+      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=6c68662f-7207-4ff5-be58-a9bf46493cdc",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=ebbf64d7-2188-4a34-9a0c-877bbfe896c9",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=dc437e43-ebde-498b-9b95-1fb5cd5a263e",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=67e075c9-61be-4339-a7c1-8eb5cd0b5cb6",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=a3ba30f7-07a7-4239-b759-93d2d926f2d7",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -7487,21 +7684,21 @@
     {
       "url": "https://www.nature.com/articles/s41586-025-08661-4",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=671438b2-1f64-4ac4-b78d-0903da6541c8",
+      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=af1e8410-2de3-4ac6-b50f-bfaacfbecc8f",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=e31fa4a9-d241-40ce-9a34-9dc0f304245d",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=24bcd0e7-8781-47fe-9ce1-c8c53beb2357",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=43aad0fa-8cbd-4e66-9174-601ea56bc1bf",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=d6404156-cb18-415f-9c90-d4a7ecb241f4",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },

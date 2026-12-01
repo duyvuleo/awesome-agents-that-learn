@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-232 unique works. Catalog updated: 2026-12-01; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+235 unique works. Catalog updated: 2026-12-02; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,8 +13,11 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-27 | **Self-Regression-Test**<br>[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](https://arxiv.org/abs/2611.36802) | Each skill retains a versioned regression suite. A controller runs the suite on candidate edits, allows bounded repair, and periodically refreshes tests as usage… | Skills | preprint · full-text | [Notes](#self-regression-test) |
+| 2026-11-26 | **Self-Rewarded Exploration**<br>[Agent Learning from Single-Feedback Deployment Experience](https://arxiv.org/abs/2611.35765) | Self-Rewarded Exploration updates the policy across a stream of tasks. The actor receives the original task in each replay. The trainer normalizes self-rewards among the… | Model weights | preprint · full-text | [Notes](#self-rewarded-exploration) · [Code](https://github.com/trxcc/SRE) |
+| 2026-11-26 | **MemRSI**<br>[MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) | The current manager proposes a harness revision, trains a candidate from its retained checkpoint, and keeps the new policy and harness together if validation utility… | Model weights, Workflows, Memory | preprint · full-text | [Notes](#memrsi) |
 | 2026-11-25 | **Skill Lift Audit**<br>[What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](https://arxiv.org/abs/2611.33943) | The authors pair trials by agent configuration and task, shuffle condition labels within cells and compare replay estimates with estimates using separate decision and… | Analysis / no retained update | preprint · full-text | [Notes](#skill-lift-audit) · [Code](https://github.com/rrrrr4788/skillsbench-lift-reanalysis) |
-| 2026-11-25 | **IRTIQA**<br>[IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](https://arxiv.org/abs/2611.34303) | IRTIQA freezes the English-evolved agents and changes the language of the task request across aligned English, translated Urdu and Urdu–English code-switched inputs.… | Model weights, Prompts / context, Tools, Memory | preprint · full-text | [Notes](#irtiqa) |
+| 2026-11-25 | **IRTIQA**<br>[IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](https://arxiv.org/abs/2611.34303) | IRTIQA freezes the English-evolved agents and changes the language of the task request across aligned English, translated Urdu and Urdu–English code-switched inputs.… | Model weights, Prompts / context, Tools, Memory | preprint · full-text | [Notes](#irtiqa) · [Code](https://github.com/Hashmat02/IRTIQA) |
 | 2026-11-25 | **HoMe**<br>[HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](https://arxiv.org/abs/2611.34624) | An external optimizer edits a memory harness within a fixed ReMe runtime. It can change how notes are written, indexed and queried. The manager prioritizes difficult… | Agent code, Prompts / context, Workflows | preprint · full-text | [Notes](#home-memory-harness) · [Code](https://github.com/agentscope-ai/ReMe) |
 | 2026-11-24 | **VISE**<br>[VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations](https://arxiv.org/abs/2611.32480) | VISE extracts tool capabilities, calling conditions and outputs from implementation code. It uses that evidence to edit specific instructions in a Markdown skill. The… | Skills | preprint · full-text | [Notes](#vise) |
 | 2026-11-24 | **RecurSciBench**<br>[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) | Four scientific agents retain changes in research memory, skills or harness code. The benchmark freezes each evolved state and its initial counterpart, then starts a… | Memory, Skills, Agent code | preprint · full-text | [Notes](#recurscibench) |
@@ -248,6 +251,72 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## Full annotations
 
+<a id="self-regression-test"></a>
+
+## Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents
+
+**2026-11-27 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2611.36802)
+
+**Mechanism.** Each skill retains a versioned regression suite. A controller runs the suite on candidate edits, allows bounded repair, and periodically refreshes tests as usage changes. The upstream edit operator and policy weights stay fixed.
+
+**What changes:** Skills. **Persistence:** across-tasks. **Learning signal:** Past skill executions supply cached inputs and expected outcomes, traces and prohibited behaviors. Verdicts against these tests determine whether to accept, repair or roll back a proposed skill edit.
+
+**Evaluation.** Across four editing methods and three benchmark streams, the authors report 8.3–11.4 percentage points more accuracy on retained tasks at a cost of 0.8–1.5 points on adaptation. With the same verifier budget and repair loop on Lifelong AgentBench with SkillRL, persistent tests reduced erosion from 8.9 to 7.3 points.
+
+**Boundary.** Coverage depends on the cached inputs and the reliability of semantic judgments. When two edits shared a helper, both skills survived in 71.2% of episodes under separate checks and 81.6% under joint checks. The 204-pull-request study retrospectively replayed decisions, so it cannot establish how many live regressions the controller would prevent.
+
+**Code / data.** The paper links an author repository. At revision 712526d it contained only a short placeholder README. The review artifact described in Appendix V, its license and its runnable configuration were unavailable there.
+
+**Topics:** skills, continual-learning, evaluation. **Reviewed:** full-text · 2026-12-02.
+
+[Source 1](https://arxiv.org/abs/2611.36802) · [Source 2](https://arxiv.org/pdf/2611.36802v1) · [Source 3](https://github.com/xinjian-Yi/SRT) · [Source 4](https://github.com/xinjian-Yi/SRT/blob/712526d8bb1f89fa9509181a48d05512af2b9cad/README.md)
+
+<a id="self-rewarded-exploration"></a>
+
+## Agent Learning from Single-Feedback Deployment Experience
+
+**2026-11-26 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2611.35765)
+
+**Mechanism.** Self-Rewarded Exploration updates the policy across a stream of tasks. The actor receives the original task in each replay. The trainer normalizes self-rewards among the replayed trajectories, keeping the live user score out of that group. DEAL supplies research and workspace tasks with restorable environments.
+
+**What changes:** Model weights. **Persistence:** across-tasks. **Learning signal:** A simulated user scores one live deliverable and supplies written feedback. A frozen base model uses that evidence to construct a rubric and grade additional trajectories from isolated copies of the initial task state.
+
+**Evaluation.** On the DEAL research stream with Gemma4-E4B-IT, reported online utility gain over the base was 10.66 points versus 5.63 for single-rollout REINFORCE++. The final policy scored 41.22 versus 36.95 on held-out research tasks. The workspace-trained policy scored 52.87 on the seven-benchmark general-capability average versus 52.91 for the base.
+
+**Boundary.** The evaluator simulates a user and the environment must support faithful replay. In the reported 113-step research run, seven extra rollouts used 192.5 GPU-hours versus 144.2 for single-rollout training. Held-out simulator gains leave real-user preference learning and performance under irreversible actions open.
+
+**Code / data.** [Official artifact](https://github.com/trxcc/SRE) — The author-linked Apache-2.0 implementation documents Linux x86-64, Python 3.12, CUDA 12.9, model serving and task-specific judge dependencies. The README links datasets and final checkpoints. Documentation and license inspected at 16cfbb2.
+
+**Topics:** model-training, continual-learning, evaluation, applications. **Reviewed:** full-text · 2026-12-02.
+
+[Source 1](https://arxiv.org/abs/2611.35765) · [Source 2](https://arxiv.org/pdf/2611.35765v1) · [Source 3](https://github.com/trxcc/SRE) · [Source 4](https://github.com/trxcc/SRE/blob/16cfbb27b387728f11b2c6c9aceeba207b5caf5a/README.md) · [Source 5](https://github.com/trxcc/SRE/blob/16cfbb27b387728f11b2c6c9aceeba207b5caf5a/LICENSE)
+
+<a id="memrsi"></a>
+
+## MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution
+
+**2026-11-26 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2611.36706)
+
+**Mechanism.** The current manager proposes a harness revision, trains a candidate from its retained checkpoint, and keeps the new policy and harness together if validation utility rises. In the reported 9B search, four retained revisions changed credit assignment or policy updates. The comparison protocol for reading the resulting bank stayed fixed.
+
+**What changes:** Model weights, Workflows, Memory. **Persistence:** across-tasks. **Learning signal:** Question-answer outcomes train a manager to write evidence-linked memory. Training traces and bank errors guide proposals to change how the manager receives feedback or learns from it.
+
+**Evaluation.** On Mem-Gallery, the 9B manager scored 85.62 before harness evolution and 88.03 after it. Matched continuation reached 84.36 and training with the final harness fixed reached 86.33. A manager trained only on Mem-Gallery also outscored the untrained manager in seven unseen settings without target adaptation.
+
+**Boundary.** Candidate selection reused 426 questions from four development conversations. The continuation budget matches the retained path and excludes rejected proposals. One rejected candidate transferred better to MemEye. The small source panel and fixed promotion rule limit claims about open-ended improvement.
+
+**Code / data.** The v1 describes the training and selection protocol. A paper-specific public implementation, license and runnable configuration could not be verified.
+
+**Topics:** memory, model-training, recursive-improvement, evaluation. **Reviewed:** full-text · 2026-12-02.
+
+[Source 1](https://arxiv.org/abs/2611.36706) · [Source 2](https://arxiv.org/pdf/2611.36706v1)
+
 <a id="skill-lift-audit"></a>
 
 ## What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench
@@ -260,15 +329,15 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **What changes:** Analysis / no retained update. **Persistence:** not-applicable. **Learning signal:** The audit uses existing trials with and without skills, source inspection of task graders, and held-out trials for estimating the value of a skill-selection decision.
 
-**Evaluation.** Across 7,554 trials and 1,421 paired cells, 26 of 83 tasks showed a positive effect after multiple-testing correction. None showed a significant decrease. One baseline-cutoff policy gained 2.92 percentage points over always loading skills on same-trial replay. Its held-out gain was 0.12 points (95% interval −0.67 to +0.93).
+**Evaluation.** The revised analysis counts 8,769 paired trials in 1,531 configuration–task cells, scoring 1,013 unscored paired timeouts as failures. Of 83 tasks, 30 showed a significant positive effect after multiple-testing correction and none a significant decrease. A baseline-cutoff gate gained 2.65 percentage points over always loading skills on replay and 0.02 points on held-out trials (95% interval −0.85 to +0.90).
 
-**Boundary.** At most three trials per condition limit power. Cells selected for apparent harm still averaged −9.9 points on held-out trials. Only 1,202 cells qualified for trial splitting, and earlier exploration informed the policy choices. The audit estimates policy value on two historical exports. Prospective agent behavior under revised instructions remains untested.
+**Boundary.** The first export filtered timeouts upstream. Cells selected for apparent harm still averaged −6.9 points on held-out trials despite substantial regression toward the mean. Only 1,448 cells qualified for trial splitting. The estimates cover two historical exports and policies informed by earlier exploration.
 
-**Code / data.** [Official artifact](https://github.com/rrrrr4788/skillsbench-lift-reanalysis) — The paper links its MIT-licensed reanalysis. The README specifies Python 3.10+ and five scientific Python dependencies. Controlled grader checks also require upstream task files. Inspected release documentation at eef0fae. Raw upstream trajectories and original review exports are external.
+**Code / data.** [Official artifact](https://github.com/rrrrr4788/skillsbench-lift-reanalysis) — The paper links its MIT-licensed reanalysis. The README specifies Python 3.10+ and five scientific Python dependencies. Controlled grader checks also require upstream task files. Inspected release documentation at eef0fae. Raw upstream trajectories and original review exports are external. The December 2 check of the newer README at d2899e5 verified the revised timeout convention. The scientific figures here use the November 28 v2 paper.
 
 **Topics:** evaluation, skills. **Reviewed:** full-text · 2026-11-27.
 
-[Source 1](https://arxiv.org/abs/2611.33943) · [Source 2](https://arxiv.org/pdf/2611.33943v1) · [Source 3](https://github.com/rrrrr4788/skillsbench-lift-reanalysis)
+[Source 1](https://arxiv.org/abs/2611.33943) · [Source 2](https://arxiv.org/pdf/2611.33943v1) · [Source 3](https://github.com/rrrrr4788/skillsbench-lift-reanalysis) · [Source 4](https://arxiv.org/pdf/2611.33943v2) · [Source 5](https://github.com/rrrrr4788/skillsbench-lift-reanalysis/blob/d2899e556c420a96af7c3d86074676d1a900c24d/README.md)
 
 <a id="irtiqa"></a>
 
@@ -286,11 +355,11 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **Boundary.** Gemma generated the Urdu variants and also served as the shared evaluation backbone. Human raters audited a sample. AppWorld used a single greedy run per task and condition. The language-gap changes are descriptive and one Urdu register limits generalization. End scores cannot locate the step at which a language mismatch caused a failure.
 
-**Code / data.** The authors describe a release. The reviewed v1 and public records did not establish a paper-specific repository, license or runnable setup.
+**Code / data.** [Official artifact](https://github.com/Hashmat02/IRTIQA) — The v2 paper links an MIT-licensed repository with generation scripts, an annotation interface and framework wrappers. The manifest at 81d7799 excludes model checkpoints, external data, logs and results. Upstream benchmarks have separate terms. Release documentation inspected December 2.
 
 **Topics:** evaluation, model-training, workflows, applications. **Reviewed:** full-text · 2026-11-30.
 
-[Source 1](https://arxiv.org/abs/2611.34303) · [Source 2](https://arxiv.org/pdf/2611.34303v1)
+[Source 1](https://arxiv.org/abs/2611.34303) · [Source 2](https://arxiv.org/pdf/2611.34303v1) · [Source 3](https://arxiv.org/pdf/2611.34303v2) · [Source 4](https://github.com/Hashmat02/IRTIQA) · [Source 5](https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/README.md) · [Source 6](https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/LICENSE) · [Source 7](https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/MANIFEST.md)
 
 <a id="home-memory-harness"></a>
 

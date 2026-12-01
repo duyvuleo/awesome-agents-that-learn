@@ -157,5 +157,22 @@
   ],
   "older_paper": null,
   "study_question": "If you could afford one more independent test of a promising agent update, would you repeat its training, resample execution trials, or change the task family or language? Which uncertainty would your choice leave unresolved?",
-  "corrections": []
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "note": "Skill Lift Audit v2 counts unscored timeouts as failures. The cutoff policy’s replay gain is 2.65 percentage points and its held-out gain is 0.02 (95% interval −0.85 to +0.90), based on 1,448 cells eligible for split-trial analysis. The original pick reported the v1 figures. Both estimates leave the held-out benefit unresolved.",
+      "sources": [
+        "https://arxiv.org/pdf/2611.33943v2"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "note": "IRTIQA v2 links a public repository with generation scripts, an annotation interface and wrappers for the three frameworks. The release manifest excludes checkpoints, external data, logs and results. The original availability note described the v1 source check.",
+      "sources": [
+        "https://arxiv.org/pdf/2611.34303v2",
+        "https://github.com/Hashmat02/IRTIQA",
+        "https://github.com/Hashmat02/IRTIQA/blob/81d77999c973d918ec3970cb45df2fb743e22890/MANIFEST.md"
+      ]
+    }
+  ]
 }
