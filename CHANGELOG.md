@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 — Testing whether learned changes carry forward
+
+- Added reviews of Memory Loop Failures, LifecycleSkillBench, Executable Skill Learning and DC-Bench. The catalog now contains 239 works, including 26 benchmarks.
+- Extended the evaluation, continual-learning and memory reading routes with examples of unstable repairs, skill updates and decisions that depend on earlier observations.
+
 ## 2026-12-02 — Learning rules, persistent tests and deployment feedback
 
 - Added MemRSI, Self-Regression-Test and Self-Rewarded Exploration, bringing the catalog to 235 works.

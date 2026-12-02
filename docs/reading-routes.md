@@ -50,25 +50,27 @@ How can experience become useful knowledge, a procedure, or a reusable tool?
 
 8. **[StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance](papers.md#streammembench)** — Compare two follow-up answers from the same memory checkpoint. How much does saving the preceding exchange add beyond the observations already stored?
 
-9. **[RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't](papers.md#rag-in-a-trenchcoat)** — Separate competitive recall from applying stored rules; inspect stateless controls, partial-constraint denominators and multi-turn protocol consistency.
+9. **[DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench)** — Hold the current observation fixed and change one earlier event. Compare whether a reader recovers the difference and whether the policy acts on it.
 
-10. **[Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents](papers.md#grepmem)** — Compare lossless episode logs plus offline policy training with structured memory; distinguish lexical access from successful recall, and count checkpoint selection and retrieval costs.
+10. **[RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't](papers.md#rag-in-a-trenchcoat)** — Separate competitive recall from applying stored rules; inspect stateless controls, partial-constraint denominators and multi-turn protocol consistency.
 
-11. **[Evolving Memory, Learning to Meta-Control: Test-Time Adaptation for Experience-augmented LLM Agents](papers.md#omce)** — Compare memory-utility scoring with learning when to retrieve, distill, or skip experience.
+11. **[Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents](papers.md#grepmem)** — Compare lossless episode logs plus offline policy training with structured memory; distinguish lexical access from successful recall, and count checkpoint selection and retrieval costs.
 
-12. **[Route to Remember: Adaptive Memory Selection for LLM Agents](papers.md#route-to-remember)** — Compare external experience routing with learned factual adapters; inspect forgetting, fallback retrieval, and write cost.
+12. **[Evolving Memory, Learning to Meta-Control: Test-Time Adaptation for Experience-augmented LLM Agents](papers.md#omce)** — Compare memory-utility scoring with learning when to retrieve, distill, or skip experience.
 
-13. **[Instant Weight-Space Consolidation for Long-Term Memory in LLMs](papers.md#clam)** — Contrast trained gradient-free consolidation with online adapter fitting; account for the growing episodic store and mixed shared-buffer gains.
+13. **[Route to Remember: Adaptive Memory Selection for LLM Agents](papers.md#route-to-remember)** — Compare external experience routing with learned factual adapters; inspect forgetting, fallback retrieval, and write cost.
 
-14. **[SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning](papers.md#skillrl)** — Contrast external skills with parameter learning and teacher-derived supervision.
+14. **[Instant Weight-Space Consolidation for Long-Term Memory in LLMs](papers.md#clam)** — Contrast trained gradient-free consolidation with online adapter fitting; account for the growing episodic store and mixed shared-buffer gains.
 
-15. **[SkillFlow:Benchmarking Lifelong Skill Discovery and Evolution for Autonomous Agents](papers.md#skillflow)** — Examine whether skill use produces measurable benefit.
+15. **[SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning](papers.md#skillrl)** — Contrast external skills with parameter learning and teacher-derived supervision.
 
-16. **[Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement](papers.md#skill-plus-plus)** — Separate retaining a skill from keeping it selectable as the library grows; compare routing with task success.
+16. **[SkillFlow:Benchmarking Lifelong Skill Discovery and Evolution for Autonomous Agents](papers.md#skillflow)** — Examine whether skill use produces measurable benefit.
 
-17. **[Coalition-Aware Skill Reliability for Self-Evolving Agents](papers.md#coalition-skill-reliability)** — Test whether a useful skill stays useful in another bank or deployment domain.
+17. **[Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement](papers.md#skill-plus-plus)** — Separate retaining a skill from keeping it selectable as the library grows; compare routing with task success.
 
-18. **[Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](papers.md#embodied-harness)** — Trace robot feedback into reusable memory and operational guidance; require refinement/test separation, reset rules and matched retries before attributing held-out transfer or a better improver.
+18. **[Coalition-Aware Skill Reliability for Self-Evolving Agents](papers.md#coalition-skill-reliability)** — Test whether a useful skill stays useful in another bank or deployment domain.
+
+19. **[Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](papers.md#embodied-harness)** — Trace robot feedback into reusable memory and operational guidance; require refinement/test separation, reset rules and matched retries before attributing held-out transfer or a better improver.
 
 
 **Study exercise:** For three methods, write the stored artifact, admission rule, retrieval rule, revision rule, and evidence that reuse helps.
@@ -235,15 +237,17 @@ What experiment would convince you that an agent learned something useful?
 
 12. **[What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](papers.md#skill-lift-audit)** — Ask whether a skill gate still improves outcomes when different trials choose and score its decision.
 
-13. **[Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks](papers.md#trusting-trust-agents)** — Include integrity of the learning signal and persistence of bad updates.
+13. **[Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures)** — Repeat the same memory system before crediting an edit. Follow both the questions repaired and the previous successes lost.
 
-14. **[Safe Personal RSI: Evaluating and Repairing Personal-Agent Updates](papers.md#safe-personal-rsi)** — Compare empirical update gates with static authority rules; distinguish transferred prompt repairs and known-family replays from durable safety guarantees.
+14. **[Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks](papers.md#trusting-trust-agents)** — Include integrity of the learning signal and persistence of bad updates.
 
-15. **[PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents](papers.md#pace)** — Inspect statistical acceptance under noisy feedback and the limits of a per-candidate guarantee.
+15. **[Safe Personal RSI: Evaluating and Repairing Personal-Agent Updates](papers.md#safe-personal-rsi)** — Compare empirical update gates with static authority rules; distinguish transferred prompt repairs and known-family replays from durable safety guarantees.
 
-16. **[The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis)** — Separate proposer headroom from selection reliability and compare search variance with repeated evaluation noise; retain posterior and grader-repair assumptions.
+16. **[PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents](papers.md#pace)** — Inspect statistical acceptance under noisy feedback and the limits of a per-candidate guarantee.
 
-17. **[Beneath the Surface: What We Overlook When We Talk About Agent Evolution](papers.md#beneath-surface-agent-evolution)** — Separate average success, covered tasks, regressions, component interactions and search replication.
+17. **[The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis)** — Separate proposer headroom from selection reliability and compare search variance with repeated evaluation noise; retain posterior and grader-repair assumptions.
+
+18. **[Beneath the Surface: What We Overlook When We Talk About Agent Evolution](papers.md#beneath-surface-agent-evolution)** — Separate average success, covered tasks, regressions, component interactions and search replication.
 
 
 **Study exercise:** Draft a matched frozen baseline, a held-out family split, a budget ledger, and one intervention that could falsify your preferred mechanism.
@@ -287,6 +291,8 @@ Does learning persist when tasks and environments change?
 16. **[When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in Evolving Environments](papers.md#skill-state-maintenance)** — Compare runtime compensation with validated skill repair; count detector misses, rebuilds, negative outcomes and conditional maintenance payback.
 
 17. **[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test)** — Compare how a retained test suite protects old skills with what it costs on new tasks. Check whether separate suites detect edits to shared helpers.
+
+18. **[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench)** — Compare first-pass repairs with final behavior after checkpoint restoration. Count independent change events separately from repeated checks on one stream.
 
 
 **Study exercise:** Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score.

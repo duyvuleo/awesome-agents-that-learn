@@ -8653,5 +8653,151 @@
     "limitations": "The evaluator simulates a user and the environment must support faithful replay. In the reported 113-step research run, seven extra rollouts used 192.5 GPU-hours versus 144.2 for single-rollout training. Held-out simulator gains leave real-user preference learning and performance under irreversible actions open.",
     "review_depth": "full-text",
     "checked": "2026-12-02"
+  },
+  {
+    "id": "memory-loop-failures",
+    "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+    "short_name": "Memory Loop Failures",
+    "date": "2026-11-29",
+    "year": 2026,
+    "kind": "paper",
+    "status": "preprint",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2611.39847",
+    "sources": [
+      "https://arxiv.org/abs/2611.39847",
+      "https://arxiv.org/pdf/2611.39847v1"
+    ],
+    "code_url": null,
+    "code_note": "The reproducibility statement promises harness code, analysis scripts and question-level records. A paper-specific public software release, license and runnable setup could not be verified.",
+    "topics": [
+      "memory",
+      "evaluation",
+      "workflows"
+    ],
+    "scope": "core",
+    "update_targets": [
+      "workflows",
+      "prompts"
+    ],
+    "persistence": "across-tasks",
+    "learning_signal": "Repeated evaluations of the same system reveal unstable answers. Question-level comparisons identify which answers a proposed edit repairs and which previously correct answers it breaks.",
+    "mechanism": "The authors audit successive changes to shared memory components and modify the MemPro search loop. It records stable and fragile outcomes, requests targeted repairs, and can accept a revision when it produces more stable repairs than regressions against its parent.",
+    "evaluation": "On LoCoMo, 22 of 23 accepted MemPro steps fell within twice the standard deviation measured by re-evaluating a fixed version. In a five-run control, the verified-feedback ledger with repair gained 4.76 held-out percentage points over the root, versus 3.24 for unmodified MemPro. The interval for the difference between methods included zero.",
+    "limitations": "The intervention uses the same 154 development questions for diagnosis and acceptance. LoCoMo and Mem-Gallery hold out questions within familiar histories. LongMemEval holds out whole histories. The stage-attribution probe resolves roughly one third of observed failures, and the re-evaluation band is a descriptive noise measure.",
+    "review_depth": "full-text",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "lifecycleskillbench",
+    "title": "Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates",
+    "short_name": "LifecycleSkillBench",
+    "date": "2026-11-29",
+    "year": 2026,
+    "kind": "benchmark",
+    "status": "preprint",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2611.39662",
+    "sources": [
+      "https://arxiv.org/abs/2611.39662",
+      "https://arxiv.org/pdf/2611.39662v1",
+      "https://arxiv.org/src/2611.39662v1/anc/supplementary.zip"
+    ],
+    "code_url": "https://arxiv.org/src/2611.39662v1/anc/supplementary.zip",
+    "code_note": "The versioned arXiv ancillary archive contains core code, frozen records and notices. Its README specifies Python 3.10+ and standard-library verification. The package excludes some appendix pilots and grants no additional redistribution license for project-owned material. Inspected without execution.",
+    "topics": [
+      "skills",
+      "continual-learning",
+      "evaluation",
+      "tools"
+    ],
+    "scope": "core",
+    "update_targets": [
+      "skills"
+    ],
+    "persistence": "across-tasks",
+    "learning_signal": "Changes to facts, interfaces, execution boundaries and policies trigger updates. Public checks, dependency information and replay on affected and protected tasks guide acceptance.",
+    "mechanism": "CoordinateClosure edits selected fields of a reusable skill, checks related fields, and can repair a candidate or restore an earlier checkpoint. The benchmark asks whether the updated skill recovers the affected behavior and still satisfies protected requirements.",
+    "evaluation": "Across four 16-step development streams per arm, coordinate patches passed 63/64 first checks on Qwen versus 44/64 for generic patches, and 55/64 versus 49/64 on GLM. Shared deterministic repair brought every arm to 64/64. In a separate comparison, whole-state rewriting preserved the expected state at 56/64 positions versus 64/64 for the full controller.",
+    "limitations": "The positions within a stream are correlated. State-check acceptance measures a property of the edited artifact. End-to-end success on unseen task families remains open. The 95.6% recorded token saving bundles narrower inputs, patch format, repair and restoration. One failed rewrite lacked usage data.",
+    "review_depth": "full-text",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "continuous-executable-learning",
+    "title": "Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models",
+    "short_name": "Executable Skill Learning",
+    "date": "2026-11-30",
+    "year": 2026,
+    "kind": "paper",
+    "status": "preprint",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2611.40354",
+    "sources": [
+      "https://arxiv.org/abs/2611.40354",
+      "https://arxiv.org/pdf/2611.40354v1",
+      "https://github.com/swedishembedded/continuous-learning-materials",
+      "https://github.com/swedishembedded/continuous-learning-materials/blob/b6ef00a64cce5dca67bedac3e2db78d6323d5e3e/README.md",
+      "https://github.com/swedishembedded/continuous-learning-materials/blob/b6ef00a64cce5dca67bedac3e2db78d6323d5e3e/LICENSE",
+      "https://github.com/swedishembedded/continuous-learning-materials/blob/b6ef00a64cce5dca67bedac3e2db78d6323d5e3e/pyproject.toml"
+    ],
+    "code_url": "https://github.com/swedishembedded/continuous-learning-materials",
+    "code_note": "The paper-pinned GPL-3.0-only materials repository documents recipes, task definitions, verification and analysis. It specifies Python 3.12+, uv and Vim. The paper identifies private training and evaluation records and reports that the iterative Vim adapters were not retained.",
+    "topics": [
+      "model-training",
+      "continual-learning",
+      "self-play",
+      "evaluation"
+    ],
+    "scope": "core",
+    "update_targets": [
+      "model-weights"
+    ],
+    "persistence": "across-tasks",
+    "learning_signal": "A Lua interpreter supplies output labels. For Vim, a larger teacher creates practice tasks from the manual and supplies most successful trajectories, which execution checks against expected file contents.",
+    "mechanism": "The loop collects verified records, trains adapters on a frozen base model and evaluates candidates on earlier and new tasks. A fixed rule determines release. Separately authored examinations measure transfer beyond the generated practice tasks.",
+    "evaluation": "The 4B model’s Lua examination accuracy rose from 5.05% to 13.24% across four generations. In one Vim condition it passed 42 of 1,200 examination attempts across three training seeds, covering 25 of 100 tasks at least once. The shuffled-request control passed none. Later generations did not establish further gains on the independent Vim examination.",
+    "limitations": "Attempts repeat the same tasks, and later seed comparisons share a champion measurement. The paper estimates that plausible later examination gains are below its detection threshold. Clearing the release rule gives limited evidence about retention, and the teacher supplies much of the Vim training signal.",
+    "review_depth": "full-text",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "dc-bench",
+    "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+    "short_name": "DC-Bench",
+    "date": "2026-12-01",
+    "year": 2026,
+    "kind": "benchmark",
+    "status": "preprint",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2612.01503",
+    "sources": [
+      "https://arxiv.org/abs/2612.01503",
+      "https://arxiv.org/pdf/2612.01503v1",
+      "https://dc-bench-memory.github.io/",
+      "https://github.com/dc-bench-memory/dc-bench",
+      "https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/README.md",
+      "https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/LICENSE",
+      "https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/requirements.txt"
+    ],
+    "code_url": "https://github.com/dc-bench-memory/dc-bench",
+    "code_note": "The paper links the author project and MIT-licensed evaluation repository. Its requirements list PyYAML for core analysis. Saved predictions are distributed separately. Fresh inference needs model endpoints. The README documents a rounding difference for full-history action accuracy.",
+    "topics": [
+      "memory",
+      "evaluation",
+      "tools",
+      "applications"
+    ],
+    "scope": "core",
+    "update_targets": [
+      "memory"
+    ],
+    "persistence": "within-task",
+    "learning_signal": "Two fixed histories have the same goal and current observation. Changing one earlier observation or action outcome changes the required next action.",
+    "mechanism": "The same memory is given to a reader and to a decision policy in separate tests. A pair counts only if both histories are answered correctly. DC-Ledger uses a model to select fields whose values could change a decision and keeps those fields alongside recent events.",
+    "evaluation": "Across 800 pairs in eight domains, DC-Ledger reached 64.6% paired accuracy for recovering information and 37.5% for choosing the action. The best of 12 existing memory methods reached 57.5% and 27.9% respectively. Full history scored 76.0% and 41.7%.",
+    "limitations": "The agent sees recorded histories and selects a single next action. The study does not measure exploration or how errors accumulate during live tasks. Five of eight domains are web settings, and explicit action conventions can exclude plausible alternatives. Decision-prompt length excludes the cost of constructing or searching memory.",
+    "review_depth": "full-text",
+    "checked": "2026-12-03"
   }
 ]

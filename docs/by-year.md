@@ -3,6 +3,10 @@
 # Papers by year
 [Overview](../README.md) · [Full annotations](papers.md)
 ## 2026
+- 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench)
+- 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning)
+- 2026-11-29 — [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures)
+- 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench)
 - 2026-11-27 — [Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test)
 - 2026-11-26 — [Agent Learning from Single-Feedback Deployment Experience](papers.md#self-rewarded-exploration)
 - 2026-11-26 — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi)

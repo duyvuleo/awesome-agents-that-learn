@@ -69,6 +69,10 @@
         "why": "Compare two follow-up answers from the same memory checkpoint. How much does saving the preceding exchange add beyond the observations already stored?"
       },
       {
+        "paper": "dc-bench",
+        "why": "Hold the current observation fixed and change one earlier event. Compare whether a reader recovers the difference and whether the policy acts on it."
+      },
+      {
         "paper": "rag-in-a-trenchcoat",
         "why": "Separate competitive recall from applying stored rules; inspect stateless controls, partial-constraint denominators and multi-turn protocol consistency."
       },
@@ -389,6 +393,10 @@
         "why": "Ask whether a skill gate still improves outcomes when different trials choose and score its decision."
       },
       {
+        "paper": "memory-loop-failures",
+        "why": "Repeat the same memory system before crediting an edit. Follow both the questions repaired and the previous successes lost."
+      },
+      {
         "paper": "trusting-trust-agents",
         "why": "Include integrity of the learning signal and persistence of bad updates."
       },
@@ -483,6 +491,10 @@
       {
         "paper": "self-regression-test",
         "why": "Compare how a retained test suite protects old skills with what it costs on new tasks. Check whether separate suites detect edits to shared helpers."
+      },
+      {
+        "paper": "lifecycleskillbench",
+        "why": "Compare first-pass repairs with final behavior after checkpoint restoration. Count independent change events separately from repeated checks on one stream."
       }
     ],
     "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."

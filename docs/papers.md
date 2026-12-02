@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-235 unique works. Catalog updated: 2026-12-02; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+239 unique works. Catalog updated: 2026-12-03; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,6 +13,10 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 | **DC-Bench**<br>[DC-Bench: Does Agent Memory Keep What Decisions Depend On?](https://arxiv.org/abs/2612.01503) | The same memory is given to a reader and to a decision policy in separate tests. A pair counts only if both histories are answered correctly. DC-Ledger uses a model to… | Memory | preprint · full-text | [Notes](#dc-bench) · [Code](https://github.com/dc-bench-memory/dc-bench) |
+| 2026-11-30 | **Executable Skill Learning**<br>[Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](https://arxiv.org/abs/2611.40354) | The loop collects verified records, trains adapters on a frozen base model and evaluates candidates on earlier and new tasks. A fixed rule determines release. Separately… | Model weights | preprint · full-text | [Notes](#continuous-executable-learning) · [Code](https://github.com/swedishembedded/continuous-learning-materials) |
+| 2026-11-29 | **Memory Loop Failures**<br>[Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](https://arxiv.org/abs/2611.39847) | The authors audit successive changes to shared memory components and modify the MemPro search loop. It records stable and fragile outcomes, requests targeted repairs… | Workflows, Prompts / context | preprint · full-text | [Notes](#memory-loop-failures) |
+| 2026-11-29 | **LifecycleSkillBench**<br>[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](https://arxiv.org/abs/2611.39662) | CoordinateClosure edits selected fields of a reusable skill, checks related fields, and can repair a candidate or restore an earlier checkpoint. The benchmark asks… | Skills | preprint · full-text | [Notes](#lifecycleskillbench) · [Code](https://arxiv.org/src/2611.39662v1/anc/supplementary.zip) |
 | 2026-11-27 | **Self-Regression-Test**<br>[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](https://arxiv.org/abs/2611.36802) | Each skill retains a versioned regression suite. A controller runs the suite on candidate edits, allows bounded repair, and periodically refreshes tests as usage… | Skills | preprint · full-text | [Notes](#self-regression-test) |
 | 2026-11-26 | **Self-Rewarded Exploration**<br>[Agent Learning from Single-Feedback Deployment Experience](https://arxiv.org/abs/2611.35765) | Self-Rewarded Exploration updates the policy across a stream of tasks. The actor receives the original task in each replay. The trainer normalizes self-rewards among the… | Model weights | preprint · full-text | [Notes](#self-rewarded-exploration) · [Code](https://github.com/trxcc/SRE) |
 | 2026-11-26 | **MemRSI**<br>[MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) | The current manager proposes a harness revision, trains a candidate from its retained checkpoint, and keeps the new policy and harness together if validation utility… | Model weights, Workflows, Memory | preprint · full-text | [Notes](#memrsi) |
@@ -250,6 +254,94 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2003-09-25 | **Gödel Machine**<br>[Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements](https://arxiv.org/abs/cs/0309048) | Searches programs that construct proofs and self-rewrite proposals. A time-checked target proof must favor executing the present rewrite over continuing the current… | Agent code | technical-report · full-text | [Notes](#goedel-machine) |
 
 ## Full annotations
+
+<a id="dc-bench"></a>
+
+## DC-Bench: Does Agent Memory Keep What Decisions Depend On?
+
+**2026-12-01 · preprint · core · benchmark**
+
+[Primary source](https://arxiv.org/abs/2612.01503)
+
+**Mechanism.** The same memory is given to a reader and to a decision policy in separate tests. A pair counts only if both histories are answered correctly. DC-Ledger uses a model to select fields whose values could change a decision and keeps those fields alongside recent events.
+
+**What changes:** Memory. **Persistence:** within-task. **Learning signal:** Two fixed histories have the same goal and current observation. Changing one earlier observation or action outcome changes the required next action.
+
+**Evaluation.** Across 800 pairs in eight domains, DC-Ledger reached 64.6% paired accuracy for recovering information and 37.5% for choosing the action. The best of 12 existing memory methods reached 57.5% and 27.9% respectively. Full history scored 76.0% and 41.7%.
+
+**Boundary.** The agent sees recorded histories and selects a single next action. The study does not measure exploration or how errors accumulate during live tasks. Five of eight domains are web settings, and explicit action conventions can exclude plausible alternatives. Decision-prompt length excludes the cost of constructing or searching memory.
+
+**Code / data.** [Official artifact](https://github.com/dc-bench-memory/dc-bench) — The paper links the author project and MIT-licensed evaluation repository. Its requirements list PyYAML for core analysis. Saved predictions are distributed separately. Fresh inference needs model endpoints. The README documents a rounding difference for full-history action accuracy.
+
+**Topics:** memory, evaluation, tools, applications. **Reviewed:** full-text · 2026-12-03.
+
+[Source 1](https://arxiv.org/abs/2612.01503) · [Source 2](https://arxiv.org/pdf/2612.01503v1) · [Source 3](https://dc-bench-memory.github.io/) · [Source 4](https://github.com/dc-bench-memory/dc-bench) · [Source 5](https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/README.md) · [Source 6](https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/LICENSE) · [Source 7](https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/requirements.txt)
+
+<a id="continuous-executable-learning"></a>
+
+## Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models
+
+**2026-11-30 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2611.40354)
+
+**Mechanism.** The loop collects verified records, trains adapters on a frozen base model and evaluates candidates on earlier and new tasks. A fixed rule determines release. Separately authored examinations measure transfer beyond the generated practice tasks.
+
+**What changes:** Model weights. **Persistence:** across-tasks. **Learning signal:** A Lua interpreter supplies output labels. For Vim, a larger teacher creates practice tasks from the manual and supplies most successful trajectories, which execution checks against expected file contents.
+
+**Evaluation.** The 4B model’s Lua examination accuracy rose from 5.05% to 13.24% across four generations. In one Vim condition it passed 42 of 1,200 examination attempts across three training seeds, covering 25 of 100 tasks at least once. The shuffled-request control passed none. Later generations did not establish further gains on the independent Vim examination.
+
+**Boundary.** Attempts repeat the same tasks, and later seed comparisons share a champion measurement. The paper estimates that plausible later examination gains are below its detection threshold. Clearing the release rule gives limited evidence about retention, and the teacher supplies much of the Vim training signal.
+
+**Code / data.** [Official artifact](https://github.com/swedishembedded/continuous-learning-materials) — The paper-pinned GPL-3.0-only materials repository documents recipes, task definitions, verification and analysis. It specifies Python 3.12+, uv and Vim. The paper identifies private training and evaluation records and reports that the iterative Vim adapters were not retained.
+
+**Topics:** model-training, continual-learning, self-play, evaluation. **Reviewed:** full-text · 2026-12-03.
+
+[Source 1](https://arxiv.org/abs/2611.40354) · [Source 2](https://arxiv.org/pdf/2611.40354v1) · [Source 3](https://github.com/swedishembedded/continuous-learning-materials) · [Source 4](https://github.com/swedishembedded/continuous-learning-materials/blob/b6ef00a64cce5dca67bedac3e2db78d6323d5e3e/README.md) · [Source 5](https://github.com/swedishembedded/continuous-learning-materials/blob/b6ef00a64cce5dca67bedac3e2db78d6323d5e3e/LICENSE) · [Source 6](https://github.com/swedishembedded/continuous-learning-materials/blob/b6ef00a64cce5dca67bedac3e2db78d6323d5e3e/pyproject.toml)
+
+<a id="memory-loop-failures"></a>
+
+## Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop
+
+**2026-11-29 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2611.39847)
+
+**Mechanism.** The authors audit successive changes to shared memory components and modify the MemPro search loop. It records stable and fragile outcomes, requests targeted repairs, and can accept a revision when it produces more stable repairs than regressions against its parent.
+
+**What changes:** Workflows, Prompts / context. **Persistence:** across-tasks. **Learning signal:** Repeated evaluations of the same system reveal unstable answers. Question-level comparisons identify which answers a proposed edit repairs and which previously correct answers it breaks.
+
+**Evaluation.** On LoCoMo, 22 of 23 accepted MemPro steps fell within twice the standard deviation measured by re-evaluating a fixed version. In a five-run control, the verified-feedback ledger with repair gained 4.76 held-out percentage points over the root, versus 3.24 for unmodified MemPro. The interval for the difference between methods included zero.
+
+**Boundary.** The intervention uses the same 154 development questions for diagnosis and acceptance. LoCoMo and Mem-Gallery hold out questions within familiar histories. LongMemEval holds out whole histories. The stage-attribution probe resolves roughly one third of observed failures, and the re-evaluation band is a descriptive noise measure.
+
+**Code / data.** The reproducibility statement promises harness code, analysis scripts and question-level records. A paper-specific public software release, license and runnable setup could not be verified.
+
+**Topics:** memory, evaluation, workflows. **Reviewed:** full-text · 2026-12-03.
+
+[Source 1](https://arxiv.org/abs/2611.39847) · [Source 2](https://arxiv.org/pdf/2611.39847v1)
+
+<a id="lifecycleskillbench"></a>
+
+## Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates
+
+**2026-11-29 · preprint · core · benchmark**
+
+[Primary source](https://arxiv.org/abs/2611.39662)
+
+**Mechanism.** CoordinateClosure edits selected fields of a reusable skill, checks related fields, and can repair a candidate or restore an earlier checkpoint. The benchmark asks whether the updated skill recovers the affected behavior and still satisfies protected requirements.
+
+**What changes:** Skills. **Persistence:** across-tasks. **Learning signal:** Changes to facts, interfaces, execution boundaries and policies trigger updates. Public checks, dependency information and replay on affected and protected tasks guide acceptance.
+
+**Evaluation.** Across four 16-step development streams per arm, coordinate patches passed 63/64 first checks on Qwen versus 44/64 for generic patches, and 55/64 versus 49/64 on GLM. Shared deterministic repair brought every arm to 64/64. In a separate comparison, whole-state rewriting preserved the expected state at 56/64 positions versus 64/64 for the full controller.
+
+**Boundary.** The positions within a stream are correlated. State-check acceptance measures a property of the edited artifact. End-to-end success on unseen task families remains open. The 95.6% recorded token saving bundles narrower inputs, patch format, repair and restoration. One failed rewrite lacked usage data.
+
+**Code / data.** [Official artifact](https://arxiv.org/src/2611.39662v1/anc/supplementary.zip) — The versioned arXiv ancillary archive contains core code, frozen records and notices. Its README specifies Python 3.10+ and standard-library verification. The package excludes some appendix pilots and grants no additional redistribution license for project-owned material. Inspected without execution.
+
+**Topics:** skills, continual-learning, evaluation, tools. **Reviewed:** full-text · 2026-12-03.
+
+[Source 1](https://arxiv.org/abs/2611.39662) · [Source 2](https://arxiv.org/pdf/2611.39662v1) · [Source 3](https://arxiv.org/src/2611.39662v1/anc/supplementary.zip)
 
 <a id="self-regression-test"></a>
 
