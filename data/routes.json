@@ -231,6 +231,10 @@
       {
         "paper": "context-weight-agent-adaptation",
         "why": "Compare raw replay, weight updates and hybrids under prequential scoring; separate matched task streams from matched compute and test retention."
+      },
+      {
+        "paper": "rebranch",
+        "why": "Compare ordinary execution with learning a recovery action from a failed history. Count the added branch interactions and the gain when no revision is allowed."
       }
     ],
     "exercise": "For each loop, label which information is human-provided, pretrained, environment-verified, or model-judged."
@@ -331,6 +335,10 @@
       {
         "paper": "recurscibench",
         "why": "Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves."
+      },
+      {
+        "paper": "videocoevo",
+        "why": "Trace how a change to diagnostic guidance is evaluated through the solver edits it produces. Compare fixed-policy accuracy and inference cost."
       },
       {
         "paper": "rsibench-infra",
@@ -495,6 +503,10 @@
       {
         "paper": "lifecycleskillbench",
         "why": "Compare first-pass repairs with final behavior after checkpoint restoration. Count independent change events separately from repeated checks on one stream."
+      },
+      {
+        "paper": "continual-orchestration-bench",
+        "why": "Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy."
       }
     ],
     "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."

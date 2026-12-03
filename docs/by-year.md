@@ -3,7 +3,11 @@
 # Papers by year
 [Overview](../README.md) · [Full annotations](papers.md)
 ## 2026
+- 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo)
+- 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch)
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench)
+- 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench)
+- 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch)
 - 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning)
 - 2026-11-29 — [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures)
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench)

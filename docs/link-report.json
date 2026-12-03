@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T22:10:43.591943+00:00",
+  "checked_at_utc": "2026-12-03T22:33:04.161070+00:00",
   "scope": "all-catalog-and-weekly-sources",
   "limitations": "HTTP success and title matching do not validate scientific claims, code completeness, licensing, or reproducibility. Restricted/transient and inconclusive responses require manual review.",
   "results": [
@@ -2656,12 +2656,52 @@
       "title_check": "match"
     },
     {
+      "url": "https://arxiv.org/abs/2612.00604",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.00604",
+      "status": "reachable",
+      "expected_title": "Benchmarking Continual Learning in Orchestration Agents",
+      "observed_title": "Benchmarking Continual Learning in Orchestration Agents",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
       "url": "https://arxiv.org/abs/2612.01503",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2612.01503",
       "status": "reachable",
       "expected_title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
       "observed_title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.01732",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.01732",
+      "status": "reachable",
+      "expected_title": "VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding",
+      "observed_title": "VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.01870",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.01870",
+      "status": "reachable",
+      "expected_title": "ReBranch: Self-Evolving Agents through Retrospective Branching",
+      "observed_title": "ReBranch: Self-Evolving Agents through Retrospective Branching",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02741",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.02741",
+      "status": "reachable",
+      "expected_title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+      "observed_title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
       "title_similarity": 1.0,
       "title_check": "match"
     },
@@ -4998,9 +5038,33 @@
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2612.00604v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.00604v1",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2612.01503v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2612.01503v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.01732v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.01732v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.01870v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.01870v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.02741v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.02741v1",
       "status": "reachable"
     },
     {
@@ -5037,6 +5101,12 @@
       "url": "https://clea-neurips.github.io/",
       "http_status": 200,
       "final_url": "https://clea-neurips.github.io/",
+      "status": "reachable"
+    },
+    {
+      "url": "https://clea-neurips.github.io/#accepted-papers",
+      "http_status": 200,
+      "final_url": "https://clea-neurips.github.io/#accepted-papers",
       "status": "reachable"
     },
     {
@@ -7118,14 +7188,14 @@
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=4a89129e-15f0-4b0d-960a-2c72dfc8e49e",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=b3147392-1ec6-44ac-8222-985789657a21",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=91e15559-d72f-4c3a-ad32-9d9fa62ee12a",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=95cb6c53-3594-4c92-a940-c41cf38029fc",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -7780,21 +7850,21 @@
     {
       "url": "https://www.nature.com/articles/nature24270",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=c0f3ffc1-3ef5-4d6d-9bb7-b2240102ca89",
+      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=2703c24d-3ae8-477c-981e-2add9ab948dc",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=83f865f7-9f08-4b9d-822f-b2d430bf25d3",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=dd01c9ae-b7e1-4d54-b1b9-69f8af764dd4",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=74b48cc5-1a01-4b15-82b7-1db2cfc2c641",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=18d3015c-73e5-457f-82e6-d89323994b38",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -7808,21 +7878,21 @@
     {
       "url": "https://www.nature.com/articles/s41586-025-08661-4",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=2982ed9a-ce36-48e5-8b27-651bdd2c1337",
+      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=db788ef1-0cec-4305-a304-4185189c65ff",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=b2422aa2-7667-4552-9e70-093cb520c09b",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=c139b75b-9e95-4bc0-899d-1f32ddf4b985",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=09e8a0bd-0250-47f1-ae8d-5bc4e77a9686",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=3910358a-be5d-4b00-be40-242f870c6288",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },

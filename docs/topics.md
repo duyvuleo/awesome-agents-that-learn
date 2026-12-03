@@ -57,8 +57,10 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="memory"></a>
 
-## Memory and experience (108)
+## Memory and experience (110)
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
+- 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
+- 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
 - 2026-11-29 — [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures) · core · preprint
 - 2026-11-26 — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi) · core · preprint
 - 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness) · core · preprint
@@ -117,7 +119,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-08-27 — [Memory Anchors for Continual Robot Learning](papers.md#memory-anchors) · core · preprint
 - 2026-08-23 — [Coalition-Aware Skill Reliability for Self-Evolving Agents](papers.md#coalition-skill-reliability) · core · preprint
 - 2026-08-23 — [When Not to Imitate: Boundary-Aware Skill Memory for Reliable Tool-Use LLM Agents](papers.md#basm) · core · peer-reviewed
-- 2026-08-17 — [HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory](papers.md#hyperskill) · core · preprint
+- 2026-08-17 — [HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory](papers.md#hyperskill) · core · peer-reviewed
 - 2026-08-04 — [PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents](papers.md#past-bench) · core · preprint
 - 2026-07-31 — [AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?](papers.md#agentstream) · core · preprint
 - 2026-06-12 — [StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance](papers.md#streammembench) · core · peer-reviewed
@@ -205,7 +207,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-09-02 — [MASkills: Continual Skills Optimization for Multi-Agent LLM Systems](papers.md#maskills) · core · peer-reviewed
 - 2026-08-23 — [Coalition-Aware Skill Reliability for Self-Evolving Agents](papers.md#coalition-skill-reliability) · core · preprint
 - 2026-08-23 — [When Not to Imitate: Boundary-Aware Skill Memory for Reliable Tool-Use LLM Agents](papers.md#basm) · core · peer-reviewed
-- 2026-08-17 — [HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory](papers.md#hyperskill) · core · preprint
+- 2026-08-17 — [HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory](papers.md#hyperskill) · core · peer-reviewed
 - 2026-08-04 — [PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents](papers.md#past-bench) · core · preprint
 - 2026-08-04 — [GDPevo: Evaluating Agent Self-Evolution on Real Business Tasks](papers.md#gdpevo) · core · preprint
 - 2026-07-31 — [AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?](papers.md#agentstream) · core · preprint
@@ -237,8 +239,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="tools"></a>
 
-## Tool creation and learning (26)
+## Tool creation and learning (27)
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
+- 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench) · core · preprint
 - 2026-11-24 — [VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations](papers.md#vise) · core · preprint
 - 2026-11-03 — [Stabilizing On-Policy Targeted Guidance in Agentic Reinforcement Learning](papers.md#targeted-guidance) · core · preprint
@@ -309,7 +312,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="workflows"></a>
 
-## Workflow improvement (43)
+## Workflow improvement (44)
+- 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
 - 2026-11-29 — [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures) · core · preprint
 - 2026-11-25 — [IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](papers.md#irtiqa) · core · preprint
 - 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness) · core · preprint
@@ -356,7 +360,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="architecture"></a>
 
-## Agent architecture (56)
+## Agent architecture (57)
+- 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
 - 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness) · core · preprint
 - 2026-11-17 — [The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis) · core · preprint
 - 2026-11-17 — [GRAFT: Execution-Guided Genetic Recombination for Agent Design](papers.md#graft) · core · preprint
@@ -416,7 +421,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="model-training"></a>
 
-## Learning in model weights (79)
+## Learning in model weights (81)
+- 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
+- 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
 - 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning) · core · preprint
 - 2026-11-26 — [Agent Learning from Single-Feedback Deployment Experience](papers.md#self-rewarded-exploration) · core · preprint
 - 2026-11-26 — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi) · core · preprint
@@ -528,7 +535,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="continual-learning"></a>
 
-## Continual and lifelong learning (66)
+## Continual and lifelong learning (67)
+- 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
 - 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning) · core · preprint
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench) · core · preprint
 - 2026-11-27 — [Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test) · core · preprint
@@ -598,7 +606,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="recursive-improvement"></a>
 
-## Improving the improver (34)
+## Improving the improver (35)
+- 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
 - 2026-11-26 — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi) · core · preprint
 - 2026-11-24 — [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](papers.md#recurscibench) · core · preprint
 - 2026-11-20 — [CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](papers.md#coevobench) · core · preprint
@@ -636,8 +645,12 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="evaluation"></a>
 
-## Evaluation and negative results (152)
+## Evaluation and negative results (156)
+- 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
+- 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
+- 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
+- 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
 - 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning) · core · preprint
 - 2026-11-29 — [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures) · core · preprint
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench) · core · preprint
@@ -818,7 +831,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="applications"></a>
 
-## Applied learning agents (64)
+## Applied learning agents (66)
+- 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
+- 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
 - 2026-11-26 — [Agent Learning from Single-Feedback Deployment Experience](papers.md#self-rewarded-exploration) · core · preprint
 - 2026-11-25 — [IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](papers.md#irtiqa) · core · preprint

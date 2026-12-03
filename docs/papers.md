@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-239 unique works. Catalog updated: 2026-12-03; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+243 unique works. Catalog updated: 2026-12-04; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,7 +13,11 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 | **VideoCoEvo**<br>[VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](https://arxiv.org/abs/2612.01732) | An editor changes a long-video question-answering harness under frozen model weights. After three valid rounds without an accepted edit, a reflection step can propose a… | Agent code, Prompts / context, Workflows | preprint · full-text | [Notes](#videocoevo) |
+| 2026-12-01 | **ReBranch**<br>[ReBranch: Self-Evolving Agents through Retrospective Branching](https://arxiv.org/abs/2612.01870) | One policy learns both to act and to propose where and how to change a failed trajectory. The controller sees the completed failure. Execution resumes from the restored… | Model weights | preprint · full-text | [Notes](#rebranch) |
 | 2026-12-01 | **DC-Bench**<br>[DC-Bench: Does Agent Memory Keep What Decisions Depend On?](https://arxiv.org/abs/2612.01503) | The same memory is given to a reader and to a decision policy in separate tests. A pair counts only if both histories are answered correctly. DC-Ledger uses a model to… | Memory | preprint · full-text | [Notes](#dc-bench) · [Code](https://github.com/dc-bench-memory/dc-bench) |
+| 2026-12-01 | **Continual Orchestration Bench**<br>[Benchmarking Continual Learning in Orchestration Agents](https://arxiv.org/abs/2612.00604) | Two fixed streams interleave recurring workflows. The simulated world and model context reset between requests, while stored experience can persist. After 32 requests… | Memory | peer-reviewed · full-text | [Notes](#continual-orchestration-bench) |
+| 2026-12-01 | **CogArch**<br>[CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](https://arxiv.org/abs/2612.02741) | Four specialist adapters independently answer each question. A coordinator adapter learns which candidate to submit. After each 100-problem practice cycle, the team… | Model weights, Memory | preprint · full-text | [Notes](#cogarch) |
 | 2026-11-30 | **Executable Skill Learning**<br>[Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](https://arxiv.org/abs/2611.40354) | The loop collects verified records, trains adapters on a frozen base model and evaluates candidates on earlier and new tasks. A fixed rule determines release. Separately… | Model weights | preprint · full-text | [Notes](#continuous-executable-learning) · [Code](https://github.com/swedishembedded/continuous-learning-materials) |
 | 2026-11-29 | **Memory Loop Failures**<br>[Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](https://arxiv.org/abs/2611.39847) | The authors audit successive changes to shared memory components and modify the MemPro search loop. It records stable and fragile outcomes, requests targeted repairs… | Workflows, Prompts / context | preprint · full-text | [Notes](#memory-loop-failures) |
 | 2026-11-29 | **LifecycleSkillBench**<br>[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](https://arxiv.org/abs/2611.39662) | CoordinateClosure edits selected fields of a reusable skill, checks related fields, and can repair a candidate or restore an earlier checkpoint. The benchmark asks… | Skills | preprint · full-text | [Notes](#lifecycleskillbench) · [Code](https://arxiv.org/src/2611.39662v1/anc/supplementary.zip) |
@@ -130,7 +134,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2026-08-23 | **BASM**<br>[When Not to Imitate: Boundary-Aware Skill Memory for Reliable Tool-Use LLM Agents](https://arxiv.org/abs/2608.22339) | Builds a fixed seven-field skill library from procedural examples and boundary evidence. Retrieval exposes relevant applicability, risk, avoidance and recovery text… | Skills, Memory | peer-reviewed · full-text | [Notes](#basm) |
 | 2026-08-22 | **CIDER**<br>[CIDER: Continual Interactive Distillation for Embodied Reinforcement Learning](https://arxiv.org/abs/2608.21899) | Learns one shared visuomotor actor by interleaving current-task human-assisted RL with reverse-KL distillation on archived past states. A frozen copy of the accumulated… | Model weights | preprint · full-text | [Notes](#cider) |
 | 2026-08-20 | **Phantom Gains**<br>[Phantom Gains: Auditing Self-Improvement Against a Measured Null](https://arxiv.org/abs/2608.20290) | Measures apparent per-problem changes in frozen-model controls before interpreting changes after self-training. It uses sampled solve rates, a hysteresis-based… | Analysis / no retained update | preprint · full-text | [Notes](#phantom-gains) · [Code](https://github.com/chengxuphd/phantom-gains) |
-| 2026-08-17 | **HyperSkill**<br>[HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory](https://arxiv.org/abs/2608.16114) | Stores task decompositions and reusable natural-language skills in trajectory hyperedges. Task-level and subtask-level retrieval select lessons, while co-occurrence… | Skills, Memory | preprint · full-text | [Notes](#hyperskill) · [Code](https://github.com/rux001/HyperSkill) |
+| 2026-08-17 | **HyperSkill**<br>[HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory](https://arxiv.org/abs/2608.16114) | Stores task decompositions and reusable natural-language skills in trajectory hyperedges. Task-level and subtask-level retrieval select lessons, while co-occurrence… | Skills, Memory | peer-reviewed · full-text | [Notes](#hyperskill) · [Code](https://github.com/rux001/HyperSkill) |
 | 2026-08-09 | **Hierarchical improvement**<br>[Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses](https://arxiv.org/abs/2608.08466) | Uses one frozen model in separate task, evolver and meta-evolver contexts. The evolver rewrites a task-family harness; the meta-evolver edits its search strategy.… | Agent code, Workflows | preprint · full-text | [Notes](#hierarchical-self-improvement) · [Code](https://github.com/TailinZhou/hsi) |
 | 2026-08-05 | **EvolveNet**<br>[EvolveNet: Collaborative Harness Evolution for Agent Self-Improvement](https://arxiv.org/abs/2608.04968) | Clients modify a shared executable harness using frozen models; a server integrates globally useful and domain-conditional edits, validates the merge, and redistributes… | Agent code, Workflows | preprint · full-text | [Notes](#evolvenet) · [Code](https://github.com/junnie00/EvolveNet) |
 | 2026-08-04 | **PAST-Bench**<br>[PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents](https://arxiv.org/abs/2608.04003) | Evaluates persistent personal agents on ordered fresh-session task families, pairing access to retained state with a matched persistence-off condition. It measures… | Memory, Skills | preprint · full-text | [Notes](#past-bench) · [Code](https://github.com/Gen-Verse/PAST-Bench) |
@@ -255,6 +259,50 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## Full annotations
 
+<a id="videocoevo"></a>
+
+## VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding
+
+**2026-12-01 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.01732)
+
+**Mechanism.** An editor changes a long-video question-answering harness under frozen model weights. After three valid rounds without an accepted edit, a reflection step can propose a new diagnostic policy. The two policies guide edits from the same parent under matched editor settings and budgets. Fixed selection rules determine which changes persist.
+
+**What changes:** Agent code, Prompts / context, Workflows. **Persistence:** across-tasks. **Learning signal:** Training failures and execution traces guide the diagnostic policy. Repairs, newly broken answers and estimated inference cost on paired validation questions guide both harness selection and revisions to the diagnostic guidance.
+
+**Evaluation.** Across five long-video benchmarks, mean accuracy rose from 76.48% initially to 80.28% with co-evolution, versus 78.98% when the diagnostic policy stayed fixed. Over ten rounds, the mean validation regression rate was 6.55% with evolving guidance and 8.36% with fixed guidance, with similar targeted repair rates.
+
+**Boundary.** The main five-benchmark comparison covers 3,269 questions. On the separate 1,496-question resource comparison, the evolved solver used 1.53 times the initial nominal inference cost and 61.70 versus 34.17 frames per question. The diagnostic comparison supports an effect in this search setting. Averaging successive rounds does not measure variability across independent searches.
+
+**Code / data.** Appendix B identifies component models, tool limits and cost accounting. The paper promises exact dataset splits. A paper-specific implementation, license and runnable setup could not be verified.
+
+**Topics:** recursive-improvement, workflows, evaluation, applications. **Reviewed:** full-text · 2026-12-04.
+
+[Source 1](https://arxiv.org/abs/2612.01732) · [Source 2](https://arxiv.org/pdf/2612.01732v1)
+
+<a id="rebranch"></a>
+
+## ReBranch: Self-Evolving Agents through Retrospective Branching
+
+**2026-12-01 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.01870)
+
+**Mechanism.** One policy learns both to act and to propose where and how to change a failed trajectory. The controller sees the completed failure. Execution resumes from the restored prefix and receives the replacement action. The branch reward trains the proposal tokens. The next training batch uses failures from the updated policy.
+
+**What changes:** Model weights. **Persistence:** both. **Learning signal:** Failed episodes supply revision tasks. The environment scores an alternative action and its continuation using the original task reward. Teacher demonstrations initialize execution and revision before reinforcement learning.
+
+**Evaluation.** Qwen3-4B averaged 78.1% direct success over WebShop, ScienceWorld and ALFWorld, versus 76.4% for GRPO with the same initialization. Allowing one revision gave 88.3% and 79.6%, respectively. On 100 fixed ScienceWorld failures, ReBranch recovered 32% versus 17% for retry, while mean task score fell from 33.99 for retry to 29.18.
+
+**Boundary.** The main comparison lacks paired uncertainty estimates and does not isolate additional branch compute. One revision requires an environment that can restore prior state. The fixed-failure test uses one frozen controller and executor pair, and a successful recovery need not preserve partial progress.
+
+**Code / data.** The preprint specifies demonstrations, training settings, replay budgets and ablations. A paper-specific public implementation, license and runnable configuration could not be verified.
+
+**Topics:** model-training, evaluation, applications. **Reviewed:** full-text · 2026-12-04.
+
+[Source 1](https://arxiv.org/abs/2612.01870) · [Source 2](https://arxiv.org/pdf/2612.01870v1)
+
 <a id="dc-bench"></a>
 
 ## DC-Bench: Does Agent Memory Keep What Decisions Depend On?
@@ -276,6 +324,50 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** memory, evaluation, tools, applications. **Reviewed:** full-text · 2026-12-03.
 
 [Source 1](https://arxiv.org/abs/2612.01503) · [Source 2](https://arxiv.org/pdf/2612.01503v1) · [Source 3](https://dc-bench-memory.github.io/) · [Source 4](https://github.com/dc-bench-memory/dc-bench) · [Source 5](https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/README.md) · [Source 6](https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/LICENSE) · [Source 7](https://github.com/dc-bench-memory/dc-bench/blob/ccd5fca193e3a46cee8efc6b01b6244ac179dd36/requirements.txt)
+
+<a id="continual-orchestration-bench"></a>
+
+## Benchmarking Continual Learning in Orchestration Agents
+
+**2026-12-01 · peer-reviewed · NeurIPS 2026 CLEA Workshop (accepted poster) · core · benchmark**
+
+[Primary source](https://arxiv.org/abs/2612.00604)
+
+**Mechanism.** Two fixed streams interleave recurring workflows. The simulated world and model context reset between requests, while stored experience can persist. After 32 requests the governing policies change. A privileged control selects a prior successful trajectory using the correct workflow-family and policy-version labels.
+
+**What changes:** Memory. **Persistence:** across-tasks. **Learning signal:** Each episode supplies a strict-success bit and a coarse failure category. The agent can carry past requests and outcomes forward. A policy change appears in the simulated service records.
+
+**Evaluation.** On the first 64-episode Claude Sonnet 5 stream, compact history passed 54 tasks versus 43 for a memoryless agent. Privileged retrieval passed 52 but earned the highest mean reward (0.71 versus 0.54 for compact history), because its successes used fewer calls. Even this control lost reward when the rules changed.
+
+**Boundary.** The authors ran each method once per stream. All four families in a stream change policy together, with eight later observations per family. The design cannot separate stale-memory effects from policy difficulty or episode order. The reward excludes memory-update and monetary costs.
+
+**Code / data.** Appendix H describes a planned benchmark and experiment release. A public paper-specific software bundle, license and runnable setup could not be verified. The CLEA program confirms workshop poster acceptance.
+
+**Topics:** continual-learning, memory, tools, evaluation. **Reviewed:** full-text · 2026-12-04.
+
+[Source 1](https://arxiv.org/abs/2612.00604) · [Source 2](https://arxiv.org/pdf/2612.00604v1) · [Source 3](https://clea-neurips.github.io/#accepted-papers)
+
+<a id="cogarch"></a>
+
+## CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team
+
+**2026-12-01 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.02741)
+
+**Mechanism.** Four specialist adapters independently answer each question. A coordinator adapter learns which candidate to submit. After each 100-problem practice cycle, the team updates its adapters using outcomes and replay. In the memory condition the specialists also receive similar earlier episodes, including past errors and corrections.
+
+**What changes:** Model weights, Memory. **Persistence:** across-tasks. **Learning signal:** Binary grades on submitted practice answers and candidate answers from teammates supply feedback. During code selection the coordinator can also see execution evidence.
+
+**Evaluation.** On eight benchmarks, the team without episodic memory averaged 64.1% versus 61.6% with memory. Its mean was higher on each benchmark. Its overall lead over nine-sample voting (62.5%) came from the two code benchmarks. Neutralizing the persona prompts left the full team’s average at 61.6%.
+
+**Boundary.** The memory comparison used three seeds per condition (p = 0.057 for the mean difference), one 1.5B backbone and similarity retrieval of whole episodes. Multiple benchmark comparisons were uncorrected. The study lacks a trained single-model baseline and an execution-based code selector under the same budget.
+
+**Code / data.** The authors describe the training protocol, registration and deviations. The linked tools are dependencies. A public study-specific repository, timestamped registration record, license and runnable setup could not be verified.
+
+**Topics:** model-training, memory, architecture, evaluation. **Reviewed:** full-text · 2026-12-04.
+
+[Source 1](https://arxiv.org/abs/2612.02741) · [Source 2](https://arxiv.org/pdf/2612.02741v1)
 
 <a id="continuous-executable-learning"></a>
 
@@ -2839,7 +2931,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory
 
-**2026-08-17 · preprint · core · paper**
+**2026-08-17 · peer-reviewed · NeurIPS 2026 CLEA Workshop (accepted poster) · core · paper**
 
 [Primary source](https://arxiv.org/abs/2608.16114)
 
@@ -2855,7 +2947,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **Topics:** skills, memory. **Reviewed:** full-text · 2026-11-09.
 
-[Source 1](https://arxiv.org/abs/2608.16114) · [Source 2](https://arxiv.org/pdf/2608.16114v1) · [Source 3](https://github.com/rux001/HyperSkill)
+[Source 1](https://arxiv.org/abs/2608.16114) · [Source 2](https://arxiv.org/pdf/2608.16114v1) · [Source 3](https://github.com/rux001/HyperSkill) · [Source 4](https://clea-neurips.github.io/#accepted-papers)
 
 <a id="hierarchical-self-improvement"></a>
 

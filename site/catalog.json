@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -44,6 +44,75 @@
   },
   "papers": [
     {
+      "id": "videocoevo",
+      "title": "VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding",
+      "short_name": "VideoCoEvo",
+      "date": "2026-12-01",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.01732",
+      "sources": [
+        "https://arxiv.org/abs/2612.01732",
+        "https://arxiv.org/pdf/2612.01732v1"
+      ],
+      "code_url": null,
+      "code_note": "Appendix B identifies component models, tool limits and cost accounting. The paper promises exact dataset splits. A paper-specific implementation, license and runnable setup could not be verified.",
+      "topics": [
+        "recursive-improvement",
+        "workflows",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "agent-code",
+        "prompts",
+        "workflows"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Training failures and execution traces guide the diagnostic policy. Repairs, newly broken answers and estimated inference cost on paired validation questions guide both harness selection and revisions to the diagnostic guidance.",
+      "mechanism": "An editor changes a long-video question-answering harness under frozen model weights. After three valid rounds without an accepted edit, a reflection step can propose a new diagnostic policy. The two policies guide edits from the same parent under matched editor settings and budgets. Fixed selection rules determine which changes persist.",
+      "evaluation": "Across five long-video benchmarks, mean accuracy rose from 76.48% initially to 80.28% with co-evolution, versus 78.98% when the diagnostic policy stayed fixed. Over ten rounds, the mean validation regression rate was 6.55% with evolving guidance and 8.36% with fixed guidance, with similar targeted repair rates.",
+      "limitations": "The main five-benchmark comparison covers 3,269 questions. On the separate 1,496-question resource comparison, the evolved solver used 1.53 times the initial nominal inference cost and 61.70 versus 34.17 frames per question. The diagnostic comparison supports an effect in this search setting. Averaging successive rounds does not measure variability across independent searches.",
+      "review_depth": "full-text",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "rebranch",
+      "title": "ReBranch: Self-Evolving Agents through Retrospective Branching",
+      "short_name": "ReBranch",
+      "date": "2026-12-01",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.01870",
+      "sources": [
+        "https://arxiv.org/abs/2612.01870",
+        "https://arxiv.org/pdf/2612.01870v1"
+      ],
+      "code_url": null,
+      "code_note": "The preprint specifies demonstrations, training settings, replay budgets and ablations. A paper-specific public implementation, license and runnable configuration could not be verified.",
+      "topics": [
+        "model-training",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights"
+      ],
+      "persistence": "both",
+      "learning_signal": "Failed episodes supply revision tasks. The environment scores an alternative action and its continuation using the original task reward. Teacher demonstrations initialize execution and revision before reinforcement learning.",
+      "mechanism": "One policy learns both to act and to propose where and how to change a failed trajectory. The controller sees the completed failure. Execution resumes from the restored prefix and receives the replacement action. The branch reward trains the proposal tokens. The next training batch uses failures from the updated policy.",
+      "evaluation": "Qwen3-4B averaged 78.1% direct success over WebShop, ScienceWorld and ALFWorld, versus 76.4% for GRPO with the same initialization. Allowing one revision gave 88.3% and 79.6%, respectively. On 100 fixed ScienceWorld failures, ReBranch recovered 32% versus 17% for retry, while mean task score fell from 33.99 for retry to 29.18.",
+      "limitations": "The main comparison lacks paired uncertainty estimates and does not isolate additional branch compute. One revision requires an environment that can restore prior state. The fixed-failure test uses one frozen controller and executor pair, and a successful recovery need not preserve partial progress.",
+      "review_depth": "full-text",
+      "checked": "2026-12-04"
+    },
+    {
       "id": "dc-bench",
       "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
       "short_name": "DC-Bench",
@@ -81,6 +150,76 @@
       "limitations": "The agent sees recorded histories and selects a single next action. The study does not measure exploration or how errors accumulate during live tasks. Five of eight domains are web settings, and explicit action conventions can exclude plausible alternatives. Decision-prompt length excludes the cost of constructing or searching memory.",
       "review_depth": "full-text",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "continual-orchestration-bench",
+      "title": "Benchmarking Continual Learning in Orchestration Agents",
+      "short_name": "Continual Orchestration Bench",
+      "date": "2026-12-01",
+      "year": 2026,
+      "kind": "benchmark",
+      "status": "peer-reviewed",
+      "venue": "NeurIPS 2026 CLEA Workshop (accepted poster)",
+      "url": "https://arxiv.org/abs/2612.00604",
+      "sources": [
+        "https://arxiv.org/abs/2612.00604",
+        "https://arxiv.org/pdf/2612.00604v1",
+        "https://clea-neurips.github.io/#accepted-papers"
+      ],
+      "code_url": null,
+      "code_note": "Appendix H describes a planned benchmark and experiment release. A public paper-specific software bundle, license and runnable setup could not be verified. The CLEA program confirms workshop poster acceptance.",
+      "topics": [
+        "continual-learning",
+        "memory",
+        "tools",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "memory"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Each episode supplies a strict-success bit and a coarse failure category. The agent can carry past requests and outcomes forward. A policy change appears in the simulated service records.",
+      "mechanism": "Two fixed streams interleave recurring workflows. The simulated world and model context reset between requests, while stored experience can persist. After 32 requests the governing policies change. A privileged control selects a prior successful trajectory using the correct workflow-family and policy-version labels.",
+      "evaluation": "On the first 64-episode Claude Sonnet 5 stream, compact history passed 54 tasks versus 43 for a memoryless agent. Privileged retrieval passed 52 but earned the highest mean reward (0.71 versus 0.54 for compact history), because its successes used fewer calls. Even this control lost reward when the rules changed.",
+      "limitations": "The authors ran each method once per stream. All four families in a stream change policy together, with eight later observations per family. The design cannot separate stale-memory effects from policy difficulty or episode order. The reward excludes memory-update and monetary costs.",
+      "review_depth": "full-text",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cogarch",
+      "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+      "short_name": "CogArch",
+      "date": "2026-12-01",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.02741",
+      "sources": [
+        "https://arxiv.org/abs/2612.02741",
+        "https://arxiv.org/pdf/2612.02741v1"
+      ],
+      "code_url": null,
+      "code_note": "The authors describe the training protocol, registration and deviations. The linked tools are dependencies. A public study-specific repository, timestamped registration record, license and runnable setup could not be verified.",
+      "topics": [
+        "model-training",
+        "memory",
+        "architecture",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights",
+        "memory"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Binary grades on submitted practice answers and candidate answers from teammates supply feedback. During code selection the coordinator can also see execution evidence.",
+      "mechanism": "Four specialist adapters independently answer each question. A coordinator adapter learns which candidate to submit. After each 100-problem practice cycle, the team updates its adapters using outcomes and replay. In the memory condition the specialists also receive similar earlier episodes, including past errors and corrections.",
+      "evaluation": "On eight benchmarks, the team without episodic memory averaged 64.1% versus 61.6% with memory. Its mean was higher on each benchmark. Its overall lead over nine-sample voting (62.5%) came from the two code benchmarks. Neutralizing the persona prompts left the full team’s average at 61.6%.",
+      "limitations": "The memory comparison used three seeds per condition (p = 0.057 for the mean difference), one 1.5B backbone and similarity retrieval of whole episodes. Multiple benchmark comparisons were uncorrected. The study lacks a trained single-model baseline and an execution-based code selector under the same budget.",
+      "review_depth": "full-text",
+      "checked": "2026-12-04"
     },
     {
       "id": "continuous-executable-learning",
@@ -4411,13 +4550,14 @@
       "date": "2026-08-17",
       "year": 2026,
       "kind": "paper",
-      "status": "preprint",
-      "venue": "",
+      "status": "peer-reviewed",
+      "venue": "NeurIPS 2026 CLEA Workshop (accepted poster)",
       "url": "https://arxiv.org/abs/2608.16114",
       "sources": [
         "https://arxiv.org/abs/2608.16114",
         "https://arxiv.org/pdf/2608.16114v1",
-        "https://github.com/rux001/HyperSkill"
+        "https://github.com/rux001/HyperSkill",
+        "https://clea-neurips.github.io/#accepted-papers"
       ],
       "code_url": "https://github.com/rux001/HyperSkill",
       "code_note": "Official paper-linked repository and setup/runner README inspected on 2026-11-09; no code, models or benchmark data executed or downloaded. Source availability is not an independent reproduction.",
@@ -10255,6 +10395,10 @@
         {
           "paper": "context-weight-agent-adaptation",
           "why": "Compare raw replay, weight updates and hybrids under prequential scoring; separate matched task streams from matched compute and test retention."
+        },
+        {
+          "paper": "rebranch",
+          "why": "Compare ordinary execution with learning a recovery action from a failed history. Count the added branch interactions and the gain when no revision is allowed."
         }
       ],
       "exercise": "For each loop, label which information is human-provided, pretrained, environment-verified, or model-judged."
@@ -10355,6 +10499,10 @@
         {
           "paper": "recurscibench",
           "why": "Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves."
+        },
+        {
+          "paper": "videocoevo",
+          "why": "Trace how a change to diagnostic guidance is evaluated through the solver edits it produces. Compare fixed-policy accuracy and inference cost."
         },
         {
           "paper": "rsibench-infra",
@@ -10519,6 +10667,10 @@
         {
           "paper": "lifecycleskillbench",
           "why": "Compare first-pass repairs with final behavior after checkpoint restoration. Count independent change events separately from repeated checks on one stream."
+        },
+        {
+          "paper": "continual-orchestration-bench",
+          "why": "Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy."
         }
       ],
       "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."

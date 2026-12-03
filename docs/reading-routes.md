@@ -142,6 +142,8 @@ Where does supervision come from when a model helps generate its own training da
 
 12. **[Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both](papers.md#context-weight-agent-adaptation)** — Compare raw replay, weight updates and hybrids under prequential scoring; separate matched task streams from matched compute and test retention.
 
+13. **[ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch)** — Compare ordinary execution with learning a recovery action from a failed history. Count the added branch interactions and the gain when no revision is allowed.
+
 
 **Study exercise:** For each loop, label which information is human-provided, pretrained, environment-verified, or model-judged.
 
@@ -202,7 +204,9 @@ Does a method change only the solver, or also the process that improves it?
 
 13. **[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](papers.md#recurscibench)** — Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves.
 
-14. **[RSIBench-Infra: Can Agents Optimize Training and Inference Infrastructure at Production Scale?](papers.md#rsibench-infra)** — Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries.
+14. **[VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo)** — Trace how a change to diagnostic guidance is evaluated through the solver edits it produces. Compare fixed-policy accuracy and inference cost.
+
+15. **[RSIBench-Infra: Can Agents Optimize Training and Inference Infrastructure at Production Scale?](papers.md#rsibench-infra)** — Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries.
 
 
 **Study exercise:** Draw the solver, proposer, selector, and evaluator separately. Highlight what can change and what evidence would demonstrate improvement of the improver.
@@ -293,6 +297,8 @@ Does learning persist when tasks and environments change?
 17. **[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test)** — Compare how a retained test suite protects old skills with what it costs on new tasks. Check whether separate suites detect edits to shared helpers.
 
 18. **[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench)** — Compare first-pass repairs with final behavior after checkpoint restoration. Count independent change events separately from repeated checks on one stream.
+
+19. **[Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench)** — Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy.
 
 
 **Study exercise:** Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score.

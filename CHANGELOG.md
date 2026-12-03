@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 — Revision, retrieval and learned selection
+
+- Added ReBranch, Continual Orchestration Bench, VideoCoEvo and CogArch, bringing the catalog to 243 works. Extended the model-learning, continual-learning and recursive-improvement routes.
+- Confirmed HyperSkill’s NeurIPS 2026 CLEA workshop poster acceptance from the workshop program.
+
 ## 2026-12-03 — Testing whether learned changes carry forward
 
 - Added reviews of Memory Loop Failures, LifecycleSkillBench, Executable Skill Learning and DC-Bench. The catalog now contains 239 works, including 26 benchmarks.
