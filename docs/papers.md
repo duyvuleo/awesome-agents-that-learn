@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-243 unique works. Catalog updated: 2026-12-04; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+247 unique works. Catalog updated: 2026-12-07; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,8 +13,11 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | **SC2SE**<br>[From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](https://arxiv.org/abs/2612.03069) | With model weights fixed, agents solve problems, check intermediate steps and revise a reusable library of guidance. Subsequent rounds use the library for their first… | Skills, Prompts / context | preprint · full-text | [Notes](#sc2se) · [Code](https://github.com/TicusFFF/SC2SE) |
+| 2026-12-02 | **EmbodiEvo**<br>[EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) | A frozen model maintains a graph of states and the experiences that connect them. It retrieves paths from the current state toward the goal, then jointly edits state… | Memory, Skills | preprint · full-text | [Notes](#embodievo) |
 | 2026-12-01 | **VideoCoEvo**<br>[VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](https://arxiv.org/abs/2612.01732) | An editor changes a long-video question-answering harness under frozen model weights. After three valid rounds without an accepted edit, a reflection step can propose a… | Agent code, Prompts / context, Workflows | preprint · full-text | [Notes](#videocoevo) |
 | 2026-12-01 | **ReBranch**<br>[ReBranch: Self-Evolving Agents through Retrospective Branching](https://arxiv.org/abs/2612.01870) | One policy learns both to act and to propose where and how to change a failed trajectory. The controller sees the completed failure. Execution resumes from the restored… | Model weights | preprint · full-text | [Notes](#rebranch) |
+| 2026-12-01 | **EvidenceTree**<br>[EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](https://arxiv.org/abs/2612.02770) | The host binds the claim, test, error allocation and protected resource before verification. A persistent ledger retains inconclusive outcomes across retries. The… | Analysis / no retained update | peer-reviewed · full-text | [Notes](#evidencetree) · [Code](https://github.com/carbonforgeAI/EvidenceTree) |
 | 2026-12-01 | **DC-Bench**<br>[DC-Bench: Does Agent Memory Keep What Decisions Depend On?](https://arxiv.org/abs/2612.01503) | The same memory is given to a reader and to a decision policy in separate tests. A pair counts only if both histories are answered correctly. DC-Ledger uses a model to… | Memory | preprint · full-text | [Notes](#dc-bench) · [Code](https://github.com/dc-bench-memory/dc-bench) |
 | 2026-12-01 | **Continual Orchestration Bench**<br>[Benchmarking Continual Learning in Orchestration Agents](https://arxiv.org/abs/2612.00604) | Two fixed streams interleave recurring workflows. The simulated world and model context reset between requests, while stored experience can persist. After 32 requests… | Memory | peer-reviewed · full-text | [Notes](#continual-orchestration-bench) |
 | 2026-12-01 | **CogArch**<br>[CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](https://arxiv.org/abs/2612.02741) | Four specialist adapters independently answer each question. A coordinator adapter learns which candidate to submit. After each 100-problem practice cycle, the team… | Model weights, Memory | preprint · full-text | [Notes](#cogarch) |
@@ -179,6 +182,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2026 | **SkillRubricsRL**<br>[SkillRubricsRL: Evolving Skill-Grounded Agents with Rubric-Guided Reinforcement Learning](https://aclanthology.org/2026.findings-emnlp.471/) | Pairs skills with applicability-aware rubrics. Trajectory fulfillment contributes to policy reward, while skill-perturbation outcome differences update retrieval weights… | Model weights, Skills, Memory | peer-reviewed · full-text | [Notes](#skillrubricsrl) · [Code](https://github.com/gminiheimdallr-a11y/SkillRubricsRL) |
 | 2026 | **PerMemSafe**<br>[PerMemSafe: Benchmarking Implicit Personalized Safety of Long Horizon Self-Evolving Agents](https://aclanthology.org/2026.findings-acl.320/) | Benchmarks retrieval and response reasoning about implicit user risks, separating current-risk perception from tracking a previously resolved risk. Its SentinelMem… | Memory | peer-reviewed · full-text | [Notes](#permemsafe) · [Code](https://github.com/Greysahy/permemsafe) |
 | 2026 | **COLLABMEM**<br>[COLLABMEM: A Diagnostic Benchmark for Collaborative Memory Operations in Multi-Agent LLM Systems](https://aclanthology.org/2026.emnlp-main.1194/) | Replays fixed event traces with explicit role access and source-authority metadata, then varies the memory view given to a fixed answerer. TMS-GRAPH++ filters visible… | Memory | peer-reviewed · full-text | [Notes](#collabmem) |
+| 2026 | **Amortizing Self-Correction**<br>[Amortizing Self-Correction for Continual Embodied Adaptation](https://aclanthology.org/2026.aacl-long.264/) | Two adapters on a frozen base model learn to generate a rationale and select an action. At a new stage, a prior stage supplies an initialization and rationales to… | Model weights | peer-reviewed · full-text | [Notes](#amortizing-self-correction) · [Code](https://github.com/kwk2696/ASC) |
 | 2025-12-21 | **MemEvolve**<br>[MemEvolve: Meta-Evolution of Agent Memory Systems](https://arxiv.org/abs/2512.18746) | Evolves implementations of encoding, storage, retrieval and memory management inside a supplied interface. Candidate memory starts empty each outer iteration; selected… | Memory, Agent code | peer-reviewed · full-text | [Notes](#memevolve) · [Code](https://github.com/bingreeky/MemEvolve) |
 | 2025-11-20 | **Agent0**<br>[Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning](https://arxiv.org/abs/2511.16043) | Alternates curriculum-agent GRPO training with executor updates on filtered generated tasks. The executor interleaves reasoning and Python calls; ADPO scales advantages… | Model weights | peer-reviewed · full-text | [Notes](#agent0) · [Code](https://github.com/aiming-lab/Agent0) |
 | 2025-11-17 | **Live-SWE-agent**<br>[Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?](https://arxiv.org/abs/2511.13646) | Adds tool-creation instructions and step-level reminders to a bash-based mini-SWE-agent loop. The agent writes, revises and executes Python helper scripts during one… | Tools | preprint · full-text | [Notes](#live-swe-agent) · [Code](https://github.com/OpenAutoCoder/live-swe-agent) |
@@ -259,6 +263,50 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## Full annotations
 
+<a id="sc2se"></a>
+
+## From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning
+
+**2026-12-02 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.03069)
+
+**Mechanism.** With model weights fixed, agents solve problems, check intermediate steps and revise a reusable library of guidance. Subsequent rounds use the library for their first answers and can then correct those answers again. The main experiment repeats this process on the same problem pool.
+
+**What changes:** Skills, Prompts / context. **Persistence:** both. **Learning signal:** Model-generated checks and attempted corrections supply candidate skills. A calibration agent assesses whether each skill can guide a solver before it sees an answer. Ground-truth answers are reserved for scoring.
+
+**Evaluation.** Across four models and five math datasets, accuracy averaged 42.2% for the initial answers, 47.1% for initial answers with learned skills and 64.6% after further correction. In a separate fixed-library test on AIME 2026 and HMMT February 2026, the library improved initial accuracy by 6.35 percentage points on each of two tested models.
+
+**Boundary.** The same-pool final gain combines skill reuse with repeated verification and additional compute. On DeepSeek Flash, the full method averaged 138.29 model calls per problem versus six for Self-Refine. The independently implemented no-skill corrector outscored the full system on GPT Luna (52.4% versus 48.2%).
+
+**Code / data.** [Official artifact](https://github.com/TicusFFF/SC2SE) — The paper-linked repository provides the runner, library-update pipeline and requirements for model APIs and Python tool execution. The inspected root contains third-party notices but no project-wide license file. Historical runs were not reproduced.
+
+**Topics:** skills, prompts, evaluation. **Reviewed:** full-text · 2026-12-07.
+
+[Source 1](https://arxiv.org/abs/2612.03069) · [Source 2](https://arxiv.org/pdf/2612.03069v1) · [Source 3](https://github.com/TicusFFF/SC2SE) · [Source 4](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/README.md) · [Source 5](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt)
+
+<a id="embodievo"></a>
+
+## EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents
+
+**2026-12-02 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.03276)
+
+**Mechanism.** A frozen model maintains a graph of states and the experiences that connect them. It retrieves paths from the current state toward the goal, then jointly edits state descriptions and strategies using interaction feedback. The graph is frozen before held-out evaluation.
+
+**What changes:** Memory, Skills. **Persistence:** across-tasks. **Learning signal:** Execution trajectories and records of which strategies were applicable, attempted and successful guide updates after each batch of tasks.
+
+**Evaluation.** After 168 basic tasks, the agent completed 51 of 100 advanced simulator tasks, versus 41 for Graph-of-Skills and 28 without experience. On EB-Habitat, joint edits reached 75.7% success versus 72.7% for independent edits and 68.3% for append-only updates.
+
+**Boundary.** The advanced tasks recombine familiar actions and share scenes with the basic tasks. The three-seed check covers EB-Habitat. On that benchmark the full system averaged 12.04 online model calls per episode versus 7.39 without experience, excluding offline graph updates. Physical robot transfer remains untested.
+
+**Code / data.** The appendix supplies update prompts, baseline adaptations and split details. A paper-specific public implementation, license and runnable setup could not be verified.
+
+**Topics:** memory, skills, continual-learning, applications. **Reviewed:** full-text · 2026-12-07.
+
+[Source 1](https://arxiv.org/abs/2612.03276) · [Source 2](https://arxiv.org/pdf/2612.03276v1)
+
 <a id="videocoevo"></a>
 
 ## VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding
@@ -302,6 +350,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** model-training, evaluation, applications. **Reviewed:** full-text · 2026-12-04.
 
 [Source 1](https://arxiv.org/abs/2612.01870) · [Source 2](https://arxiv.org/pdf/2612.01870v1)
+
+<a id="evidencetree"></a>
+
+## EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents
+
+**2026-12-01 · peer-reviewed · NeurIPS 2026 E-Values: From Statistics to ML Workshop (poster) · adjacent · paper**
+
+[Primary source](https://arxiv.org/abs/2612.02770)
+
+**Mechanism.** The host binds the claim, test, error allocation and protected resource before verification. A persistent ledger retains inconclusive outcomes across retries. The investigator can change its hypotheses, while the confirmation service applies a fixed rule.
+
+**What changes:** Analysis / no retained update. **Persistence:** not-applicable. **Learning signal:** An adaptive investigator observes exploratory results and proposes a claim. Fresh confirmatory observations update cumulative statistical evidence under a plan fixed before those observations are released.
+
+**Evaluation.** In 5,000 simulated searches with only null claims, retaining the evidence across retries yielded false support in 2.28% of runs. Resetting after each inconclusive attempt yielded 53.98% under the same retry budget. Across 150 matched Iris tuning episodes, the verified search recorded no false promotions against the authors’ estimated oracle.
+
+**Boundary.** The guarantee depends on valid provider sampling and a test appropriate to the claim. The harness cannot independently verify either. Conservative confirmation on Iris ended at 89.9% oracle accuracy versus 93.3% for repeated z-testing. That experiment uses one small model-search problem.
+
+**Code / data.** [Official artifact](https://github.com/carbonforgeAI/EvidenceTree) — The paper-linked Apache-2.0 repository includes the verification service, benchmark records and demonstrations. The core package requires Python 3.10+. Optional integrations have separate dependencies.
+
+**Topics:** evaluation, safety, applications. **Reviewed:** full-text · 2026-12-07.
+
+[Source 1](https://arxiv.org/abs/2612.02770) · [Source 2](https://arxiv.org/pdf/2612.02770v1) · [Source 3](https://e-values-workshop.github.io/posters.html) · [Source 4](https://github.com/carbonforgeAI/EvidenceTree) · [Source 5](https://github.com/carbonforgeAI/EvidenceTree/blob/45020cb8c6f51b8ff745a432df2cd2c6bdf0697a/README.md) · [Source 6](https://github.com/carbonforgeAI/EvidenceTree/blob/45020cb8c6f51b8ff745a432df2cd2c6bdf0697a/LICENSE) · [Source 7](https://github.com/carbonforgeAI/EvidenceTree/blob/45020cb8c6f51b8ff745a432df2cd2c6bdf0697a/pyproject.toml)
 
 <a id="dc-bench"></a>
 
@@ -3924,6 +3994,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** memory, evaluation, safety, architecture. **Reviewed:** full-text · 2026-11-09.
 
 [Source 1](https://aclanthology.org/2026.emnlp-main.1194/) · [Source 2](https://aclanthology.org/2026.emnlp-main.1194.pdf) · [Source 3](https://github.com/NLPerWS/COLLABMEM)
+
+<a id="amortizing-self-correction"></a>
+
+## Amortizing Self-Correction for Continual Embodied Adaptation
+
+**2026 · peer-reviewed · AACL-IJCNLP 2026 (long paper) · core · paper**
+
+[Primary source](https://aclanthology.org/2026.aacl-long.264/)
+
+**Mechanism.** Two adapters on a frozen base model learn to generate a rationale and select an action. At a new stage, a prior stage supplies an initialization and rationales to correct. During execution the planner can stop rationale generation when its action confidence reaches a calibrated threshold.
+
+**What changes:** Model weights. **Persistence:** across-tasks. **Learning signal:** Demonstrations and expert-generated reasoning supervise adaptation. Rationales from a previously learned policy provide examples for training the current reasoner to correct earlier mistakes.
+
+**Evaluation.** With five demonstrations per stage on the 0.5B base, ASC reached 54.56% unseen-task success in the VirtualHome behavior stream and 53.66% in the ALFWorld environment stream. Removing test-time scaling gave 52.27% and 48.21%, respectively. The study also compares explicit reflection and standard continual fine-tuning.
+
+**Boundary.** The evidence comes from household simulators, a small base model and expert-supervised demonstrations. Held-out configurations test a bounded form of transfer. The inference savings depend on the confidence rule and the complexity of the requested behavior.
+
+**Code / data.** [Official artifact](https://github.com/kwk2696/ASC) — The November AACL-IJCNLP proceedings establish publication. The MIT-licensed author repository documents reasoning and planning adapters, simulator dependencies and an external model for annotating demonstrations. The catalog retains year precision.
+
+**Topics:** model-training, continual-learning, applications. **Reviewed:** full-text · 2026-12-07.
+
+[Source 1](https://aclanthology.org/2026.aacl-long.264/) · [Source 2](https://aclanthology.org/2026.aacl-long.264.pdf) · [Source 3](https://github.com/kwk2696/ASC) · [Source 4](https://github.com/kwk2696/ASC/blob/afe2699d02c9661fb9057fe3c15b8bb0d2a1de87/README.md) · [Source 5](https://github.com/kwk2696/ASC/blob/afe2699d02c9661fb9057fe3c15b8bb0d2a1de87/LICENSE) · [Source 6](https://github.com/kwk2696/ASC/blob/afe2699d02c9661fb9057fe3c15b8bb0d2a1de87/requirements.txt)
 
 <a id="memevolve"></a>
 

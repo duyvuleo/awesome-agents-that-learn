@@ -8939,5 +8939,152 @@
     "limitations": "The memory comparison used three seeds per condition (p = 0.057 for the mean difference), one 1.5B backbone and similarity retrieval of whole episodes. Multiple benchmark comparisons were uncorrected. The study lacks a trained single-model baseline and an execution-based code selector under the same budget.",
     "review_depth": "full-text",
     "checked": "2026-12-04"
+  },
+  {
+    "id": "embodievo",
+    "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+    "short_name": "EmbodiEvo",
+    "date": "2026-12-02",
+    "year": 2026,
+    "kind": "paper",
+    "status": "preprint",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2612.03276",
+    "sources": [
+      "https://arxiv.org/abs/2612.03276",
+      "https://arxiv.org/pdf/2612.03276v1"
+    ],
+    "code_url": null,
+    "code_note": "The appendix supplies update prompts, baseline adaptations and split details. A paper-specific public implementation, license and runnable setup could not be verified.",
+    "topics": [
+      "memory",
+      "skills",
+      "continual-learning",
+      "applications"
+    ],
+    "scope": "core",
+    "update_targets": [
+      "memory",
+      "skills"
+    ],
+    "persistence": "across-tasks",
+    "learning_signal": "Execution trajectories and records of which strategies were applicable, attempted and successful guide updates after each batch of tasks.",
+    "mechanism": "A frozen model maintains a graph of states and the experiences that connect them. It retrieves paths from the current state toward the goal, then jointly edits state descriptions and strategies using interaction feedback. The graph is frozen before held-out evaluation.",
+    "evaluation": "After 168 basic tasks, the agent completed 51 of 100 advanced simulator tasks, versus 41 for Graph-of-Skills and 28 without experience. On EB-Habitat, joint edits reached 75.7% success versus 72.7% for independent edits and 68.3% for append-only updates.",
+    "limitations": "The advanced tasks recombine familiar actions and share scenes with the basic tasks. The three-seed check covers EB-Habitat. On that benchmark the full system averaged 12.04 online model calls per episode versus 7.39 without experience, excluding offline graph updates. Physical robot transfer remains untested.",
+    "review_depth": "full-text",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "sc2se",
+    "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+    "short_name": "SC2SE",
+    "date": "2026-12-02",
+    "year": 2026,
+    "kind": "paper",
+    "status": "preprint",
+    "venue": "",
+    "url": "https://arxiv.org/abs/2612.03069",
+    "sources": [
+      "https://arxiv.org/abs/2612.03069",
+      "https://arxiv.org/pdf/2612.03069v1",
+      "https://github.com/TicusFFF/SC2SE",
+      "https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/README.md",
+      "https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt"
+    ],
+    "code_url": "https://github.com/TicusFFF/SC2SE",
+    "code_note": "The paper-linked repository provides the runner, library-update pipeline and requirements for model APIs and Python tool execution. The inspected root contains third-party notices but no project-wide license file. Historical runs were not reproduced.",
+    "topics": [
+      "skills",
+      "prompts",
+      "evaluation"
+    ],
+    "scope": "core",
+    "update_targets": [
+      "skills",
+      "prompts"
+    ],
+    "persistence": "both",
+    "learning_signal": "Model-generated checks and attempted corrections supply candidate skills. A calibration agent assesses whether each skill can guide a solver before it sees an answer. Ground-truth answers are reserved for scoring.",
+    "mechanism": "With model weights fixed, agents solve problems, check intermediate steps and revise a reusable library of guidance. Subsequent rounds use the library for their first answers and can then correct those answers again. The main experiment repeats this process on the same problem pool.",
+    "evaluation": "Across four models and five math datasets, accuracy averaged 42.2% for the initial answers, 47.1% for initial answers with learned skills and 64.6% after further correction. In a separate fixed-library test on AIME 2026 and HMMT February 2026, the library improved initial accuracy by 6.35 percentage points on each of two tested models.",
+    "limitations": "The same-pool final gain combines skill reuse with repeated verification and additional compute. On DeepSeek Flash, the full method averaged 138.29 model calls per problem versus six for Self-Refine. The independently implemented no-skill corrector outscored the full system on GPT Luna (52.4% versus 48.2%).",
+    "review_depth": "full-text",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "evidencetree",
+    "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+    "short_name": "EvidenceTree",
+    "date": "2026-12-01",
+    "year": 2026,
+    "kind": "paper",
+    "status": "peer-reviewed",
+    "venue": "NeurIPS 2026 E-Values: From Statistics to ML Workshop (poster)",
+    "url": "https://arxiv.org/abs/2612.02770",
+    "sources": [
+      "https://arxiv.org/abs/2612.02770",
+      "https://arxiv.org/pdf/2612.02770v1",
+      "https://e-values-workshop.github.io/posters.html",
+      "https://github.com/carbonforgeAI/EvidenceTree",
+      "https://github.com/carbonforgeAI/EvidenceTree/blob/45020cb8c6f51b8ff745a432df2cd2c6bdf0697a/README.md",
+      "https://github.com/carbonforgeAI/EvidenceTree/blob/45020cb8c6f51b8ff745a432df2cd2c6bdf0697a/LICENSE",
+      "https://github.com/carbonforgeAI/EvidenceTree/blob/45020cb8c6f51b8ff745a432df2cd2c6bdf0697a/pyproject.toml"
+    ],
+    "code_url": "https://github.com/carbonforgeAI/EvidenceTree",
+    "code_note": "The paper-linked Apache-2.0 repository includes the verification service, benchmark records and demonstrations. The core package requires Python 3.10+. Optional integrations have separate dependencies.",
+    "topics": [
+      "evaluation",
+      "safety",
+      "applications"
+    ],
+    "scope": "adjacent",
+    "update_targets": [
+      "none"
+    ],
+    "persistence": "not-applicable",
+    "learning_signal": "An adaptive investigator observes exploratory results and proposes a claim. Fresh confirmatory observations update cumulative statistical evidence under a plan fixed before those observations are released.",
+    "mechanism": "The host binds the claim, test, error allocation and protected resource before verification. A persistent ledger retains inconclusive outcomes across retries. The investigator can change its hypotheses, while the confirmation service applies a fixed rule.",
+    "evaluation": "In 5,000 simulated searches with only null claims, retaining the evidence across retries yielded false support in 2.28% of runs. Resetting after each inconclusive attempt yielded 53.98% under the same retry budget. Across 150 matched Iris tuning episodes, the verified search recorded no false promotions against the authors’ estimated oracle.",
+    "limitations": "The guarantee depends on valid provider sampling and a test appropriate to the claim. The harness cannot independently verify either. Conservative confirmation on Iris ended at 89.9% oracle accuracy versus 93.3% for repeated z-testing. That experiment uses one small model-search problem.",
+    "review_depth": "full-text",
+    "checked": "2026-12-07"
+  },
+  {
+    "id": "amortizing-self-correction",
+    "title": "Amortizing Self-Correction for Continual Embodied Adaptation",
+    "short_name": "Amortizing Self-Correction",
+    "date": "2026",
+    "year": 2026,
+    "kind": "paper",
+    "status": "peer-reviewed",
+    "venue": "AACL-IJCNLP 2026 (long paper)",
+    "url": "https://aclanthology.org/2026.aacl-long.264/",
+    "sources": [
+      "https://aclanthology.org/2026.aacl-long.264/",
+      "https://aclanthology.org/2026.aacl-long.264.pdf",
+      "https://github.com/kwk2696/ASC",
+      "https://github.com/kwk2696/ASC/blob/afe2699d02c9661fb9057fe3c15b8bb0d2a1de87/README.md",
+      "https://github.com/kwk2696/ASC/blob/afe2699d02c9661fb9057fe3c15b8bb0d2a1de87/LICENSE",
+      "https://github.com/kwk2696/ASC/blob/afe2699d02c9661fb9057fe3c15b8bb0d2a1de87/requirements.txt"
+    ],
+    "code_url": "https://github.com/kwk2696/ASC",
+    "code_note": "The November AACL-IJCNLP proceedings establish publication. The MIT-licensed author repository documents reasoning and planning adapters, simulator dependencies and an external model for annotating demonstrations. The catalog retains year precision.",
+    "topics": [
+      "model-training",
+      "continual-learning",
+      "applications"
+    ],
+    "scope": "core",
+    "update_targets": [
+      "model-weights"
+    ],
+    "persistence": "across-tasks",
+    "learning_signal": "Demonstrations and expert-generated reasoning supervise adaptation. Rationales from a previously learned policy provide examples for training the current reasoner to correct earlier mistakes.",
+    "mechanism": "Two adapters on a frozen base model learn to generate a rationale and select an action. At a new stage, a prior stage supplies an initialization and rationales to correct. During execution the planner can stop rationale generation when its action confidence reaches a calibrated threshold.",
+    "evaluation": "With five demonstrations per stage on the 0.5B base, ASC reached 54.56% unseen-task success in the VirtualHome behavior stream and 53.66% in the ALFWorld environment stream. Removing test-time scaling gave 52.27% and 48.21%, respectively. The study also compares explicit reflection and standard continual fine-tuning.",
+    "limitations": "The evidence comes from household simulators, a small base model and expert-supervised demonstrations. Held-out configurations test a bounded form of transfer. The inference savings depend on the confidence rule and the complexity of the requested behavior.",
+    "review_depth": "full-text",
+    "checked": "2026-12-07"
   }
 ]

@@ -57,7 +57,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="memory"></a>
 
-## Memory and experience (110)
+## Memory and experience (111)
+- 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
 - 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
 - 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
@@ -171,7 +172,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="skills"></a>
 
-## Skill acquisition and reuse (64)
+## Skill acquisition and reuse (66)
+- 2026-12-02 — [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](papers.md#sc2se) · core · preprint
+- 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench) · core · preprint
 - 2026-11-27 — [Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test) · core · preprint
 - 2026-11-25 — [What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](papers.md#skill-lift-audit) · core · preprint
@@ -270,7 +273,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="prompts"></a>
 
-## Prompt and context optimization (38)
+## Prompt and context optimization (39)
+- 2026-12-02 — [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](papers.md#sc2se) · core · preprint
 - 2026-11-20 — [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](papers.md#embodied-harness) · core · preprint
 - 2026-11-19 — [How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study](papers.md#skilldiff) · core · preprint
 - 2026-11-18 — [Safe Personal RSI: Evaluating and Repairing Personal-Agent Updates](papers.md#safe-personal-rsi) · core · preprint
@@ -421,7 +425,7 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="model-training"></a>
 
-## Learning in model weights (81)
+## Learning in model weights (82)
 - 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
 - 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
 - 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning) · core · preprint
@@ -471,6 +475,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-01-11 — [Dr. Zero: Self-Evolving Search Agents without Training Data](papers.md#dr-zero) · core · peer-reviewed
 - 2026-01-05 — [Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](papers.md#agemem) · core · peer-reviewed
 - 2026 — [SkillRubricsRL: Evolving Skill-Grounded Agents with Rubric-Guided Reinforcement Learning](papers.md#skillrubricsrl) · core · peer-reviewed
+- 2026 — [Amortizing Self-Correction for Continual Embodied Adaptation](papers.md#amortizing-self-correction) · core · peer-reviewed
 - 2025-11-20 — [Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning](papers.md#agent0) · core · peer-reviewed
 - 2025-11-03 — [Self-Harmony: Learning to Harmonize Self-Supervision and Self-Play in Test-Time Reinforcement Learning](papers.md#self-harmony) · adjacent · peer-reviewed
 - 2025-11-01 — [OpenSIR: Open-Ended Self-Improving Reasoner](papers.md#opensir) · core · preprint
@@ -535,7 +540,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="continual-learning"></a>
 
-## Continual and lifelong learning (67)
+## Continual and lifelong learning (69)
+- 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
 - 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
 - 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning) · core · preprint
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench) · core · preprint
@@ -592,6 +598,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-02-03 — [TAME: A Trustworthy Test-Time Evolution of Agent Memory with Systematic Benchmarking](papers.md#tame-memory) · core · peer-reviewed
 - 2026-01-06 — [MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory](papers.md#memrl) · core · peer-reviewed
 - 2026-01-05 — [Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](papers.md#agemem) · core · peer-reviewed
+- 2026 — [Amortizing Self-Correction for Continual Embodied Adaptation](papers.md#amortizing-self-correction) · core · peer-reviewed
 - 2025-09-29 — [ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](papers.md#reasoningbank) · core · peer-reviewed
 - 2025-08-26 — [A Benchmark for Self-Evolving Agents via Experience-Driven Lifelong Learning](papers.md#ell-stulife) · core · peer-reviewed
 - 2025-08-22 — [Memento: Fine-tuning LLM Agents without Fine-tuning LLMs](papers.md#memento) · core · preprint
@@ -645,9 +652,11 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="evaluation"></a>
 
-## Evaluation and negative results (156)
+## Evaluation and negative results (158)
+- 2026-12-02 — [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](papers.md#sc2se) · core · preprint
 - 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
 - 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
+- 2026-12-01 — [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](papers.md#evidencetree) · adjacent · peer-reviewed
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
 - 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
 - 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
@@ -805,7 +814,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="safety"></a>
 
-## Safety, drift, and integrity (22)
+## Safety, drift, and integrity (23)
+- 2026-12-01 — [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](papers.md#evidencetree) · adjacent · peer-reviewed
 - 2026-11-18 — [Safe Personal RSI: Evaluating and Repairing Personal-Agent Updates](papers.md#safe-personal-rsi) · core · preprint
 - 2026-11-17 — [When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in Evolving Environments](papers.md#skill-state-maintenance) · core · preprint
 - 2026-11-17 — [The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis) · core · preprint
@@ -831,9 +841,11 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="applications"></a>
 
-## Applied learning agents (66)
+## Applied learning agents (69)
+- 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
 - 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
 - 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
+- 2026-12-01 — [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](papers.md#evidencetree) · adjacent · peer-reviewed
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
 - 2026-11-26 — [Agent Learning from Single-Feedback Deployment Experience](papers.md#self-rewarded-exploration) · core · preprint
 - 2026-11-25 — [IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](papers.md#irtiqa) · core · preprint
@@ -889,6 +901,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-02-18 — [Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](papers.md#memoryarena) · core · peer-reviewed
 - 2026-02-04 — [Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing](papers.md#group-evolving-agents) · core · peer-reviewed
 - 2026-01-11 — [Dr. Zero: Self-Evolving Search Agents without Training Data](papers.md#dr-zero) · core · peer-reviewed
+- 2026 — [Amortizing Self-Correction for Continual Embodied Adaptation](papers.md#amortizing-self-correction) · core · peer-reviewed
 - 2025-11-17 — [Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?](papers.md#live-swe-agent) · adjacent · preprint
 - 2025-10-21 — [Search Self-Play: Pushing the Frontier of Agent Capability without Supervision](papers.md#search-self-play) · core · peer-reviewed
 - 2025-08-22 — [Memento: Fine-tuning LLM Agents without Fine-tuning LLMs](papers.md#memento) · core · preprint

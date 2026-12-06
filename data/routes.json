@@ -417,6 +417,10 @@
         "why": "Inspect statistical acceptance under noisy feedback and the limits of a per-candidate guarantee."
       },
       {
+        "paper": "evidencetree",
+        "why": "Compare the evidence required to promote a candidate with a confirmation test that carries inconclusive observations into every retry."
+      },
+      {
         "paper": "resolution-hypothesis",
         "why": "Separate proposer headroom from selection reliability and compare search variance with repeated evaluation noise; retain posterior and grader-repair assumptions."
       },
@@ -499,6 +503,10 @@
       {
         "paper": "self-regression-test",
         "why": "Compare how a retained test suite protects old skills with what it costs on new tasks. Check whether separate suites detect edits to shared helpers."
+      },
+      {
+        "paper": "embodievo",
+        "why": "Trace how a batch of experience changes the graph. Freeze it before evaluating new combinations of familiar actions."
       },
       {
         "paper": "lifecycleskillbench",

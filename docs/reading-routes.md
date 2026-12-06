@@ -249,9 +249,11 @@ What experiment would convince you that an agent learned something useful?
 
 16. **[PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents](papers.md#pace)** — Inspect statistical acceptance under noisy feedback and the limits of a per-candidate guarantee.
 
-17. **[The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis)** — Separate proposer headroom from selection reliability and compare search variance with repeated evaluation noise; retain posterior and grader-repair assumptions.
+17. **[EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](papers.md#evidencetree)** — Compare the evidence required to promote a candidate with a confirmation test that carries inconclusive observations into every retry.
 
-18. **[Beneath the Surface: What We Overlook When We Talk About Agent Evolution](papers.md#beneath-surface-agent-evolution)** — Separate average success, covered tasks, regressions, component interactions and search replication.
+18. **[The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis)** — Separate proposer headroom from selection reliability and compare search variance with repeated evaluation noise; retain posterior and grader-repair assumptions.
+
+19. **[Beneath the Surface: What We Overlook When We Talk About Agent Evolution](papers.md#beneath-surface-agent-evolution)** — Separate average success, covered tasks, regressions, component interactions and search replication.
 
 
 **Study exercise:** Draft a matched frozen baseline, a held-out family split, a budget ledger, and one intervention that could falsify your preferred mechanism.
@@ -296,9 +298,11 @@ Does learning persist when tasks and environments change?
 
 17. **[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test)** — Compare how a retained test suite protects old skills with what it costs on new tasks. Check whether separate suites detect edits to shared helpers.
 
-18. **[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench)** — Compare first-pass repairs with final behavior after checkpoint restoration. Count independent change events separately from repeated checks on one stream.
+18. **[EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo)** — Trace how a batch of experience changes the graph. Freeze it before evaluating new combinations of familiar actions.
 
-19. **[Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench)** — Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy.
+19. **[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench)** — Compare first-pass repairs with final behavior after checkpoint restoration. Count independent change events separately from repeated checks on one stream.
+
+20. **[Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench)** — Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy.
 
 
 **Study exercise:** Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score.

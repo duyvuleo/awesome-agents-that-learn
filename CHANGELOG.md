@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — Which parts of experience should an agent keep?
+
+- Published the [November 30–December 6 weekly issue](docs/weekly/2026-11-30.md) with four readings on decision-critical memory, learning to retry, reusable strategies and episodic recall.
+- Added EmbodiEvo, SC2SE, EvidenceTree and Amortizing Self-Correction. The catalog now contains 247 works. Extended the continual-learning and evaluation reading routes.
+
 ## 2026-12-04 — Revision, retrieval and learned selection
 
 - Added ReBranch, Continual Orchestration Bench, VideoCoEvo and CogArch, bringing the catalog to 243 works. Extended the model-learning, continual-learning and recursive-improvement routes.

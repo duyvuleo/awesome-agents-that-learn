@@ -8,6 +8,7 @@ A weekly reading guide to agents that learn. New papers and substantive updates 
 
 | Covered week (Australia/Sydney) | Published | Issue | Picks |
 | --- | --- | --- | --- |
+| 2026-11-30–2026-12-06 | 2026-12-07 | [Which parts of experience should an agent keep?](2026-11-30.md) | 4 |
 | 2026-11-23–2026-11-29 | 2026-11-30 | [Which gains survive a second test?](2026-11-23.md) | 4 |
 | 2026-11-16–2026-11-22 | 2026-11-23 | [Can we tell when an agent has improved?](2026-11-16.md) | 5 |
 | 2026-11-09–2026-11-15 | 2026-11-16 | [When does experience pay for itself?](2026-11-09.md) | 5 |

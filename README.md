@@ -10,7 +10,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome/blob/main/awesome.md)
 [![Validate catalog](https://github.com/duyvuleo/awesome-agents-that-learn/actions/workflows/validate-and-publish.yml/badge.svg?branch=main)](https://github.com/duyvuleo/awesome-agents-that-learn/actions/workflows/validate-and-publish.yml)
 [![License: CC0 1.0](https://img.shields.io/badge/License-CC0%201.0-315da7?style=flat-square)](LICENSE)
-[![Research works: 243](https://img.shields.io/badge/Research%20works-243-315da7?style=flat-square)](docs/papers.md)
+[![Research works: 247](https://img.shields.io/badge/Research%20works-247-315da7?style=flat-square)](docs/papers.md)
 [![Systems & frameworks: 26](https://img.shields.io/badge/Systems%20%26%20frameworks-26-0f766e?style=flat-square)](docs/systems.md)
 [![Benchmark papers: 27](https://img.shields.io/badge/Benchmark%20papers-27-b45309?style=flat-square)](docs/benchmarks.md)
 
@@ -20,23 +20,23 @@ How do agents turn experience into something useful on the next task? This colle
 
 [Explore the collection](https://duyvuleo.github.io/awesome-agents-that-learn/) · [Start reading](docs/reading-routes.md) · [Browse papers](docs/papers.md) · [Compare systems](docs/systems.md) · [Compare benchmarks](docs/benchmarks.md)
 
-**243 research works** (210 papers, 6 surveys, 27 benchmark papers) · **26 systems and frameworks** · **8 reading routes**
+**247 research works** (214 papers, 6 surveys, 27 benchmark papers) · **26 systems and frameworks** · **8 reading routes**
 
-Source review: **2026-12-04**. For research works, 243 entries include inspection of selected full-text sections and 0 are based on primary abstracts/metadata. Systems are separate project-documentation/source inspections. No linked research code was executed and no published result was independently reproduced for this release.
+Source review: **2026-12-07**. For research works, 247 entries include inspection of selected full-text sections and 0 are based on primary abstracts/metadata. Systems are separate project-documentation/source inspections. No linked research code was executed and no published result was independently reproduced for this release.
 
 ## Top Papers of the Week
 
-**Latest issue: [2026-11-23–2026-11-29](docs/weekly/2026-11-23.md)** — Which gains survive a second test?
+**Latest issue: [2026-11-30–2026-12-06](docs/weekly/2026-11-30.md)** — Which parts of experience should an agent keep?
 
-A revised skill can succeed more reliably on familiar tasks while gains shrink on fresh trials, unseen scientific tasks or requests in another language.
+An earlier observation, a replayed failure and a reusable strategy can each change the next action. Recalling a whole episode can also make the choice worse.
 
 | Paper | Why read it now |
 | --- | --- |
-| [VISE](docs/weekly/2026-11-23.md#pick-1) | The new preprint asks whether revising a skill lets it reach more tasks or succeed more often on tasks already within reach. |
-| [Skill Lift Audit](docs/weekly/2026-11-23.md#pick-2) | This reanalysis gives readers a direct check on whether a rule for loading skills adds value. |
-| [RecurSciBench](docs/weekly/2026-11-23.md#pick-3) | This new benchmark reports what individual scientific tasks lose when an evolved agent’s average improves. |
+| [DC-Bench](docs/weekly/2026-11-30.md#pick-1) | This new benchmark isolates an earlier fact that should change the agent’s next action. |
+| [ReBranch](docs/weekly/2026-11-30.md#pick-2) | This preprint asks what an agent can learn from a failure once it can revisit the action that produced it. |
+| [EmbodiEvo](docs/weekly/2026-11-30.md#pick-3) | The new study tests a reusable strategy on tasks that require combining actions learned separately. |
 
-[Read the issue](docs/weekly/2026-11-23.md) · [Browse the weekly archive](docs/weekly/README.md)
+[Read the issue](docs/weekly/2026-11-30.md) · [Browse the weekly archive](docs/weekly/README.md)
 
 ## Start here
 

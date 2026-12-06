@@ -3,8 +3,11 @@
 # Papers by year
 [Overview](../README.md) · [Full annotations](papers.md)
 ## 2026
+- 2026-12-02 — [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](papers.md#sc2se)
+- 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo)
 - 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo)
 - 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch)
+- 2026-12-01 — [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](papers.md#evidencetree)
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench)
 - 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench)
 - 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch)
@@ -169,6 +172,7 @@
 - 2026 — [SkillRubricsRL: Evolving Skill-Grounded Agents with Rubric-Guided Reinforcement Learning](papers.md#skillrubricsrl)
 - 2026 — [PerMemSafe: Benchmarking Implicit Personalized Safety of Long Horizon Self-Evolving Agents](papers.md#permemsafe)
 - 2026 — [COLLABMEM: A Diagnostic Benchmark for Collaborative Memory Operations in Multi-Agent LLM Systems](papers.md#collabmem)
+- 2026 — [Amortizing Self-Correction for Continual Embodied Adaptation](papers.md#amortizing-self-correction)
 
 ## 2025
 - 2025-12-21 — [MemEvolve: Meta-Evolution of Agent Memory Systems](papers.md#memevolve)

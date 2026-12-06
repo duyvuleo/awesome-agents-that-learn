@@ -1,0 +1,161 @@
+{
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "published_on": "2026-12-07",
+  "title": "Which parts of experience should an agent keep?",
+  "takeaway": "An earlier observation, a replayed failure and a reusable strategy can each change the next action. Recalling a whole episode can also make the choice worse.",
+  "introduction": "Suppose an agent has the wrong item in its shopping cart. It might need to remember a detail that disappeared from view, learn which earlier click to replace, or reuse a sequence that worked on a different task. Those are three different uses of experience. This week’s studies test each one. A fourth asks whether supplying an entire similar episode helps a team choose an answer. Across these studies, the most informative controls change what the agent can reuse while keeping the decision as similar as possible.",
+  "picks": [
+    {
+      "paper_id": "dc-bench",
+      "why_now": "This new benchmark isolates an earlier fact that should change the agent’s next action.",
+      "problem": "A memory can answer a question about the past even when the agent makes the same wrong choice in two different situations.",
+      "mechanism": "The authors vary one earlier event while holding the goal and current observation fixed. A pair passes only if both answers are right.",
+      "evidence": "Across 800 pairs, DC-Ledger supported factual recovery on 64.6% and correct action selection on 37.5%. Full history scored 76.0% and 41.7%.",
+      "limitation": "The policy selects one action from recorded histories. The experiment cannot show how live exploration or subsequent errors unfold. Evaluation code is public.",
+      "citation": {
+        "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+        "short_name": "DC-Bench",
+        "date": "2026-12-01",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2612.01503",
+        "review_depth": "full-text",
+        "checked": "2026-12-03",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01503v1",
+            "version": "arXiv v1",
+            "sections": "Sections 3–5, Tables 2–4, paired scoring, action conventions and limitations."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-12-01",
+        "occurred_at": "2026-12-01T10:42:36Z",
+        "source": "https://arxiv.org/abs/2612.01503"
+      },
+      "connections": [
+        {
+          "paper_id": "streammembench",
+          "short_name": "StreamMemBench",
+          "why": "Compare changing a fact in the past with holding that fact fixed across two different requests."
+        }
+      ]
+    },
+    {
+      "paper_id": "rebranch",
+      "why_now": "This preprint asks what an agent can learn from a failure once it can revisit the action that produced it.",
+      "problem": "A final reward says whether an attempt succeeded, but gives little guidance about which earlier decision to change.",
+      "mechanism": "One policy learns to act and to propose a rewind point and replacement action. The environment scores the replacement through execution from the restored state.",
+      "evidence": "Across three environments, mean direct success was 78.1% versus 76.4% for GRPO. Allowing both methods one revision widened the gap to 88.3% versus 79.6%.",
+      "limitation": "The recovery result depends on restoring the environment. Extra branch interactions and policy learning change together in the main comparison. A public implementation was unverified.",
+      "citation": {
+        "title": "ReBranch: Self-Evolving Agents through Retrospective Branching",
+        "short_name": "ReBranch",
+        "date": "2026-12-01",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2612.01870",
+        "review_depth": "full-text",
+        "checked": "2026-12-04",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01870v1",
+            "version": "arXiv v1",
+            "sections": "Sections 3–6 and Tables 1–3, shared initialization, direct execution and fixed-failure recovery."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-12-02",
+        "occurred_at": "2026-12-01T14:13:27Z",
+        "source": "https://arxiv.org/abs/2612.01870"
+      },
+      "connections": [
+        {
+          "paper_id": "self-rewarded-exploration",
+          "short_name": "Self-Rewarded Exploration",
+          "why": "Compare scoring a replacement action in the environment with scoring alternative attempts using a rubric derived from one live outcome."
+        }
+      ]
+    },
+    {
+      "paper_id": "embodievo",
+      "why_now": "The new study tests a reusable strategy on tasks that require combining actions learned separately.",
+      "problem": "A successful procedure may depend on the state where it begins. Retrieving it by textual similarity alone can miss the intermediate state a new task requires.",
+      "mechanism": "The agent stores states and the strategies connecting them in a graph. Batch updates use execution feedback to revise both. Evaluation freezes the graph.",
+      "evidence": "After 168 basic simulator tasks, EmbodiEvo completed 51 of 100 advanced tasks, compared with 41 for Graph-of-Skills and 28 without experience.",
+      "limitation": "The advanced tasks share scenes and some actions with the basic set. Online model-call counts omit offline graph updates. A paper-specific software release was unverified.",
+      "citation": {
+        "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+        "short_name": "EmbodiEvo",
+        "date": "2026-12-02",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2612.03276",
+        "review_depth": "full-text",
+        "checked": "2026-12-07",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2612.03276v1",
+            "version": "arXiv v1",
+            "sections": "Sections 3–4, Tables 1–3 and supplemental Sections 6–9 on frozen evaluation, shared scenes, ablations and model-call costs."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-12-02",
+        "occurred_at": "2026-12-02T06:51:26Z",
+        "source": "https://arxiv.org/abs/2612.03276"
+      },
+      "connections": [
+        {
+          "paper_id": "skillflow",
+          "short_name": "SkillFlow",
+          "why": "Compare transferring a path to a new action combination with measuring whether previously acquired skills remain available."
+        }
+      ]
+    },
+    {
+      "paper_id": "cogarch",
+      "why_now": "This ablation gives a reason to test what happens when an agent leaves an old episode out.",
+      "problem": "A similar past problem can supply both a useful example and a distracting answer. A team also needs a reliable way to choose among its current candidates.",
+      "mechanism": "Four specialists propose answers and a trained coordinator selects one. Removing episodic retrieval keeps the team structure while changing the experience available to the specialists.",
+      "evidence": "Across eight benchmarks, the team without memory averaged 64.1%, compared with 61.6% for the full team. The difference favored removing memory on each benchmark.",
+      "limitation": "The mean difference had p = 0.057 with three seeds per condition. The study tests one small backbone and one retrieval design. A public experimental release was unverified.",
+      "citation": {
+        "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+        "short_name": "CogArch",
+        "date": "2026-12-01",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2612.02741",
+        "review_depth": "full-text",
+        "checked": "2026-12-04",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02741v1",
+            "version": "arXiv v1",
+            "sections": "Sections 3–5 and 7, Tables 1–2, and per-seed results on selection and retrieval."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-12-02",
+        "occurred_at": "2026-12-01T20:44:14Z",
+        "source": "https://arxiv.org/abs/2612.02741"
+      },
+      "connections": [
+        {
+          "paper_id": "reasoningbank",
+          "short_name": "ReasoningBank",
+          "why": "Compare recalling entire episodes with extracting smaller lessons from earlier successes and failures."
+        }
+      ]
+    }
+  ],
+  "older_paper": null,
+  "study_question": "Take one failure from a task stream. If you keep the next task fixed, how would you tell whether an earlier observation, a learned recovery action, or extra inference calls caused the improvement?",
+  "corrections": []
+}
