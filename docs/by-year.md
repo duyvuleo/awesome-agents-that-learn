@@ -3,6 +3,10 @@
 # Papers by year
 [Overview](../README.md) · [Full annotations](papers.md)
 ## 2026
+- 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory)
+- 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](papers.md#embodied-rsi-evidence-survey)
+- 2026-12-03 — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](papers.md#waiting-for-godel)
+- 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic)
 - 2026-12-02 — [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](papers.md#sc2se)
 - 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo)
 - 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo)
@@ -14,6 +18,7 @@
 - 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning)
 - 2026-11-29 — [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures)
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench)
+- 2026-11-29 — [Grounded Recursive Self-Improvement of Robot Agents](papers.md#grounded-rsi)
 - 2026-11-27 — [Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test)
 - 2026-11-26 — [Agent Learning from Single-Feedback Deployment Experience](papers.md#self-rewarded-exploration)
 - 2026-11-26 — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi)

@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-247 unique works. Catalog updated: 2026-12-07; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+252 unique works. Catalog updated: 2026-12-08; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,6 +13,10 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | **Evolving Belief Memory**<br>[EBM: Evolving Belief Memory for Continual Learning Agents](https://arxiv.org/abs/2612.06712) | Before each task a proposer and validator update an external belief state. A frozen solver can use these beliefs and its interaction history. The authors also replay… | Memory | preprint · full-text | [Notes](#evolving-belief-memory) |
+| 2026-12-04 | **Embodied RSI Evidence Survey**<br>[Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](https://arxiv.org/abs/2612.06775) | It compares changes to policies, skill libraries, curricula, training code and hardware. Its proposed test gives fresh learners the original or revised learning… | Analysis / no retained update | preprint · full-text | [Notes](#embodied-rsi-evidence-survey) |
+| 2026-12-03 | **Waiting for Gödel**<br>[Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167) | An agent can edit both its task solver and the procedure it uses to edit other agents. The authors test editing ability separately by having an initial and an evolved… | Agent code, Workflows | preprint · full-text | [Notes](#waiting-for-godel) |
+| 2026-12-03 | **Pass-Critic**<br>[Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317) | A fixed vision-language-action policy proposes a default chunk and alternatives. A calibrated controller decides whether to substitute an alternative or take a bounded… | Memory | preprint · full-text | [Notes](#pass-critic) · [Code](https://github.com/dreamkeeperhu/Pass-Critic) |
 | 2026-12-02 | **SC2SE**<br>[From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](https://arxiv.org/abs/2612.03069) | With model weights fixed, agents solve problems, check intermediate steps and revise a reusable library of guidance. Subsequent rounds use the library for their first… | Skills, Prompts / context | preprint · full-text | [Notes](#sc2se) · [Code](https://github.com/TicusFFF/SC2SE) |
 | 2026-12-02 | **EmbodiEvo**<br>[EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) | A frozen model maintains a graph of states and the experiences that connect them. It retrieves paths from the current state toward the goal, then jointly edits state… | Memory, Skills | preprint · full-text | [Notes](#embodievo) |
 | 2026-12-01 | **VideoCoEvo**<br>[VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](https://arxiv.org/abs/2612.01732) | An editor changes a long-video question-answering harness under frozen model weights. After three valid rounds without an accepted edit, a reflection step can propose a… | Agent code, Prompts / context, Workflows | preprint · full-text | [Notes](#videocoevo) |
@@ -24,6 +28,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2026-11-30 | **Executable Skill Learning**<br>[Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](https://arxiv.org/abs/2611.40354) | The loop collects verified records, trains adapters on a frozen base model and evaluates candidates on earlier and new tasks. A fixed rule determines release. Separately… | Model weights | preprint · full-text | [Notes](#continuous-executable-learning) · [Code](https://github.com/swedishembedded/continuous-learning-materials) |
 | 2026-11-29 | **Memory Loop Failures**<br>[Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](https://arxiv.org/abs/2611.39847) | The authors audit successive changes to shared memory components and modify the MemPro search loop. It records stable and fragile outcomes, requests targeted repairs… | Workflows, Prompts / context | preprint · full-text | [Notes](#memory-loop-failures) |
 | 2026-11-29 | **LifecycleSkillBench**<br>[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](https://arxiv.org/abs/2611.39662) | CoordinateClosure edits selected fields of a reusable skill, checks related fields, and can repair a candidate or restore an earlier checkpoint. The benchmark asks… | Skills | preprint · full-text | [Notes](#lifecycleskillbench) · [Code](https://arxiv.org/src/2611.39662v1/anc/supplementary.zip) |
+| 2026-11-29 | **Grounded RSI**<br>[Grounded Recursive Self-Improvement of Robot Agents](https://arxiv.org/abs/2611.39595) | With model weights fixed, an inner loop edits the robot harness. An outer loop can revise the instructions for improving that harness. Fresh inner runs start from the… | Prompts / context, Workflows | preprint · full-text | [Notes](#grounded-rsi) |
 | 2026-11-27 | **Self-Regression-Test**<br>[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](https://arxiv.org/abs/2611.36802) | Each skill retains a versioned regression suite. A controller runs the suite on candidate edits, allows bounded repair, and periodically refreshes tests as usage… | Skills | preprint · full-text | [Notes](#self-regression-test) |
 | 2026-11-26 | **Self-Rewarded Exploration**<br>[Agent Learning from Single-Feedback Deployment Experience](https://arxiv.org/abs/2611.35765) | Self-Rewarded Exploration updates the policy across a stream of tasks. The actor receives the original task in each replay. The trainer normalizes self-rewards among the… | Model weights | preprint · full-text | [Notes](#self-rewarded-exploration) · [Code](https://github.com/trxcc/SRE) |
 | 2026-11-26 | **MemRSI**<br>[MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) | The current manager proposes a harness revision, trains a candidate from its retained checkpoint, and keeps the new policy and harness together if validation utility… | Model weights, Workflows, Memory | preprint · full-text | [Notes](#memrsi) |
@@ -262,6 +267,94 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2003-09-25 | **Gödel Machine**<br>[Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements](https://arxiv.org/abs/cs/0309048) | Searches programs that construct proofs and self-rewrite proposals. A time-checked target proof must favor executing the present rewrite over continuing the current… | Agent code | technical-report · full-text | [Notes](#goedel-machine) |
 
 ## Full annotations
+
+<a id="evolving-belief-memory"></a>
+
+## EBM: Evolving Belief Memory for Continual Learning Agents
+
+**2026-12-04 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.06712)
+
+**Mechanism.** Before each task a proposer and validator update an external belief state. A frozen solver can use these beliefs and its interaction history. The authors also replay frozen belief checkpoints with a fresh solver that has no raw cross-task history.
+
+**What changes:** Memory. **Persistence:** across-tasks. **Learning signal:** Observations, actions and outcomes across tasks supply evidence for propositions about the environment. A validator can retain unresolved hypotheses, attach supporting or contradictory evidence, and revise their status.
+
+**Evaluation.** Across five Qwen3.8-27B runs of 40 Database tasks, EBM averaged 0.629 reward per task and 73.0% accuracy. Dropping unresolved hypotheses at task boundaries gave 0.517 and 60.5%. Database reward was highest among the compared methods across three backbones. On Poker, another method achieved higher mean reward with Qwen.
+
+**Boundary.** The two constructed environments share latent structure across tasks. Token costs depend strongly on which histories are retained. On Qwen Database, pruning historical plans and solver history reduced usage from 5.473M to 2.694M tokens per run and cumulative reward from 25.16 to 24.44. Some competing Opus results exclude failed runs.
+
+**Code / data.** The paper links a repository, but its public metadata lookup returned 404 at inspection. A paper-specific implementation, license and runnable setup were not verified.
+
+**Topics:** memory, continual-learning, evaluation. **Reviewed:** full-text · 2026-12-08.
+
+[Source 1](https://arxiv.org/abs/2612.06712) · [Source 2](https://arxiv.org/pdf/2612.06712v1)
+
+<a id="embodied-rsi-evidence-survey"></a>
+
+## Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show
+
+**2026-12-04 · preprint · core · survey**
+
+[Primary source](https://arxiv.org/abs/2612.06775)
+
+**Mechanism.** It compares changes to policies, skill libraries, curricula, training code and hardware. Its proposed test gives fresh learners the original or revised learning procedure, measures what they learn under matched resources, and checks earlier behaviors for regressions.
+
+**What changes:** Analysis / no retained update. **Persistence:** not-applicable. **Learning signal:** The survey traces where each experiment obtains feedback, what is inherited by the next learner, and what resources or assistance that learner receives.
+
+**Evaluation.** Its contrasting examples include a 123-round simulated skill search that never completed its target placement, and a simulated arm whose revised procedure produced more successful controllers but had only three independent learning runs per method. Physical studies contribute separate evidence about data collection, repair and hardware changes.
+
+**Boundary.** The review combines a bounded search with targeted citation following. The studies use different tasks, reset procedures and budgets. They do not provide a common effect estimate, and pooled episode counts can obscure how few learning runs were independent.
+
+**Code / data.** This is a literature review with a proposed evaluation design. The referenced robot experiments are separate primary works.
+
+**Topics:** surveys, recursive-improvement, evaluation, applications. **Reviewed:** full-text · 2026-12-08.
+
+[Source 1](https://arxiv.org/abs/2612.06775) · [Source 2](https://arxiv.org/pdf/2612.06775v1)
+
+<a id="waiting-for-godel"></a>
+
+## Waiting for Gödel: Do Self-Improving Agents Improve at Improving?
+
+**2026-12-03 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.06167)
+
+**Mechanism.** An agent can edit both its task solver and the procedure it uses to edit other agents. The authors test editing ability separately by having an initial and an evolved editor modify fresh copies of the same three targets. Each editor receives the same target history and three attempts per target.
+
+**What changes:** Agent code, Workflows. **Persistence:** across-tasks. **Learning signal:** Training-task trajectories and rewards guide edits to an agent harness. Validation reward and an estimate of editing advantage help select parents from the archive.
+
+**Evaluation.** Across five editor models and three benchmarks, all models produced harnesses with better validation performance. Evolved editors usually generated fewer tokens per edit, but their edits did not consistently outperform edits from the initial editor. In a separate Hyperagents comparison, telling the initial editor where to find past results narrowed the median performance gap.
+
+**Boundary.** The editor and targets are chosen from the same search archive. Repeating edits on three targets leaves uncertainty about fresh searches and transfer to unrelated targets. The budget caps elapsed time per edit without imposing a separate token cap. Better validation reward and fewer editing tokens answer different questions.
+
+**Code / data.** The authors’ research page links the paper. The paper identifies benchmark and baseline repositories. A paper-specific public implementation, license and setup could not be verified.
+
+**Topics:** recursive-improvement, architecture, evaluation. **Reviewed:** full-text · 2026-12-08.
+
+[Source 1](https://arxiv.org/abs/2612.06167) · [Source 2](https://arxiv.org/pdf/2612.06167v1) · [Source 3](https://inherentlabs.ai/research/waiting-for-godel)
+
+<a id="pass-critic"></a>
+
+## Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
+
+**2026-12-03 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.05317)
+
+**Mechanism.** A fixed vision-language-action policy proposes a default chunk and alternatives. A calibrated controller decides whether to substitute an alternative or take a bounded recovery step. Memory can influence both candidate assessment and the sampling of future candidates without updating deployed model weights.
+
+**What changes:** Memory. **Persistence:** both. **Learning signal:** A trained critic judges candidate action chunks relative to task progress. Execution feedback and decisions enter a recent buffer and are consolidated into memory for later episodes of the same task.
+
+**Evaluation.** In 1,000 sequential RoboTwin episodes, the controller with both memory pathways reached 61.1% success versus 59.0% with memory off. The authors report a paired 2.1-point gain (95% interval 0.4 to 3.7). The separate 200-episode selector study uses different episodes and is not the baseline for that gain.
+
+**Boundary.** Memory accumulates within each task across repeated episodes. Cross-task memory transfer remains untested. Overall gains of the controller also depend on candidate sampling, critic training and recovery calls. The real-robot cases provide limited evidence about wider deployment.
+
+**Code / data.** [Official artifact](https://github.com/dreamkeeperhu/Pass-Critic) — The MIT-licensed public implementation specifies Python 3.10+, OpenPI and a policy checkpoint. Training and calibration require benchmark-specific environments and data. The README names AAAI 2027, but a primary venue record for this paper could not be verified.
+
+**Topics:** memory, continual-learning, evaluation, applications. **Reviewed:** full-text · 2026-12-08.
+
+[Source 1](https://arxiv.org/abs/2612.05317) · [Source 2](https://arxiv.org/pdf/2612.05317v1) · [Source 3](https://github.com/dreamkeeperhu/Pass-Critic) · [Source 4](https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/README.md) · [Source 5](https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/LICENSE) · [Source 6](https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/pyproject.toml)
 
 <a id="sc2se"></a>
 
@@ -504,6 +597,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** skills, continual-learning, evaluation, tools. **Reviewed:** full-text · 2026-12-03.
 
 [Source 1](https://arxiv.org/abs/2611.39662) · [Source 2](https://arxiv.org/pdf/2611.39662v1) · [Source 3](https://arxiv.org/src/2611.39662v1/anc/supplementary.zip)
+
+<a id="grounded-rsi"></a>
+
+## Grounded Recursive Self-Improvement of Robot Agents
+
+**2026-11-29 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2611.39595)
+
+**Mechanism.** With model weights fixed, an inner loop edits the robot harness. An outer loop can revise the instructions for improving that harness. Fresh inner runs start from the same initial harness, allowing the authors to compare what the two procedures subsequently produce.
+
+**What changes:** Prompts / context, Workflows. **Persistence:** across-tasks. **Learning signal:** Measurements and outcomes from a simulated arm constrain proposed changes to its written instructions. Paired validation decides whether to keep a candidate. A separate comparison scores changes to the procedure that proposes those instructions.
+
+**Evaluation.** In the v2 held-out check, the revised procedure produced improved harnesses in three of three runs, versus one of three for the initial procedure. The resulting harnesses passed 214 versus 138 of 297 pooled final-set episodes. The primary one-sided permutation test over the six run scores gave p = 0.10 on the final set.
+
+**Boundary.** The 297 episodes share three learned harnesses per arm. Two initial-procedure runs retained the same starting harness and reused its recorded episodes. Two unsafe episodes occurred in the revised arm of the held-out check. Safety and sustained improvement across fresh physical robots remain open.
+
+**Code / data.** The paper names a release repository. Its public metadata lookup returned 404 at inspection. A public implementation, license and runnable setup for this version could not be verified.
+
+**Topics:** recursive-improvement, prompts, evaluation, applications. **Reviewed:** full-text · 2026-12-08.
+
+[Source 1](https://arxiv.org/abs/2611.39595) · [Source 2](https://arxiv.org/pdf/2611.39595v2)
 
 <a id="self-regression-test"></a>
 

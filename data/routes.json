@@ -53,6 +53,10 @@
         "why": "Separate learning a memory utility estimate from updating the reasoning model."
       },
       {
+        "paper": "evolving-belief-memory",
+        "why": "Compare a stored reward estimate with an unresolved proposition. Test whether the latter helps a fresh solver without its raw history."
+      },
+      {
         "paper": "topk-memory-value",
         "why": "Check what retrieval logs identify under a declared outcome model before interpreting memory utility scores as causal contributions."
       },
@@ -305,6 +309,10 @@
         "why": "Trace which meta-agent components become editable and which outer controls remain fixed."
       },
       {
+        "paper": "waiting-for-godel",
+        "why": "Have the original and evolved editors modify the same targets. Check whether an apparent editing advantage survives equal access to evaluation history."
+      },
+      {
         "paper": "memrsi",
         "why": "Follow a single proposed change to the memory manager’s training rule. Compare its development-set promotion score with transfer to another dataset."
       },
@@ -335,6 +343,10 @@
       {
         "paper": "recurscibench",
         "why": "Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves."
+      },
+      {
+        "paper": "grounded-rsi",
+        "why": "Compare pooled robot episodes with independent learning runs when evaluating a change to the improvement procedure."
       },
       {
         "paper": "videocoevo",

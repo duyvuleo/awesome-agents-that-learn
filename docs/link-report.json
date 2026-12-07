@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T21:08:24.960543+00:00",
+  "checked_at_utc": "2026-12-07T22:09:56.350808+00:00",
   "scope": "all-catalog-and-weekly-sources",
   "limitations": "HTTP success and title matching do not validate scientific claims, code completeness, licensing, or reproducibility. Restricted/transient and inconclusive responses require manual review.",
   "results": [
@@ -2638,6 +2638,16 @@
       "title_check": "match"
     },
     {
+      "url": "https://arxiv.org/abs/2611.39595",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.39595",
+      "status": "reachable",
+      "expected_title": "Grounded Recursive Self-Improvement of Robot Agents",
+      "observed_title": "Grounded Recursive Self-Improvement of Robot Agents",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
       "url": "https://arxiv.org/abs/2611.39662",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2611.39662",
@@ -2744,6 +2754,46 @@
       "status": "reachable",
       "expected_title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
       "observed_title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.05317",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.05317",
+      "status": "reachable",
+      "expected_title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+      "observed_title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06167",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.06167",
+      "status": "reachable",
+      "expected_title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "observed_title": "Waiting for G\\\"odel: Do Self-Improving Agents Improve at Improving?",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06712",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.06712",
+      "status": "reachable",
+      "expected_title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+      "observed_title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06775",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.06775",
+      "status": "reachable",
+      "expected_title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
+      "observed_title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
       "title_similarity": 1.0,
       "title_check": "match"
     },
@@ -5062,6 +5112,12 @@
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2611.39595v2",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2611.39595v2",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2611.39662v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2611.39662v1",
@@ -5125,6 +5181,30 @@
       "url": "https://arxiv.org/pdf/2612.03276v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2612.03276v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.05317v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.05317v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.06167v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.06167v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.06712v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.06712v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.06775v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.06775v1",
       "status": "reachable"
     },
     {
@@ -6364,6 +6444,30 @@
       "status": "reachable"
     },
     {
+      "url": "https://github.com/dreamkeeperhu/Pass-Critic",
+      "http_status": 200,
+      "final_url": "https://github.com/dreamkeeperhu/Pass-Critic",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/LICENSE",
+      "http_status": 200,
+      "final_url": "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/LICENSE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/README.md",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/pyproject.toml",
+      "http_status": 200,
+      "final_url": "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/pyproject.toml",
+      "status": "reachable"
+    },
+    {
       "url": "https://github.com/exoharness/exo",
       "http_status": 200,
       "final_url": "https://github.com/exoharness/exo",
@@ -7260,13 +7364,13 @@
     {
       "url": "https://hermes-agent.nousresearch.com/",
       "http_status": 200,
-      "final_url": "https://hermes-agent.nousresearch.com/",
+      "final_url": "https://hermesagent.com/",
       "status": "reachable"
     },
     {
       "url": "https://hermes-agent.nousresearch.com/docs",
       "http_status": 200,
-      "final_url": "https://hermes-agent.nousresearch.com/docs",
+      "final_url": "https://hermesagent.com/docs",
       "status": "reachable"
     },
     {
@@ -7285,6 +7389,12 @@
       "url": "https://iclr.cc/virtual/2023/poster/11003",
       "http_status": 200,
       "final_url": "https://iclr.cc/virtual/2023/poster/11003",
+      "status": "reachable"
+    },
+    {
+      "url": "https://inherentlabs.ai/research/waiting-for-godel",
+      "http_status": 200,
+      "final_url": "https://inherentlabs.ai/research/waiting-for-godel",
       "status": "reachable"
     },
     {
@@ -7320,14 +7430,14 @@
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=e55b9d2d-9dc5-4e98-be75-37464bdaa3fc",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=30cd5343-a192-45ff-82a0-aa01b94a2dfa",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=88477724-7a59-4670-8672-3930d60ef26a",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=0ab3e271-808a-4da8-8585-037bff3d1602",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -7982,21 +8092,21 @@
     {
       "url": "https://www.nature.com/articles/nature24270",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=facdd416-2e2c-48d4-8959-299e58f662f6",
+      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=6264c647-0a66-4db1-b35f-cd2469f3d478",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=e750b7b9-bf99-4ec5-bba5-c83a1b00f284",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=e760d84c-46e1-4caf-aa52-9da1c1bf6b20",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=526feda3-7047-46bd-b1d7-5a46b9bf6fb2",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=995bf72f-b4b3-4d56-bae2-21870b67a913",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -8010,21 +8120,21 @@
     {
       "url": "https://www.nature.com/articles/s41586-025-08661-4",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=bce06478-fa82-4636-a896-a55c7c2ce3ce",
+      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=7927e590-ae06-4b3c-ad30-425f28f8efd1",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=1c2976f2-86c3-42de-a95d-7091e3b4d4d0",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=8f7e3933-da57-42f8-851d-328c83288068",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=f93f4f6b-452c-41eb-9e7e-1d9178382f2e",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=7bf11a80-a781-463c-a734-7df3870bea19",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },

@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -43,6 +43,146 @@
     }
   },
   "papers": [
+    {
+      "id": "evolving-belief-memory",
+      "title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+      "short_name": "Evolving Belief Memory",
+      "date": "2026-12-04",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.06712",
+      "sources": [
+        "https://arxiv.org/abs/2612.06712",
+        "https://arxiv.org/pdf/2612.06712v1"
+      ],
+      "code_url": null,
+      "code_note": "The paper links a repository, but its public metadata lookup returned 404 at inspection. A paper-specific implementation, license and runnable setup were not verified.",
+      "topics": [
+        "memory",
+        "continual-learning",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "memory"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Observations, actions and outcomes across tasks supply evidence for propositions about the environment. A validator can retain unresolved hypotheses, attach supporting or contradictory evidence, and revise their status.",
+      "mechanism": "Before each task a proposer and validator update an external belief state. A frozen solver can use these beliefs and its interaction history. The authors also replay frozen belief checkpoints with a fresh solver that has no raw cross-task history.",
+      "evaluation": "Across five Qwen3.8-27B runs of 40 Database tasks, EBM averaged 0.629 reward per task and 73.0% accuracy. Dropping unresolved hypotheses at task boundaries gave 0.517 and 60.5%. Database reward was highest among the compared methods across three backbones. On Poker, another method achieved higher mean reward with Qwen.",
+      "limitations": "The two constructed environments share latent structure across tasks. Token costs depend strongly on which histories are retained. On Qwen Database, pruning historical plans and solver history reduced usage from 5.473M to 2.694M tokens per run and cumulative reward from 25.16 to 24.44. Some competing Opus results exclude failed runs.",
+      "review_depth": "full-text",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "embodied-rsi-evidence-survey",
+      "title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
+      "short_name": "Embodied RSI Evidence Survey",
+      "date": "2026-12-04",
+      "year": 2026,
+      "kind": "survey",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.06775",
+      "sources": [
+        "https://arxiv.org/abs/2612.06775",
+        "https://arxiv.org/pdf/2612.06775v1"
+      ],
+      "code_url": null,
+      "code_note": "This is a literature review with a proposed evaluation design. The referenced robot experiments are separate primary works.",
+      "topics": [
+        "surveys",
+        "recursive-improvement",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "none"
+      ],
+      "persistence": "not-applicable",
+      "learning_signal": "The survey traces where each experiment obtains feedback, what is inherited by the next learner, and what resources or assistance that learner receives.",
+      "mechanism": "It compares changes to policies, skill libraries, curricula, training code and hardware. Its proposed test gives fresh learners the original or revised learning procedure, measures what they learn under matched resources, and checks earlier behaviors for regressions.",
+      "evaluation": "Its contrasting examples include a 123-round simulated skill search that never completed its target placement, and a simulated arm whose revised procedure produced more successful controllers but had only three independent learning runs per method. Physical studies contribute separate evidence about data collection, repair and hardware changes.",
+      "limitations": "The review combines a bounded search with targeted citation following. The studies use different tasks, reset procedures and budgets. They do not provide a common effect estimate, and pooled episode counts can obscure how few learning runs were independent.",
+      "review_depth": "full-text",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "waiting-for-godel",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "short_name": "Waiting for Gödel",
+      "date": "2026-12-03",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.06167",
+      "sources": [
+        "https://arxiv.org/abs/2612.06167",
+        "https://arxiv.org/pdf/2612.06167v1",
+        "https://inherentlabs.ai/research/waiting-for-godel"
+      ],
+      "code_url": null,
+      "code_note": "The authors’ research page links the paper. The paper identifies benchmark and baseline repositories. A paper-specific public implementation, license and setup could not be verified.",
+      "topics": [
+        "recursive-improvement",
+        "architecture",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "agent-code",
+        "workflows"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Training-task trajectories and rewards guide edits to an agent harness. Validation reward and an estimate of editing advantage help select parents from the archive.",
+      "mechanism": "An agent can edit both its task solver and the procedure it uses to edit other agents. The authors test editing ability separately by having an initial and an evolved editor modify fresh copies of the same three targets. Each editor receives the same target history and three attempts per target.",
+      "evaluation": "Across five editor models and three benchmarks, all models produced harnesses with better validation performance. Evolved editors usually generated fewer tokens per edit, but their edits did not consistently outperform edits from the initial editor. In a separate Hyperagents comparison, telling the initial editor where to find past results narrowed the median performance gap.",
+      "limitations": "The editor and targets are chosen from the same search archive. Repeating edits on three targets leaves uncertainty about fresh searches and transfer to unrelated targets. The budget caps elapsed time per edit without imposing a separate token cap. Better validation reward and fewer editing tokens answer different questions.",
+      "review_depth": "full-text",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "pass-critic",
+      "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+      "short_name": "Pass-Critic",
+      "date": "2026-12-03",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.05317",
+      "sources": [
+        "https://arxiv.org/abs/2612.05317",
+        "https://arxiv.org/pdf/2612.05317v1",
+        "https://github.com/dreamkeeperhu/Pass-Critic",
+        "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/README.md",
+        "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/LICENSE",
+        "https://github.com/dreamkeeperhu/Pass-Critic/blob/b8683687ff59c6a544f3bfc9d3701da528833a8f/pyproject.toml"
+      ],
+      "code_url": "https://github.com/dreamkeeperhu/Pass-Critic",
+      "code_note": "The MIT-licensed public implementation specifies Python 3.10+, OpenPI and a policy checkpoint. Training and calibration require benchmark-specific environments and data. The README names AAAI 2027, but a primary venue record for this paper could not be verified.",
+      "topics": [
+        "memory",
+        "continual-learning",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "memory"
+      ],
+      "persistence": "both",
+      "learning_signal": "A trained critic judges candidate action chunks relative to task progress. Execution feedback and decisions enter a recent buffer and are consolidated into memory for later episodes of the same task.",
+      "mechanism": "A fixed vision-language-action policy proposes a default chunk and alternatives. A calibrated controller decides whether to substitute an alternative or take a bounded recovery step. Memory can influence both candidate assessment and the sampling of future candidates without updating deployed model weights.",
+      "evaluation": "In 1,000 sequential RoboTwin episodes, the controller with both memory pathways reached 61.1% success versus 59.0% with memory off. The authors report a paired 2.1-point gain (95% interval 0.4 to 3.7). The separate 200-episode selector study uses different episodes and is not the baseline for that gain.",
+      "limitations": "Memory accumulates within each task across repeated episodes. Cross-task memory transfer remains untested. Overall gains of the controller also depend on candidate sampling, critic training and recovery calls. The real-robot cases provide limited evidence about wider deployment.",
+      "review_depth": "full-text",
+      "checked": "2026-12-08"
+    },
     {
       "id": "sc2se",
       "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
@@ -437,6 +577,41 @@
       "limitations": "The positions within a stream are correlated. State-check acceptance measures a property of the edited artifact. End-to-end success on unseen task families remains open. The 95.6% recorded token saving bundles narrower inputs, patch format, repair and restoration. One failed rewrite lacked usage data.",
       "review_depth": "full-text",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "grounded-rsi",
+      "title": "Grounded Recursive Self-Improvement of Robot Agents",
+      "short_name": "Grounded RSI",
+      "date": "2026-11-29",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2611.39595",
+      "sources": [
+        "https://arxiv.org/abs/2611.39595",
+        "https://arxiv.org/pdf/2611.39595v2"
+      ],
+      "code_url": null,
+      "code_note": "The paper names a release repository. Its public metadata lookup returned 404 at inspection. A public implementation, license and runnable setup for this version could not be verified.",
+      "topics": [
+        "recursive-improvement",
+        "prompts",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "prompts",
+        "workflows"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Measurements and outcomes from a simulated arm constrain proposed changes to its written instructions. Paired validation decides whether to keep a candidate. A separate comparison scores changes to the procedure that proposes those instructions.",
+      "mechanism": "With model weights fixed, an inner loop edits the robot harness. An outer loop can revise the instructions for improving that harness. Fresh inner runs start from the same initial harness, allowing the authors to compare what the two procedures subsequently produce.",
+      "evaluation": "In the v2 held-out check, the revised procedure produced improved harnesses in three of three runs, versus one of three for the initial procedure. The resulting harnesses passed 214 versus 138 of 297 pooled final-set episodes. The primary one-sided permutation test over the six run scores gave p = 0.10 on the final set.",
+      "limitations": "The 297 episodes share three learned harnesses per arm. Two initial-procedure runs retained the same starting harness and reused its recorded episodes. Two unsafe episodes occurred in the revised arm of the held-out check. Safety and sustained improvement across fresh physical robots remain open.",
+      "review_depth": "full-text",
+      "checked": "2026-12-08"
     },
     {
       "id": "self-regression-test",
@@ -10364,6 +10539,10 @@
           "why": "Separate learning a memory utility estimate from updating the reasoning model."
         },
         {
+          "paper": "evolving-belief-memory",
+          "why": "Compare a stored reward estimate with an unresolved proposition. Test whether the latter helps a fresh solver without its raw history."
+        },
+        {
           "paper": "topk-memory-value",
           "why": "Check what retrieval logs identify under a declared outcome model before interpreting memory utility scores as causal contributions."
         },
@@ -10616,6 +10795,10 @@
           "why": "Trace which meta-agent components become editable and which outer controls remain fixed."
         },
         {
+          "paper": "waiting-for-godel",
+          "why": "Have the original and evolved editors modify the same targets. Check whether an apparent editing advantage survives equal access to evaluation history."
+        },
+        {
           "paper": "memrsi",
           "why": "Follow a single proposed change to the memory manager’s training rule. Compare its development-set promotion score with transfer to another dataset."
         },
@@ -10646,6 +10829,10 @@
         {
           "paper": "recurscibench",
           "why": "Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves."
+        },
+        {
+          "paper": "grounded-rsi",
+          "why": "Compare pooled robot episodes with independent learning runs when evaluating a change to the improvement procedure."
         },
         {
           "paper": "videocoevo",

@@ -127,3 +127,9 @@ Continual Orchestration Bench describes a planned release of workflow compilers,
 ## 2026-12-07 — Public evidence for three implementations
 
 The [EvidenceTree release](https://github.com/carbonforgeAI/EvidenceTree/tree/45020cb8c6f51b8ff745a432df2cd2c6bdf0697a) includes an Apache-2.0 license, a Python 3.10+ manifest, demonstrations and statistical audit materials. The [SC2SE repository](https://github.com/TicusFFF/SC2SE/tree/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7) contains its solver and skill-update pipeline, model-client and Jupyter dependencies, and third-party notices. No project-wide license file appeared in the inspected root. The [ASC authors’ repository](https://github.com/kwk2696/ASC/tree/afe2699d02c9661fb9057fe3c15b8bb0d2a1de87) provides an MIT license, pinned training dependencies, simulator setup and adapter training instructions. EmbodiEvo supplies prompts and evaluation details in the paper. No attributable public implementation with a license and setup was verified for it. These were documentation checks.
+
+## 2026-12-08 — Deployment requirements and release checks
+
+The [Pass-Critic repository](https://github.com/dreamkeeperhu/Pass-Critic/tree/b8683687ff59c6a544f3bfc9d3701da528833a8f) includes an MIT license, a Python 3.10+ manifest and configuration files. The README requires an OpenPI policy checkpoint, benchmark environments and critic training and calibration data. It describes the work as an AAAI 2027 paper. A paper-level venue record remains unverified.
+
+The repositories named by Evolving Belief Memory and Grounded RSI both returned HTTP 404 during the public metadata check. Their papers remain accessible. [Inherent’s research page](https://inherentlabs.ai/research/waiting-for-godel) links the Waiting for Gödel paper. These checks verify the reported artifact boundaries and do not reproduce the experiments.

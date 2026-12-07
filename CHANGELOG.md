@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 — Does the improvement procedure itself get better?
+
+- Added Waiting for Gödel, Grounded RSI, the Embodied RSI Evidence Survey, Pass-Critic and Evolving Belief Memory, bringing the catalog to 252 works.
+- Extended the recursive-improvement and memory reading routes with matched editor comparisons, independent robot-learning runs and tests of unresolved beliefs.
+
 ## 2026-12-07 — Which parts of experience should an agent keep?
 
 - Published the [November 30–December 6 weekly issue](docs/weekly/2026-11-30.md) with four readings on decision-critical memory, learning to retry, reusable strategies and episodic recall.
