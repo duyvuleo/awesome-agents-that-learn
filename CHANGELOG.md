@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — Model–harness co-evolution and memory control
+
+- Added five works, including two independently authored papers named CoEvo-RSI. The catalog now contains 257 works and 28 benchmarks.
+- Updated the titles for HoMe and SC2SE and the artifact records for MemRSI and CogArch. Added a dated CogArch release note to the [November 30–December 6 edition](docs/weekly/2026-11-30.md).
+
 ## 2026-12-08 — Does the improvement procedure itself get better?
 
 - Added Waiting for Gödel, Grounded RSI, the Embodied RSI Evidence Survey, Pass-Critic and Evolving Belief Memory, bringing the catalog to 252 works.

@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -43,6 +43,77 @@
     }
   },
   "papers": [
+    {
+      "id": "streamapd",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "short_name": "StreamAPD",
+      "date": "2026-12-07",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.11333",
+      "sources": [
+        "https://arxiv.org/abs/2612.11333",
+        "https://arxiv.org/pdf/2612.11333v1",
+        "https://alexios-hub.github.io/StreamAPD-Page",
+        "https://github.com/Alexios-hub/StreamAPD",
+        "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/README.md",
+        "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/LICENSE",
+        "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/pyproject.toml"
+      ],
+      "code_url": "https://github.com/Alexios-hub/StreamAPD",
+      "code_note": "The paper-linked Apache-2.0 repository includes inference and training code. Its manifest requires Python 3.11+ and the README documents PyTorch, Transformers, vLLM, checkpoints and separate benchmark assets. No research code was executed.",
+      "topics": [
+        "model-training",
+        "applications",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "A multi-step teacher built from the same backbone selects video evidence and supplies response-or-silence decisions. Teacher distributions on selected evidence supervise student answer tokens.",
+      "mechanism": "Offline distillation updates the language model and two decision tokens while freezing the visual encoder and projector. At inference the resulting model can decide when to speak and answer in one call. The teacher remains a separate, fixed procedure.",
+      "evaluation": "Across nine streaming benchmarks, the Qwen3.5-9B composite score rose from 35.70 for the base to 48.08 with the teacher and 48.84 after distillation. On IPIBench, mean inference latency fell from 376.6 ms per step for the teacher to 167.4 ms for the student. The paper also tests 4B and 8B backbones.",
+      "limitations": "Most of the reported gain comes from the teacher procedure. Distillation adds 0.76 points over its score. Latency was measured on one serving setup, and excludes teacher-data generation and training. Some metrics use a model judge. Streaming inference does not itself update the weights.",
+      "review_depth": "full-text",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "harness-sensitivity-audit",
+      "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "short_name": "Harness Sensitivity Audit",
+      "date": "2026-12-04",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.06911",
+      "sources": [
+        "https://arxiv.org/abs/2612.06911",
+        "https://arxiv.org/pdf/2612.06911v1"
+      ],
+      "code_url": null,
+      "code_note": "The paper describes the audit battery and reports plans to release its code upon acceptance. A public paper-specific implementation with license and setup was not verified.",
+      "topics": [
+        "evaluation",
+        "tools",
+        "workflows"
+      ],
+      "scope": "adjacent",
+      "update_targets": [
+        "none"
+      ],
+      "persistence": "not-applicable",
+      "learning_signal": "Matched harness changes and reruns of the unchanged system reveal variation in task success, tool choices, data grounding and recovery behavior.",
+      "mechanism": "The audit changes one harness setting at a time and reads execution traces alongside the final score. It asks whether a change exceeds baseline rerun variability and distinguishes a supported effect, evidence of equivalence and an inconclusive comparison.",
+      "evaluation": "The study spans 11 models across overlapping experiments. Thirty look-alike tools listed after the real tools cut SOP-Bench success by up to nine percentage points. With transient empty results, a short re-query instruction recovered 57–70% of the lost success, beyond the noise band on two of three tested models.",
+      "limitations": "The recovery percentage is a share of the loss under the injected fault. It is not an absolute success-rate gain. Missing records cannot always be recovered by retrying, and allowing abstention can reduce clean-run performance. Effects vary with the model, benchmark and tool protocol.",
+      "review_depth": "full-text",
+      "checked": "2026-12-09"
+    },
     {
       "id": "evolving-belief-memory",
       "title": "EBM: Evolving Belief Memory for Continual Learning Agents",
@@ -109,6 +180,80 @@
       "limitations": "The review combines a bounded search with targeted citation following. The studies use different tasks, reset procedures and budgets. They do not provide a common effect estimate, and pooled episode counts can obscure how few learning runs were independent.",
       "review_depth": "full-text",
       "checked": "2026-12-08"
+    },
+    {
+      "id": "comem-memory-control",
+      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "short_name": "CoMem",
+      "date": "2026-12-04",
+      "year": 2026,
+      "kind": "benchmark",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.06827",
+      "sources": [
+        "https://arxiv.org/abs/2612.06827",
+        "https://arxiv.org/pdf/2612.06827v1",
+        "https://github.com/Nemophilist117/CoMem",
+        "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/README.md",
+        "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/requirements.txt",
+        "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/docs/sources_and_licenses.md"
+      ],
+      "code_url": "https://github.com/Nemophilist117/CoMem",
+      "code_note": "The author repository documents the public 240-scenario subset and runners for Full History and Record Control. It requires Python 3.10+ and model access. Its LongMemEval notice covers upstream material. A project-wide license or complete 600-scenario release was not verified.",
+      "topics": [
+        "memory",
+        "evaluation",
+        "continual-learning",
+        "safety"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "memory"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Deletion, invalidation, supersession or isolation changes which older information may be used. Normal task outputs become part of each system’s subsequent history. Independent diagnostic queries leave that history untouched.",
+      "mechanism": "CoMem tests both whether an agent respects the latest control and whether it can finish unaffected tasks. A separate maintenance comparison updates summaries, plans and prior outputs that may still carry information from a changed record.",
+      "evaluation": "The full design contains 600 scenarios. Record Control raised joint completion and compliance from 52.6% to 63.1% on Qwen3.8-27B, but scored 73.6% versus 75.1% for Full History on Gemma 4 31B IT. On two 30-scenario Gemma samples, maintaining derived objects raised joint success by 3.1 and 10.9 points over source-record control.",
+      "limitations": "Behavioral violations and joint success have different denominators. Missing or indeterminate judgments can change the scored set. The derived-object comparisons use small stratified samples. Model-judged behavior on scripted scenarios cannot establish erasure of every copy or successful control in deployment.",
+      "review_depth": "full-text",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "coevo-rsi-wu",
+      "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+      "short_name": "CoEvo-RSI (Wu et al.)",
+      "date": "2026-12-04",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.06756",
+      "sources": [
+        "https://arxiv.org/abs/2612.06756",
+        "https://arxiv.org/pdf/2612.06756v1"
+      ],
+      "code_url": null,
+      "code_note": "The preprint documents evaluation protocols, compute accounting and adapted baselines. The public CoEvo-RSI repository linked to Jiaqi Su’s October paper belongs to a different study. A paper-specific executable release for Wu and colleagues was not verified.",
+      "topics": [
+        "model-training",
+        "recursive-improvement",
+        "workflows",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights",
+        "workflows",
+        "agent-code"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Per-task changes in verifier success and execution cost after a model or harness update inform the next allocation. Recent outcomes determine how much to trust a failure-attribution judgment.",
+      "mechanism": "The system alternates model training and harness editing. Tasks whose outcomes changed after one component was updated receive priority for the other component. Accepted harness edits and updated model parameters carry forward across rounds.",
+      "evaluation": "After 40 rounds and five seeds, mean final success across four benchmarks was 50.1%, versus 45.6% for the standardized HELIX-A comparison. On Terminal-Bench 2 the difference was 4.5 points (task-bootstrap 95% interval 1.6 to 7.3). Against a replayed oracle schedule the difference was 0.8 points (−2.1 to 3.6).",
+      "limitations": "The comparisons use standardized adaptations of published baselines. Observed improvement after routing a task does not show that routing it to the other component would have been worse. On the private GAIA test, the unpaired interval for the difference from HASE included zero.",
+      "review_depth": "full-text",
+      "checked": "2026-12-09"
     },
     {
       "id": "waiting-for-godel",
@@ -185,7 +330,7 @@
     },
     {
       "id": "sc2se",
-      "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+      "title": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
       "short_name": "SC2SE",
       "date": "2026-12-02",
       "year": 2026,
@@ -198,7 +343,8 @@
         "https://arxiv.org/pdf/2612.03069v1",
         "https://github.com/TicusFFF/SC2SE",
         "https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/README.md",
-        "https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt"
+        "https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt",
+        "https://arxiv.org/pdf/2612.03069v2"
       ],
       "code_url": "https://github.com/TicusFFF/SC2SE",
       "code_note": "The paper-linked repository provides the runner, library-update pipeline and requirements for model APIs and Python tool execution. The inspected root contains third-party notices but no project-wide license file. Historical runs were not reproduced.",
@@ -448,10 +594,13 @@
       "url": "https://arxiv.org/abs/2612.02741",
       "sources": [
         "https://arxiv.org/abs/2612.02741",
-        "https://arxiv.org/pdf/2612.02741v1"
+        "https://arxiv.org/pdf/2612.02741v1",
+        "https://arxiv.org/pdf/2612.02741v2",
+        "https://huggingface.co/duvi-ai/cogarch-adapters",
+        "https://huggingface.co/datasets/duvi-ai/cogarch-runs"
       ],
-      "code_url": null,
-      "code_note": "The authors describe the training protocol, registration and deviations. The linked tools are dependencies. A public study-specific repository, timestamped registration record, license and runnable setup could not be verified.",
+      "code_url": "https://huggingface.co/duvi-ai/cogarch-adapters",
+      "code_note": "Version 2 links the final adapters and prompts (MIT) and the run records (CC BY-SA 4.0). The adapter card documents loading them with the Qwen2.5-1.5B-Instruct backbone. Intermediate adapters and per-cycle memory snapshots are excluded. The paper gives a registration commit and hash but makes the document available on request.",
       "topics": [
         "model-training",
         "memory",
@@ -697,10 +846,14 @@
       "url": "https://arxiv.org/abs/2611.36706",
       "sources": [
         "https://arxiv.org/abs/2611.36706",
-        "https://arxiv.org/pdf/2611.36706v1"
+        "https://arxiv.org/pdf/2611.36706v1",
+        "https://arxiv.org/pdf/2611.36706v2",
+        "https://github.com/Litong-Liu/MemRSI",
+        "https://github.com/Litong-Liu/MemRSI/blob/c294fbe0f6236469a53ce9d9f27b3901942e189d/LICENSE",
+        "https://github.com/Litong-Liu/MemRSI/blob/c294fbe0f6236469a53ce9d9f27b3901942e189d/README.md"
       ],
-      "code_url": null,
-      "code_note": "The v1 describes the training and selection protocol. A paper-specific public implementation, license and runnable configuration could not be verified.",
+      "code_url": "https://github.com/Litong-Liu/MemRSI",
+      "code_note": "Version 2 links the authors’ MIT-licensed repository. The inspected README at c294fbe documents Python 3.12, training and evaluation environments, and diagnostics for the 9B revision search. This December 9 documentation check did not reproduce the reported experiments.",
       "topics": [
         "memory",
         "model-training",
@@ -800,7 +953,7 @@
     },
     {
       "id": "home-memory-harness",
-      "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+      "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants",
       "short_name": "HoMe",
       "date": "2026-11-25",
       "year": 2026,
@@ -816,7 +969,8 @@
         "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/README.md",
         "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/LICENSE",
         "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/pyproject.toml",
-        "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/benchmark/longmemeval/config_home.yaml"
+        "https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/benchmark/longmemeval/config_home.yaml",
+        "https://arxiv.org/pdf/2611.34624v2"
       ],
       "code_url": "https://github.com/agentscope-ai/ReMe",
       "code_note": "The authors identify HoMe as a ReMe plugin. The inspected Apache-2.0 repository specifies Python 3.11+, a benchmark configuration and model endpoints. The plugin guide describes Linux sandbox requirements. The inspected checkout was not established as the one used in the paper.",
@@ -3727,6 +3881,45 @@
       "review_depth": "full-text",
       "checked": "2026-11-09",
       "short_name": "REM"
+    },
+    {
+      "id": "coevo-rsi-su",
+      "title": "CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?",
+      "short_name": "CoEvoX (Su et al.)",
+      "date": "2026-10-18",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2610.25078",
+      "sources": [
+        "https://arxiv.org/abs/2610.25078",
+        "https://arxiv.org/pdf/2610.25078v1",
+        "https://github.com/SuJQ0722/CoEvo-RSI",
+        "https://github.com/SuJQ0722/CoEvo-RSI/blob/b9928a973af68781f0ea7fccfbb8a6ee7af0f3f1/README.md",
+        "https://github.com/SuJQ0722/CoEvo-RSI/blob/b9928a973af68781f0ea7fccfbb8a6ee7af0f3f1/pyproject.toml"
+      ],
+      "code_url": "https://github.com/SuJQ0722/CoEvo-RSI",
+      "code_note": "The paper-linked repository calls this framework CoEvoX and links the October preprint. Its Python manifest specifies 3.10 to below 3.14, and the README describes ms-swift, vLLM and domain checkpoints. No project-wide license was verified in the inspected root.",
+      "topics": [
+        "model-training",
+        "workflows",
+        "recursive-improvement",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights",
+        "agent-code",
+        "workflows"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "An archive records model checkpoints, harness versions and trajectories. Validation failures guide new designs, and successful sampled trajectories supply supervised training data.",
+      "mechanism": "A meta-agent chooses earlier harnesses as starting points and proposes edits. Each candidate can inherit a previous checkpoint or a merge of checkpoints. The selected pair is fine-tuned on its own successful trajectories and evaluated for promotion.",
+      "evaluation": "On TraceElephant, agent identification reached 70.78% and decisive-step identification 28.92%, versus 25.57% and 4.11% for the starting Qwen3.5-9B. DeepSeek-V4-Pro scored 56.62% and 31.96% on the same measures. The paper also tests role-aware text-to-SQL and smart-home instructions.",
+      "limitations": "Choosing the responsible agent and identifying the decisive step are different outcomes. The benchmark comparison combines harness search, model inheritance and training, and does not by itself isolate an improvement in the meta-agent. The authors exclude traces without an evaluable decisive step.",
+      "review_depth": "full-text",
+      "checked": "2026-12-09"
     },
     {
       "id": "memcomposer",
@@ -10563,6 +10756,10 @@
           "why": "Hold the current observation fixed and change one earlier event. Compare whether a reader recovers the difference and whether the policy acts on it."
         },
         {
+          "paper": "comem-memory-control",
+          "why": "After changing a source record, check the summary, plan and next task output. Count both compliance and successful completion."
+        },
+        {
           "paper": "rag-in-a-trenchcoat",
           "why": "Separate competitive recall from applying stored rules; inspect stateless controls, partial-constraint denominators and multi-turn protocol consistency."
         },
@@ -10825,6 +11022,14 @@
         {
           "paper": "coevobench",
           "why": "Evaluate a fixed researcher developing target weights and harnesses together; distinguish held-out system gains from improving the researcher, and audit scoring, trajectory selection and integrity penalties."
+        },
+        {
+          "paper": "coevo-rsi-su",
+          "why": "Follow how a new harness inherits its checkpoint. Compare this choice with retaining the latest checkpoint in every round."
+        },
+        {
+          "paper": "coevo-rsi-wu",
+          "why": "Compare the independent method that routes tasks between updates. Trace its evidence for choosing the recipient and its uncertainty on hidden tests."
         },
         {
           "paper": "recurscibench",

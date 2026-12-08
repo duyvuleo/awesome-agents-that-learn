@@ -48,31 +48,33 @@ How can experience become useful knowledge, a procedure, or a reusable tool?
 
 7. **[Leto: Utility-Centric Agent Memory](papers.md#leto)** — Compare an item’s feedback-based priority with the observed benefit of serving memory. Track which earlier messages can reach the agent through the fact index.
 
-8. **[HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness)** — Compare changes to the memory harness with changes to individual memories. Count search cost separately from the tokens saved on later queries.
+8. **[HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants](papers.md#home-memory-harness)** — Compare changes to the memory harness with changes to individual memories. Count search cost separately from the tokens saved on later queries.
 
 9. **[StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance](papers.md#streammembench)** — Compare two follow-up answers from the same memory checkpoint. How much does saving the preceding exchange add beyond the observations already stored?
 
 10. **[DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench)** — Hold the current observation fixed and change one earlier event. Compare whether a reader recovers the difference and whether the policy acts on it.
 
-11. **[RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't](papers.md#rag-in-a-trenchcoat)** — Separate competitive recall from applying stored rules; inspect stateless controls, partial-constraint denominators and multi-turn protocol consistency.
+11. **[Beyond Source Records: Benchmarking Memory Control in LLM Agents](papers.md#comem-memory-control)** — After changing a source record, check the summary, plan and next task output. Count both compliance and successful completion.
 
-12. **[Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents](papers.md#grepmem)** — Compare lossless episode logs plus offline policy training with structured memory; distinguish lexical access from successful recall, and count checkpoint selection and retrieval costs.
+12. **[RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't](papers.md#rag-in-a-trenchcoat)** — Separate competitive recall from applying stored rules; inspect stateless controls, partial-constraint denominators and multi-turn protocol consistency.
 
-13. **[Evolving Memory, Learning to Meta-Control: Test-Time Adaptation for Experience-augmented LLM Agents](papers.md#omce)** — Compare memory-utility scoring with learning when to retrieve, distill, or skip experience.
+13. **[Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents](papers.md#grepmem)** — Compare lossless episode logs plus offline policy training with structured memory; distinguish lexical access from successful recall, and count checkpoint selection and retrieval costs.
 
-14. **[Route to Remember: Adaptive Memory Selection for LLM Agents](papers.md#route-to-remember)** — Compare external experience routing with learned factual adapters; inspect forgetting, fallback retrieval, and write cost.
+14. **[Evolving Memory, Learning to Meta-Control: Test-Time Adaptation for Experience-augmented LLM Agents](papers.md#omce)** — Compare memory-utility scoring with learning when to retrieve, distill, or skip experience.
 
-15. **[Instant Weight-Space Consolidation for Long-Term Memory in LLMs](papers.md#clam)** — Contrast trained gradient-free consolidation with online adapter fitting; account for the growing episodic store and mixed shared-buffer gains.
+15. **[Route to Remember: Adaptive Memory Selection for LLM Agents](papers.md#route-to-remember)** — Compare external experience routing with learned factual adapters; inspect forgetting, fallback retrieval, and write cost.
 
-16. **[SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning](papers.md#skillrl)** — Contrast external skills with parameter learning and teacher-derived supervision.
+16. **[Instant Weight-Space Consolidation for Long-Term Memory in LLMs](papers.md#clam)** — Contrast trained gradient-free consolidation with online adapter fitting; account for the growing episodic store and mixed shared-buffer gains.
 
-17. **[SkillFlow:Benchmarking Lifelong Skill Discovery and Evolution for Autonomous Agents](papers.md#skillflow)** — Examine whether skill use produces measurable benefit.
+17. **[SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning](papers.md#skillrl)** — Contrast external skills with parameter learning and teacher-derived supervision.
 
-18. **[Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement](papers.md#skill-plus-plus)** — Separate retaining a skill from keeping it selectable as the library grows; compare routing with task success.
+18. **[SkillFlow:Benchmarking Lifelong Skill Discovery and Evolution for Autonomous Agents](papers.md#skillflow)** — Examine whether skill use produces measurable benefit.
 
-19. **[Coalition-Aware Skill Reliability for Self-Evolving Agents](papers.md#coalition-skill-reliability)** — Test whether a useful skill stays useful in another bank or deployment domain.
+19. **[Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement](papers.md#skill-plus-plus)** — Separate retaining a skill from keeping it selectable as the library grows; compare routing with task success.
 
-20. **[Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](papers.md#embodied-harness)** — Trace robot feedback into reusable memory and operational guidance; require refinement/test separation, reset rules and matched retries before attributing held-out transfer or a better improver.
+20. **[Coalition-Aware Skill Reliability for Self-Evolving Agents](papers.md#coalition-skill-reliability)** — Test whether a useful skill stays useful in another bank or deployment domain.
+
+21. **[Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](papers.md#embodied-harness)** — Trace robot feedback into reusable memory and operational guidance; require refinement/test separation, reset rules and matched retries before attributing held-out transfer or a better improver.
 
 
 **Study exercise:** For three methods, write the stored artifact, admission rule, retrieval rule, revision rule, and evidence that reuse helps.
@@ -206,13 +208,17 @@ Does a method change only the solver, or also the process that improves it?
 
 13. **[CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](papers.md#coevobench)** — Evaluate a fixed researcher developing target weights and harnesses together; distinguish held-out system gains from improving the researcher, and audit scoring, trajectory selection and integrity penalties.
 
-14. **[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](papers.md#recurscibench)** — Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves.
+14. **[CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?](papers.md#coevo-rsi-su)** — Follow how a new harness inherits its checkpoint. Compare this choice with retaining the latest checkpoint in every round.
 
-15. **[Grounded Recursive Self-Improvement of Robot Agents](papers.md#grounded-rsi)** — Compare pooled robot episodes with independent learning runs when evaluating a change to the improvement procedure.
+15. **[CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers.md#coevo-rsi-wu)** — Compare the independent method that routes tasks between updates. Trace its evidence for choosing the recipient and its uncertainty on hidden tests.
 
-16. **[VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo)** — Trace how a change to diagnostic guidance is evaluated through the solver edits it produces. Compare fixed-policy accuracy and inference cost.
+16. **[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](papers.md#recurscibench)** — Compare each frozen scientific agent with its starting state. Count the held-out tasks it loses even when its average improves.
 
-17. **[RSIBench-Infra: Can Agents Optimize Training and Inference Infrastructure at Production Scale?](papers.md#rsibench-infra)** — Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries.
+17. **[Grounded Recursive Self-Improvement of Robot Agents](papers.md#grounded-rsi)** — Compare pooled robot episodes with independent learning runs when evaluating a change to the improvement procedure.
+
+18. **[VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo)** — Trace how a change to diagnostic guidance is evaluated through the solver edits it produces. Compare fixed-policy accuracy and inference cost.
+
+19. **[RSIBench-Infra: Can Agents Optimize Training and Inference Infrastructure at Production Scale?](papers.md#rsibench-infra)** — Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries.
 
 
 **Study exercise:** Draw the solver, proposer, selector, and evaluator separately. Highlight what can change and what evidence would demonstrate improvement of the improver.

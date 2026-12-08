@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-252 unique works. Catalog updated: 2026-12-08; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+257 unique works. Catalog updated: 2026-12-09; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,28 +13,32 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | **StreamAPD**<br>[StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](https://arxiv.org/abs/2612.11333) | Offline distillation updates the language model and two decision tokens while freezing the visual encoder and projector. At inference the resulting model can decide when… | Model weights | preprint · full-text | [Notes](#streamapd) · [Code](https://github.com/Alexios-hub/StreamAPD) |
+| 2026-12-04 | **Harness Sensitivity Audit**<br>[What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](https://arxiv.org/abs/2612.06911) | The audit changes one harness setting at a time and reads execution traces alongside the final score. It asks whether a change exceeds baseline rerun variability and… | Analysis / no retained update | preprint · full-text | [Notes](#harness-sensitivity-audit) |
 | 2026-12-04 | **Evolving Belief Memory**<br>[EBM: Evolving Belief Memory for Continual Learning Agents](https://arxiv.org/abs/2612.06712) | Before each task a proposer and validator update an external belief state. A frozen solver can use these beliefs and its interaction history. The authors also replay… | Memory | preprint · full-text | [Notes](#evolving-belief-memory) |
 | 2026-12-04 | **Embodied RSI Evidence Survey**<br>[Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](https://arxiv.org/abs/2612.06775) | It compares changes to policies, skill libraries, curricula, training code and hardware. Its proposed test gives fresh learners the original or revised learning… | Analysis / no retained update | preprint · full-text | [Notes](#embodied-rsi-evidence-survey) |
+| 2026-12-04 | **CoMem**<br>[Beyond Source Records: Benchmarking Memory Control in LLM Agents](https://arxiv.org/abs/2612.06827) | CoMem tests both whether an agent respects the latest control and whether it can finish unaffected tasks. A separate maintenance comparison updates summaries, plans and… | Memory | preprint · full-text | [Notes](#comem-memory-control) · [Code](https://github.com/Nemophilist117/CoMem) |
+| 2026-12-04 | **CoEvo-RSI (Wu et al.)**<br>[CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](https://arxiv.org/abs/2612.06756) | The system alternates model training and harness editing. Tasks whose outcomes changed after one component was updated receive priority for the other component. Accepted… | Model weights, Workflows, Agent code | preprint · full-text | [Notes](#coevo-rsi-wu) |
 | 2026-12-03 | **Waiting for Gödel**<br>[Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167) | An agent can edit both its task solver and the procedure it uses to edit other agents. The authors test editing ability separately by having an initial and an evolved… | Agent code, Workflows | preprint · full-text | [Notes](#waiting-for-godel) |
 | 2026-12-03 | **Pass-Critic**<br>[Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317) | A fixed vision-language-action policy proposes a default chunk and alternatives. A calibrated controller decides whether to substitute an alternative or take a bounded… | Memory | preprint · full-text | [Notes](#pass-critic) · [Code](https://github.com/dreamkeeperhu/Pass-Critic) |
-| 2026-12-02 | **SC2SE**<br>[From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](https://arxiv.org/abs/2612.03069) | With model weights fixed, agents solve problems, check intermediate steps and revise a reusable library of guidance. Subsequent rounds use the library for their first… | Skills, Prompts / context | preprint · full-text | [Notes](#sc2se) · [Code](https://github.com/TicusFFF/SC2SE) |
+| 2026-12-02 | **SC2SE**<br>[Learning Reusable Skills from Self-Correction for Mathematical Reasoning](https://arxiv.org/abs/2612.03069) | With model weights fixed, agents solve problems, check intermediate steps and revise a reusable library of guidance. Subsequent rounds use the library for their first… | Skills, Prompts / context | preprint · full-text | [Notes](#sc2se) · [Code](https://github.com/TicusFFF/SC2SE) |
 | 2026-12-02 | **EmbodiEvo**<br>[EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) | A frozen model maintains a graph of states and the experiences that connect them. It retrieves paths from the current state toward the goal, then jointly edits state… | Memory, Skills | preprint · full-text | [Notes](#embodievo) |
 | 2026-12-01 | **VideoCoEvo**<br>[VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](https://arxiv.org/abs/2612.01732) | An editor changes a long-video question-answering harness under frozen model weights. After three valid rounds without an accepted edit, a reflection step can propose a… | Agent code, Prompts / context, Workflows | preprint · full-text | [Notes](#videocoevo) |
 | 2026-12-01 | **ReBranch**<br>[ReBranch: Self-Evolving Agents through Retrospective Branching](https://arxiv.org/abs/2612.01870) | One policy learns both to act and to propose where and how to change a failed trajectory. The controller sees the completed failure. Execution resumes from the restored… | Model weights | preprint · full-text | [Notes](#rebranch) |
 | 2026-12-01 | **EvidenceTree**<br>[EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](https://arxiv.org/abs/2612.02770) | The host binds the claim, test, error allocation and protected resource before verification. A persistent ledger retains inconclusive outcomes across retries. The… | Analysis / no retained update | peer-reviewed · full-text | [Notes](#evidencetree) · [Code](https://github.com/carbonforgeAI/EvidenceTree) |
 | 2026-12-01 | **DC-Bench**<br>[DC-Bench: Does Agent Memory Keep What Decisions Depend On?](https://arxiv.org/abs/2612.01503) | The same memory is given to a reader and to a decision policy in separate tests. A pair counts only if both histories are answered correctly. DC-Ledger uses a model to… | Memory | preprint · full-text | [Notes](#dc-bench) · [Code](https://github.com/dc-bench-memory/dc-bench) |
 | 2026-12-01 | **Continual Orchestration Bench**<br>[Benchmarking Continual Learning in Orchestration Agents](https://arxiv.org/abs/2612.00604) | Two fixed streams interleave recurring workflows. The simulated world and model context reset between requests, while stored experience can persist. After 32 requests… | Memory | peer-reviewed · full-text | [Notes](#continual-orchestration-bench) |
-| 2026-12-01 | **CogArch**<br>[CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](https://arxiv.org/abs/2612.02741) | Four specialist adapters independently answer each question. A coordinator adapter learns which candidate to submit. After each 100-problem practice cycle, the team… | Model weights, Memory | preprint · full-text | [Notes](#cogarch) |
+| 2026-12-01 | **CogArch**<br>[CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](https://arxiv.org/abs/2612.02741) | Four specialist adapters independently answer each question. A coordinator adapter learns which candidate to submit. After each 100-problem practice cycle, the team… | Model weights, Memory | preprint · full-text | [Notes](#cogarch) · [Code](https://huggingface.co/duvi-ai/cogarch-adapters) |
 | 2026-11-30 | **Executable Skill Learning**<br>[Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](https://arxiv.org/abs/2611.40354) | The loop collects verified records, trains adapters on a frozen base model and evaluates candidates on earlier and new tasks. A fixed rule determines release. Separately… | Model weights | preprint · full-text | [Notes](#continuous-executable-learning) · [Code](https://github.com/swedishembedded/continuous-learning-materials) |
 | 2026-11-29 | **Memory Loop Failures**<br>[Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](https://arxiv.org/abs/2611.39847) | The authors audit successive changes to shared memory components and modify the MemPro search loop. It records stable and fragile outcomes, requests targeted repairs… | Workflows, Prompts / context | preprint · full-text | [Notes](#memory-loop-failures) |
 | 2026-11-29 | **LifecycleSkillBench**<br>[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](https://arxiv.org/abs/2611.39662) | CoordinateClosure edits selected fields of a reusable skill, checks related fields, and can repair a candidate or restore an earlier checkpoint. The benchmark asks… | Skills | preprint · full-text | [Notes](#lifecycleskillbench) · [Code](https://arxiv.org/src/2611.39662v1/anc/supplementary.zip) |
 | 2026-11-29 | **Grounded RSI**<br>[Grounded Recursive Self-Improvement of Robot Agents](https://arxiv.org/abs/2611.39595) | With model weights fixed, an inner loop edits the robot harness. An outer loop can revise the instructions for improving that harness. Fresh inner runs start from the… | Prompts / context, Workflows | preprint · full-text | [Notes](#grounded-rsi) |
 | 2026-11-27 | **Self-Regression-Test**<br>[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](https://arxiv.org/abs/2611.36802) | Each skill retains a versioned regression suite. A controller runs the suite on candidate edits, allows bounded repair, and periodically refreshes tests as usage… | Skills | preprint · full-text | [Notes](#self-regression-test) |
 | 2026-11-26 | **Self-Rewarded Exploration**<br>[Agent Learning from Single-Feedback Deployment Experience](https://arxiv.org/abs/2611.35765) | Self-Rewarded Exploration updates the policy across a stream of tasks. The actor receives the original task in each replay. The trainer normalizes self-rewards among the… | Model weights | preprint · full-text | [Notes](#self-rewarded-exploration) · [Code](https://github.com/trxcc/SRE) |
-| 2026-11-26 | **MemRSI**<br>[MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) | The current manager proposes a harness revision, trains a candidate from its retained checkpoint, and keeps the new policy and harness together if validation utility… | Model weights, Workflows, Memory | preprint · full-text | [Notes](#memrsi) |
+| 2026-11-26 | **MemRSI**<br>[MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) | The current manager proposes a harness revision, trains a candidate from its retained checkpoint, and keeps the new policy and harness together if validation utility… | Model weights, Workflows, Memory | preprint · full-text | [Notes](#memrsi) · [Code](https://github.com/Litong-Liu/MemRSI) |
 | 2026-11-25 | **Skill Lift Audit**<br>[What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](https://arxiv.org/abs/2611.33943) | The authors pair trials by agent configuration and task, shuffle condition labels within cells and compare replay estimates with estimates using separate decision and… | Analysis / no retained update | preprint · full-text | [Notes](#skill-lift-audit) · [Code](https://github.com/rrrrr4788/skillsbench-lift-reanalysis) |
 | 2026-11-25 | **IRTIQA**<br>[IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](https://arxiv.org/abs/2611.34303) | IRTIQA freezes the English-evolved agents and changes the language of the task request across aligned English, translated Urdu and Urdu–English code-switched inputs.… | Model weights, Prompts / context, Tools, Memory | preprint · full-text | [Notes](#irtiqa) · [Code](https://github.com/Hashmat02/IRTIQA) |
-| 2026-11-25 | **HoMe**<br>[HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](https://arxiv.org/abs/2611.34624) | An external optimizer edits a memory harness within a fixed ReMe runtime. It can change how notes are written, indexed and queried. The manager prioritizes difficult… | Agent code, Prompts / context, Workflows | preprint · full-text | [Notes](#home-memory-harness) · [Code](https://github.com/agentscope-ai/ReMe) |
+| 2026-11-25 | **HoMe**<br>[HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants](https://arxiv.org/abs/2611.34624) | An external optimizer edits a memory harness within a fixed ReMe runtime. It can change how notes are written, indexed and queried. The manager prioritizes difficult… | Agent code, Prompts / context, Workflows | preprint · full-text | [Notes](#home-memory-harness) · [Code](https://github.com/agentscope-ai/ReMe) |
 | 2026-11-24 | **VISE**<br>[VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations](https://arxiv.org/abs/2611.32480) | VISE extracts tool capabilities, calling conditions and outputs from implementation code. It uses that evidence to edit specific instructions in a Markdown skill. The… | Skills | preprint · full-text | [Notes](#vise) |
 | 2026-11-24 | **RecurSciBench**<br>[RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](https://arxiv.org/abs/2611.32508) | Four scientific agents retain changes in research memory, skills or harness code. The benchmark freezes each evolved state and its initial counterpart, then starts a… | Memory, Skills, Agent code | preprint · full-text | [Notes](#recurscibench) |
 | 2026-11-24 | **Leto**<br>[Leto: Utility-Centric Agent Memory](https://arxiv.org/abs/2611.33005) | Leto retains conversations, indexes their source spans by extracted facts, and builds a standing user profile and task state between requests. A weighted average of an… | Memory | preprint · full-text | [Notes](#leto) |
@@ -113,6 +117,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 | 2026-10-20 | **RSI evidence audit**<br>[Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610) | Measures reported evaluation designs against distinct claims about final products, accumulation, repeatability and improvement of the improver. Its codebook separates… | Analysis / no retained update | preprint · full-text | [Notes](#rsi-evaluation-audit) |
 | 2026-10-19 | **Continual learning limits**<br>[Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858) | Evaluates fixed-weight agents that retain retrieved reflections, a globally rewritten strategy prompt, or an editable workspace across task blocks. Shared harnesses… | Memory, Prompts / context, Agent code | preprint · full-text | [Notes](#self-evolving-continual-learners) |
 | 2026-10-19 | **REM**<br>[REM: What to Store, When to Recall, What to Forget in Experience Memory for Coding Agents](https://arxiv.org/abs/2610.27377) | Consolidates a fixed pool of solved coding traces into short localize/understand/fix/verify documents. A retrieved document persists throughout the new task; a… | Memory, Prompts / context | peer-reviewed · full-text | [Notes](#rem-experience-memory) |
+| 2026-10-18 | **CoEvoX (Su et al.)**<br>[CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?](https://arxiv.org/abs/2610.25078) | A meta-agent chooses earlier harnesses as starting points and proposes edits. Each candidate can inherit a previous checkpoint or a merge of checkpoints. The selected… | Model weights, Agent code, Workflows | preprint · full-text | [Notes](#coevo-rsi-su) · [Code](https://github.com/SuJQ0722/CoEvo-RSI) |
 | 2026-10-15 | **MemComposer**<br>[MemComposer: Learning to Assemble Memories for LLM Agents via Reinforcement Learning](https://arxiv.org/abs/2610.21091) | Trains a separate LoRA memory composer with GRPO-based ExPO to choose an ordered, variable-size subset of ten retrieved experiences. The composer reads digests and the… | Model weights, Prompts / context | preprint · full-text | [Notes](#memcomposer) · [Code](https://github.com/Makr-Xie/MemComposer) |
 | 2026-10-09 | **Harness²**<br>[Harness^2: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224) | Proposes invariant and domain-specific edits to an eight-component harness, probes both, and composes an executed successor. Adopted harnesses and evidence-linked… | Agent code, Prompts / context, Memory, Skills, Tools | preprint · full-text | [Notes](#harness2) · [Code](https://github.com/google-research/harness2) |
 | 2026-10-07 | **EmbodiedRSI**<br>[EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution](https://arxiv.org/abs/2610.10498) | Evolves code and skills around a frozen robot policy, using matched experiments to update hypothesis support and rank further trials by expected information gain per… | Agent code, Skills, Memory, Model weights | preprint · full-text | [Notes](#embodiedrsi) |
@@ -268,6 +273,50 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## Full annotations
 
+<a id="streamapd"></a>
+
+## StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation
+
+**2026-12-07 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.11333)
+
+**Mechanism.** Offline distillation updates the language model and two decision tokens while freezing the visual encoder and projector. At inference the resulting model can decide when to speak and answer in one call. The teacher remains a separate, fixed procedure.
+
+**What changes:** Model weights. **Persistence:** across-tasks. **Learning signal:** A multi-step teacher built from the same backbone selects video evidence and supplies response-or-silence decisions. Teacher distributions on selected evidence supervise student answer tokens.
+
+**Evaluation.** Across nine streaming benchmarks, the Qwen3.5-9B composite score rose from 35.70 for the base to 48.08 with the teacher and 48.84 after distillation. On IPIBench, mean inference latency fell from 376.6 ms per step for the teacher to 167.4 ms for the student. The paper also tests 4B and 8B backbones.
+
+**Boundary.** Most of the reported gain comes from the teacher procedure. Distillation adds 0.76 points over its score. Latency was measured on one serving setup, and excludes teacher-data generation and training. Some metrics use a model judge. Streaming inference does not itself update the weights.
+
+**Code / data.** [Official artifact](https://github.com/Alexios-hub/StreamAPD) — The paper-linked Apache-2.0 repository includes inference and training code. Its manifest requires Python 3.11+ and the README documents PyTorch, Transformers, vLLM, checkpoints and separate benchmark assets. No research code was executed.
+
+**Topics:** model-training, applications, evaluation. **Reviewed:** full-text · 2026-12-09.
+
+[Source 1](https://arxiv.org/abs/2612.11333) · [Source 2](https://arxiv.org/pdf/2612.11333v1) · [Source 3](https://alexios-hub.github.io/StreamAPD-Page) · [Source 4](https://github.com/Alexios-hub/StreamAPD) · [Source 5](https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/README.md) · [Source 6](https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/LICENSE) · [Source 7](https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/pyproject.toml)
+
+<a id="harness-sensitivity-audit"></a>
+
+## What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks
+
+**2026-12-04 · preprint · adjacent · paper**
+
+[Primary source](https://arxiv.org/abs/2612.06911)
+
+**Mechanism.** The audit changes one harness setting at a time and reads execution traces alongside the final score. It asks whether a change exceeds baseline rerun variability and distinguishes a supported effect, evidence of equivalence and an inconclusive comparison.
+
+**What changes:** Analysis / no retained update. **Persistence:** not-applicable. **Learning signal:** Matched harness changes and reruns of the unchanged system reveal variation in task success, tool choices, data grounding and recovery behavior.
+
+**Evaluation.** The study spans 11 models across overlapping experiments. Thirty look-alike tools listed after the real tools cut SOP-Bench success by up to nine percentage points. With transient empty results, a short re-query instruction recovered 57–70% of the lost success, beyond the noise band on two of three tested models.
+
+**Boundary.** The recovery percentage is a share of the loss under the injected fault. It is not an absolute success-rate gain. Missing records cannot always be recovered by retrying, and allowing abstention can reduce clean-run performance. Effects vary with the model, benchmark and tool protocol.
+
+**Code / data.** The paper describes the audit battery and reports plans to release its code upon acceptance. A public paper-specific implementation with license and setup was not verified.
+
+**Topics:** evaluation, tools, workflows. **Reviewed:** full-text · 2026-12-09.
+
+[Source 1](https://arxiv.org/abs/2612.06911) · [Source 2](https://arxiv.org/pdf/2612.06911v1)
+
 <a id="evolving-belief-memory"></a>
 
 ## EBM: Evolving Belief Memory for Continual Learning Agents
@@ -311,6 +360,50 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** surveys, recursive-improvement, evaluation, applications. **Reviewed:** full-text · 2026-12-08.
 
 [Source 1](https://arxiv.org/abs/2612.06775) · [Source 2](https://arxiv.org/pdf/2612.06775v1)
+
+<a id="comem-memory-control"></a>
+
+## Beyond Source Records: Benchmarking Memory Control in LLM Agents
+
+**2026-12-04 · preprint · core · benchmark**
+
+[Primary source](https://arxiv.org/abs/2612.06827)
+
+**Mechanism.** CoMem tests both whether an agent respects the latest control and whether it can finish unaffected tasks. A separate maintenance comparison updates summaries, plans and prior outputs that may still carry information from a changed record.
+
+**What changes:** Memory. **Persistence:** across-tasks. **Learning signal:** Deletion, invalidation, supersession or isolation changes which older information may be used. Normal task outputs become part of each system’s subsequent history. Independent diagnostic queries leave that history untouched.
+
+**Evaluation.** The full design contains 600 scenarios. Record Control raised joint completion and compliance from 52.6% to 63.1% on Qwen3.8-27B, but scored 73.6% versus 75.1% for Full History on Gemma 4 31B IT. On two 30-scenario Gemma samples, maintaining derived objects raised joint success by 3.1 and 10.9 points over source-record control.
+
+**Boundary.** Behavioral violations and joint success have different denominators. Missing or indeterminate judgments can change the scored set. The derived-object comparisons use small stratified samples. Model-judged behavior on scripted scenarios cannot establish erasure of every copy or successful control in deployment.
+
+**Code / data.** [Official artifact](https://github.com/Nemophilist117/CoMem) — The author repository documents the public 240-scenario subset and runners for Full History and Record Control. It requires Python 3.10+ and model access. Its LongMemEval notice covers upstream material. A project-wide license or complete 600-scenario release was not verified.
+
+**Topics:** memory, evaluation, continual-learning, safety. **Reviewed:** full-text · 2026-12-09.
+
+[Source 1](https://arxiv.org/abs/2612.06827) · [Source 2](https://arxiv.org/pdf/2612.06827v1) · [Source 3](https://github.com/Nemophilist117/CoMem) · [Source 4](https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/README.md) · [Source 5](https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/requirements.txt) · [Source 6](https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/docs/sources_and_licenses.md)
+
+<a id="coevo-rsi-wu"></a>
+
+## CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution
+
+**2026-12-04 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.06756)
+
+**Mechanism.** The system alternates model training and harness editing. Tasks whose outcomes changed after one component was updated receive priority for the other component. Accepted harness edits and updated model parameters carry forward across rounds.
+
+**What changes:** Model weights, Workflows, Agent code. **Persistence:** across-tasks. **Learning signal:** Per-task changes in verifier success and execution cost after a model or harness update inform the next allocation. Recent outcomes determine how much to trust a failure-attribution judgment.
+
+**Evaluation.** After 40 rounds and five seeds, mean final success across four benchmarks was 50.1%, versus 45.6% for the standardized HELIX-A comparison. On Terminal-Bench 2 the difference was 4.5 points (task-bootstrap 95% interval 1.6 to 7.3). Against a replayed oracle schedule the difference was 0.8 points (−2.1 to 3.6).
+
+**Boundary.** The comparisons use standardized adaptations of published baselines. Observed improvement after routing a task does not show that routing it to the other component would have been worse. On the private GAIA test, the unpaired interval for the difference from HASE included zero.
+
+**Code / data.** The preprint documents evaluation protocols, compute accounting and adapted baselines. The public CoEvo-RSI repository linked to Jiaqi Su’s October paper belongs to a different study. A paper-specific executable release for Wu and colleagues was not verified.
+
+**Topics:** model-training, recursive-improvement, workflows, evaluation. **Reviewed:** full-text · 2026-12-09.
+
+[Source 1](https://arxiv.org/abs/2612.06756) · [Source 2](https://arxiv.org/pdf/2612.06756v1)
 
 <a id="waiting-for-godel"></a>
 
@@ -358,7 +451,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 <a id="sc2se"></a>
 
-## From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning
+## Learning Reusable Skills from Self-Correction for Mathematical Reasoning
 
 **2026-12-02 · preprint · core · paper**
 
@@ -376,7 +469,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **Topics:** skills, prompts, evaluation. **Reviewed:** full-text · 2026-12-07.
 
-[Source 1](https://arxiv.org/abs/2612.03069) · [Source 2](https://arxiv.org/pdf/2612.03069v1) · [Source 3](https://github.com/TicusFFF/SC2SE) · [Source 4](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/README.md) · [Source 5](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt)
+[Source 1](https://arxiv.org/abs/2612.03069) · [Source 2](https://arxiv.org/pdf/2612.03069v1) · [Source 3](https://github.com/TicusFFF/SC2SE) · [Source 4](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/README.md) · [Source 5](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt) · [Source 6](https://arxiv.org/pdf/2612.03069v2)
 
 <a id="embodievo"></a>
 
@@ -526,11 +619,11 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **Boundary.** The memory comparison used three seeds per condition (p = 0.057 for the mean difference), one 1.5B backbone and similarity retrieval of whole episodes. Multiple benchmark comparisons were uncorrected. The study lacks a trained single-model baseline and an execution-based code selector under the same budget.
 
-**Code / data.** The authors describe the training protocol, registration and deviations. The linked tools are dependencies. A public study-specific repository, timestamped registration record, license and runnable setup could not be verified.
+**Code / data.** [Official artifact](https://huggingface.co/duvi-ai/cogarch-adapters) — Version 2 links the final adapters and prompts (MIT) and the run records (CC BY-SA 4.0). The adapter card documents loading them with the Qwen2.5-1.5B-Instruct backbone. Intermediate adapters and per-cycle memory snapshots are excluded. The paper gives a registration commit and hash but makes the document available on request.
 
 **Topics:** model-training, memory, architecture, evaluation. **Reviewed:** full-text · 2026-12-04.
 
-[Source 1](https://arxiv.org/abs/2612.02741) · [Source 2](https://arxiv.org/pdf/2612.02741v1)
+[Source 1](https://arxiv.org/abs/2612.02741) · [Source 2](https://arxiv.org/pdf/2612.02741v1) · [Source 3](https://arxiv.org/pdf/2612.02741v2) · [Source 4](https://huggingface.co/duvi-ai/cogarch-adapters) · [Source 5](https://huggingface.co/datasets/duvi-ai/cogarch-runs)
 
 <a id="continuous-executable-learning"></a>
 
@@ -680,11 +773,11 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **Boundary.** Candidate selection reused 426 questions from four development conversations. The continuation budget matches the retained path and excludes rejected proposals. One rejected candidate transferred better to MemEye. The small source panel and fixed promotion rule limit claims about open-ended improvement.
 
-**Code / data.** The v1 describes the training and selection protocol. A paper-specific public implementation, license and runnable configuration could not be verified.
+**Code / data.** [Official artifact](https://github.com/Litong-Liu/MemRSI) — Version 2 links the authors’ MIT-licensed repository. The inspected README at c294fbe documents Python 3.12, training and evaluation environments, and diagnostics for the 9B revision search. This December 9 documentation check did not reproduce the reported experiments.
 
 **Topics:** memory, model-training, recursive-improvement, evaluation. **Reviewed:** full-text · 2026-12-02.
 
-[Source 1](https://arxiv.org/abs/2611.36706) · [Source 2](https://arxiv.org/pdf/2611.36706v1)
+[Source 1](https://arxiv.org/abs/2611.36706) · [Source 2](https://arxiv.org/pdf/2611.36706v1) · [Source 3](https://arxiv.org/pdf/2611.36706v2) · [Source 4](https://github.com/Litong-Liu/MemRSI) · [Source 5](https://github.com/Litong-Liu/MemRSI/blob/c294fbe0f6236469a53ce9d9f27b3901942e189d/LICENSE) · [Source 6](https://github.com/Litong-Liu/MemRSI/blob/c294fbe0f6236469a53ce9d9f27b3901942e189d/README.md)
 
 <a id="skill-lift-audit"></a>
 
@@ -732,7 +825,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 <a id="home-memory-harness"></a>
 
-## HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants
+## HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants
 
 **2026-11-25 · preprint · core · paper**
 
@@ -750,7 +843,7 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **Topics:** memory, workflows, architecture, evaluation. **Reviewed:** full-text · 2026-12-01.
 
-[Source 1](https://arxiv.org/abs/2611.34624) · [Source 2](https://arxiv.org/pdf/2611.34624v1) · [Source 3](https://github.com/agentscope-ai/ReMe) · [Source 4](https://reme.agentscope.io/en/plugins/home) · [Source 5](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/README.md) · [Source 6](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/LICENSE) · [Source 7](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/pyproject.toml) · [Source 8](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/benchmark/longmemeval/config_home.yaml)
+[Source 1](https://arxiv.org/abs/2611.34624) · [Source 2](https://arxiv.org/pdf/2611.34624v1) · [Source 3](https://github.com/agentscope-ai/ReMe) · [Source 4](https://reme.agentscope.io/en/plugins/home) · [Source 5](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/README.md) · [Source 6](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/LICENSE) · [Source 7](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/pyproject.toml) · [Source 8](https://github.com/agentscope-ai/ReMe/blob/af597d5d57c1441b9fc7136aa0dbc41d3946546c/benchmark/longmemeval/config_home.yaml) · [Source 9](https://arxiv.org/pdf/2611.34624v2)
 
 <a id="vise"></a>
 
@@ -2471,6 +2564,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** memory, evaluation, applications. **Reviewed:** full-text · 2026-11-09.
 
 [Source 1](https://arxiv.org/abs/2610.27377) · [Source 2](https://arxiv.org/html/2610.27377v1) · [Source 3](https://arxiv.org/pdf/2610.27377v1) · [Source 4](https://clea-neurips.github.io/)
+
+<a id="coevo-rsi-su"></a>
+
+## CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?
+
+**2026-10-18 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2610.25078)
+
+**Mechanism.** A meta-agent chooses earlier harnesses as starting points and proposes edits. Each candidate can inherit a previous checkpoint or a merge of checkpoints. The selected pair is fine-tuned on its own successful trajectories and evaluated for promotion.
+
+**What changes:** Model weights, Agent code, Workflows. **Persistence:** across-tasks. **Learning signal:** An archive records model checkpoints, harness versions and trajectories. Validation failures guide new designs, and successful sampled trajectories supply supervised training data.
+
+**Evaluation.** On TraceElephant, agent identification reached 70.78% and decisive-step identification 28.92%, versus 25.57% and 4.11% for the starting Qwen3.5-9B. DeepSeek-V4-Pro scored 56.62% and 31.96% on the same measures. The paper also tests role-aware text-to-SQL and smart-home instructions.
+
+**Boundary.** Choosing the responsible agent and identifying the decisive step are different outcomes. The benchmark comparison combines harness search, model inheritance and training, and does not by itself isolate an improvement in the meta-agent. The authors exclude traces without an evaluable decisive step.
+
+**Code / data.** [Official artifact](https://github.com/SuJQ0722/CoEvo-RSI) — The paper-linked repository calls this framework CoEvoX and links the October preprint. Its Python manifest specifies 3.10 to below 3.14, and the README describes ms-swift, vLLM and domain checkpoints. No project-wide license was verified in the inspected root.
+
+**Topics:** model-training, workflows, recursive-improvement, applications. **Reviewed:** full-text · 2026-12-09.
+
+[Source 1](https://arxiv.org/abs/2610.25078) · [Source 2](https://arxiv.org/pdf/2610.25078v1) · [Source 3](https://github.com/SuJQ0722/CoEvo-RSI) · [Source 4](https://github.com/SuJQ0722/CoEvo-RSI/blob/b9928a973af68781f0ea7fccfbb8a6ee7af0f3f1/README.md) · [Source 5](https://github.com/SuJQ0722/CoEvo-RSI/blob/b9928a973af68781f0ea7fccfbb8a6ee7af0f3f1/pyproject.toml)
 
 <a id="memcomposer"></a>
 

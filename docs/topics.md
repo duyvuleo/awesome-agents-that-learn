@@ -58,8 +58,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="memory"></a>
 
-## Memory and experience (113)
+## Memory and experience (114)
 - 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory) · core · preprint
+- 2026-12-04 — [Beyond Source Records: Benchmarking Memory Control in LLM Agents](papers.md#comem-memory-control) · core · preprint
 - 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic) · core · preprint
 - 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
@@ -67,7 +68,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
 - 2026-11-29 — [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures) · core · preprint
 - 2026-11-26 — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi) · core · preprint
-- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness) · core · preprint
+- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants](papers.md#home-memory-harness) · core · preprint
 - 2026-11-24 — [Leto: Utility-Centric Agent Memory](papers.md#leto) · core · preprint
 - 2026-11-20 — [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](papers.md#embodied-harness) · core · preprint
 - 2026-11-19 — [Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills](papers.md#skillplumber) · core · preprint
@@ -176,7 +177,7 @@ A work may appear in several topics; counts here are not additive.
 <a id="skills"></a>
 
 ## Skill acquisition and reuse (66)
-- 2026-12-02 — [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](papers.md#sc2se) · core · preprint
+- 2026-12-02 — [Learning Reusable Skills from Self-Correction for Mathematical Reasoning](papers.md#sc2se) · core · preprint
 - 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench) · core · preprint
 - 2026-11-27 — [Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](papers.md#self-regression-test) · core · preprint
@@ -245,7 +246,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="tools"></a>
 
-## Tool creation and learning (27)
+## Tool creation and learning (28)
+- 2026-12-04 — [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](papers.md#harness-sensitivity-audit) · adjacent · preprint
 - 2026-12-01 — [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](papers.md#dc-bench) · core · preprint
 - 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench) · core · preprint
@@ -277,7 +279,7 @@ A work may appear in several topics; counts here are not additive.
 <a id="prompts"></a>
 
 ## Prompt and context optimization (40)
-- 2026-12-02 — [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](papers.md#sc2se) · core · preprint
+- 2026-12-02 — [Learning Reusable Skills from Self-Correction for Mathematical Reasoning](papers.md#sc2se) · core · preprint
 - 2026-11-29 — [Grounded Recursive Self-Improvement of Robot Agents](papers.md#grounded-rsi) · core · preprint
 - 2026-11-20 — [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](papers.md#embodied-harness) · core · preprint
 - 2026-11-19 — [How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study](papers.md#skilldiff) · core · preprint
@@ -320,11 +322,13 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="workflows"></a>
 
-## Workflow improvement (44)
+## Workflow improvement (47)
+- 2026-12-04 — [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](papers.md#harness-sensitivity-audit) · adjacent · preprint
+- 2026-12-04 — [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers.md#coevo-rsi-wu) · core · preprint
 - 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
 - 2026-11-29 — [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers.md#memory-loop-failures) · core · preprint
 - 2026-11-25 — [IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](papers.md#irtiqa) · core · preprint
-- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness) · core · preprint
+- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants](papers.md#home-memory-harness) · core · preprint
 - 2026-11-20 — [CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](papers.md#coevobench) · core · preprint
 - 2026-11-18 — [RSIBench-Infra: Can Agents Optimize Training and Inference Infrastructure at Production Scale?](papers.md#rsibench-infra) · core · preprint
 - 2026-11-17 — [The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis) · core · preprint
@@ -346,6 +350,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-10-26 — [CEPO: A General Framework for Improving Prompt Optimization in Multi-Agent Systems](papers.md#cepo) · core · preprint
 - 2026-10-25 — [MultiEvoSkill: Structure-Aware Multi-Agent Skill Evolution for Generalizable Skill Artifacts](papers.md#multievoskill) · core · preprint
 - 2026-10-25 — [EMMA: Structured Episodic Memory for Multi-Agent Workflow Synthesis](papers.md#emma) · core · preprint
+- 2026-10-18 — [CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?](papers.md#coevo-rsi-su) · core · preprint
 - 2026-09-27 — [EasyFoam: Skill-Oriented OpenFOAM Agents with Evidence-Driven Evolution](papers.md#easyfoam) · core · preprint
 - 2026-09-02 — [MASkills: Continual Skills Optimization for Multi-Agent LLM Systems](papers.md#maskills) · core · peer-reviewed
 - 2026-08-05 — [EvolveNet: Collaborative Harness Evolution for Agent Self-Improvement](papers.md#evolvenet) · core · preprint
@@ -371,7 +376,7 @@ A work may appear in several topics; counts here are not additive.
 ## Agent architecture (58)
 - 2026-12-03 — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](papers.md#waiting-for-godel) · core · preprint
 - 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
-- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness) · core · preprint
+- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants](papers.md#home-memory-harness) · core · preprint
 - 2026-11-17 — [The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis) · core · preprint
 - 2026-11-17 — [GRAFT: Execution-Guided Genetic Recombination for Agent Design](papers.md#graft) · core · preprint
 - 2026-11-13 — [AutoRL: A Multi-Agent System towards Autonomous Reinforcement Learning](papers.md#autorl) · core · preprint
@@ -430,7 +435,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="model-training"></a>
 
-## Learning in model weights (82)
+## Learning in model weights (85)
+- 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
+- 2026-12-04 — [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers.md#coevo-rsi-wu) · core · preprint
 - 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
 - 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
 - 2026-11-30 — [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](papers.md#continuous-executable-learning) · core · preprint
@@ -457,6 +464,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-10-26 — [Agent Memory as Recommendation: Recommender-System Design for Long-Term Memory of LLM Agents](papers.md#agentmemrec) · adjacent · preprint
 - 2026-10-23 — [On-Policy Self-Training: Data-Free Self-Improvement in Large Language Models](papers.md#on-policy-self-training) · adjacent · preprint
 - 2026-10-22 — [METTA: Memory-Enhanced Test-Time Adaptation for Meta-Reinforcement Learning](papers.md#metta) · adjacent · preprint
+- 2026-10-18 — [CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?](papers.md#coevo-rsi-su) · core · preprint
 - 2026-10-15 — [MemComposer: Learning to Assemble Memories for LLM Agents via Reinforcement Learning](papers.md#memcomposer) · core · preprint
 - 2026-10-07 — [EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution](papers.md#embodiedrsi) · core · preprint
 - 2026-10-04 — [ASCENT: Online Test-Time Training of Long-Horizon Agents via Self-Distillation of Verified Experience](papers.md#ascent) · core · preprint
@@ -545,8 +553,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="continual-learning"></a>
 
-## Continual and lifelong learning (71)
+## Continual and lifelong learning (72)
 - 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory) · core · preprint
+- 2026-12-04 — [Beyond Source Records: Benchmarking Memory Control in LLM Agents](papers.md#comem-memory-control) · core · preprint
 - 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic) · core · preprint
 - 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
 - 2026-12-01 — [Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench) · core · peer-reviewed
@@ -620,8 +629,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="recursive-improvement"></a>
 
-## Improving the improver (38)
+## Improving the improver (40)
 - 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](papers.md#embodied-rsi-evidence-survey) · core · preprint
+- 2026-12-04 — [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers.md#coevo-rsi-wu) · core · preprint
 - 2026-12-03 — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](papers.md#waiting-for-godel) · core · preprint
 - 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
 - 2026-11-29 — [Grounded Recursive Self-Improvement of Robot Agents](papers.md#grounded-rsi) · core · preprint
@@ -638,6 +648,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-10-26 — [Skill$^{\infty}$: Recursive Self-Improvement for Agent Skill Optimization](papers.md#skill-infinity) · core · preprint
 - 2026-10-21 — [Recursive Self-Improvement on a Budget: Scoring Code Edits Before They Run](papers.md#rsi-budget-code-scoring) · core · preprint
 - 2026-10-20 — [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](papers.md#rsi-evaluation-audit) · core · preprint
+- 2026-10-18 — [CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?](papers.md#coevo-rsi-su) · core · preprint
 - 2026-10-09 — [Harness^2: Recursive Agent Harnessing for an Open World](papers.md#harness2) · core · preprint
 - 2026-10-02 — [VERSE: Verified Self-Evolving Optimizer for Agent Harnesses](papers.md#verse) · core · preprint
 - 2026-09-27 — [Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benchmarks](papers.md#reuse-evaluation) · core · preprint
@@ -662,12 +673,16 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="evaluation"></a>
 
-## Evaluation and negative results (163)
+## Evaluation and negative results (167)
+- 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
+- 2026-12-04 — [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](papers.md#harness-sensitivity-audit) · adjacent · preprint
 - 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory) · core · preprint
 - 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](papers.md#embodied-rsi-evidence-survey) · core · preprint
+- 2026-12-04 — [Beyond Source Records: Benchmarking Memory Control in LLM Agents](papers.md#comem-memory-control) · core · preprint
+- 2026-12-04 — [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers.md#coevo-rsi-wu) · core · preprint
 - 2026-12-03 — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](papers.md#waiting-for-godel) · core · preprint
 - 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic) · core · preprint
-- 2026-12-02 — [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](papers.md#sc2se) · core · preprint
+- 2026-12-02 — [Learning Reusable Skills from Self-Correction for Mathematical Reasoning](papers.md#sc2se) · core · preprint
 - 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
 - 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
 - 2026-12-01 — [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](papers.md#evidencetree) · adjacent · peer-reviewed
@@ -683,7 +698,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-11-26 — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers.md#memrsi) · core · preprint
 - 2026-11-25 — [What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](papers.md#skill-lift-audit) · core · preprint
 - 2026-11-25 — [IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?](papers.md#irtiqa) · core · preprint
-- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](papers.md#home-memory-harness) · core · preprint
+- 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants](papers.md#home-memory-harness) · core · preprint
 - 2026-11-24 — [VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations](papers.md#vise) · core · preprint
 - 2026-11-24 — [RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](papers.md#recurscibench) · core · preprint
 - 2026-11-24 — [Leto: Utility-Centric Agent Memory](papers.md#leto) · core · preprint
@@ -829,7 +844,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="safety"></a>
 
-## Safety, drift, and integrity (23)
+## Safety, drift, and integrity (24)
+- 2026-12-04 — [Beyond Source Records: Benchmarking Memory Control in LLM Agents](papers.md#comem-memory-control) · core · preprint
 - 2026-12-01 — [EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents](papers.md#evidencetree) · adjacent · peer-reviewed
 - 2026-11-18 — [Safe Personal RSI: Evaluating and Repairing Personal-Agent Updates](papers.md#safe-personal-rsi) · core · preprint
 - 2026-11-17 — [When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in Evolving Environments](papers.md#skill-state-maintenance) · core · preprint
@@ -856,7 +872,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="applications"></a>
 
-## Applied learning agents (72)
+## Applied learning agents (74)
+- 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
 - 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](papers.md#embodied-rsi-evidence-survey) · core · preprint
 - 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic) · core · preprint
 - 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
@@ -895,6 +912,7 @@ A work may appear in several topics; counts here are not additive.
 - 2026-10-22 — [METTA: Memory-Enhanced Test-Time Adaptation for Meta-Reinforcement Learning](papers.md#metta) · adjacent · preprint
 - 2026-10-21 — [Recursive Self-Improvement on a Budget: Scoring Code Edits Before They Run](papers.md#rsi-budget-code-scoring) · core · preprint
 - 2026-10-19 — [REM: What to Store, When to Recall, What to Forget in Experience Memory for Coding Agents](papers.md#rem-experience-memory) · adjacent · peer-reviewed
+- 2026-10-18 — [CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?](papers.md#coevo-rsi-su) · core · preprint
 - 2026-10-09 — [Harness^2: Recursive Agent Harnessing for an Open World](papers.md#harness2) · core · preprint
 - 2026-10-07 — [EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution](papers.md#embodiedrsi) · core · preprint
 - 2026-10-04 — [ASCENT: Online Test-Time Training of Long-Horizon Agents via Self-Distillation of Verified Experience](papers.md#ascent) · core · preprint

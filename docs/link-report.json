@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T22:09:56.350808+00:00",
+  "checked_at_utc": "2026-12-08T22:24:55.297116+00:00",
   "scope": "all-catalog-and-weekly-sources",
   "limitations": "HTTP success and title matching do not validate scientific claims, code completeness, licensing, or reproducibility. Restricted/transient and inconclusive responses require manual review.",
   "results": [
@@ -343,6 +343,12 @@
       "url": "https://aclanthology.org/2026.findings-emnlp.992/",
       "http_status": 200,
       "final_url": "https://aclanthology.org/2026.findings-emnlp.992/",
+      "status": "reachable"
+    },
+    {
+      "url": "https://alexios-hub.github.io/StreamAPD-Page",
+      "http_status": 200,
+      "final_url": "https://alexios-hub.github.io/StreamAPD-Page/",
       "status": "reachable"
     },
     {
@@ -1780,6 +1786,16 @@
       "title_check": "match"
     },
     {
+      "url": "https://arxiv.org/abs/2610.25078",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2610.25078",
+      "status": "reachable",
+      "expected_title": "CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?",
+      "observed_title": "CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
       "url": "https://arxiv.org/abs/2610.25858",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2610.25858",
@@ -2602,8 +2618,8 @@
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2611.34624",
       "status": "reachable",
-      "expected_title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
-      "observed_title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+      "expected_title": "HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants",
+      "observed_title": "HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants",
       "title_similarity": 1.0,
       "title_check": "match"
     },
@@ -2742,8 +2758,8 @@
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2612.03069",
       "status": "reachable",
-      "expected_title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
-      "observed_title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+      "expected_title": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
+      "observed_title": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
       "title_similarity": 1.0,
       "title_check": "match"
     },
@@ -2788,12 +2804,52 @@
       "title_check": "match"
     },
     {
+      "url": "https://arxiv.org/abs/2612.06756",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.06756",
+      "status": "reachable",
+      "expected_title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+      "observed_title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
       "url": "https://arxiv.org/abs/2612.06775",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2612.06775",
       "status": "reachable",
       "expected_title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
       "observed_title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06827",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.06827",
+      "status": "reachable",
+      "expected_title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "observed_title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06911",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.06911",
+      "status": "reachable",
+      "expected_title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "observed_title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11333",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.11333",
+      "status": "reachable",
+      "expected_title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "observed_title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
       "title_similarity": 1.0,
       "title_check": "match"
     },
@@ -4566,6 +4622,12 @@
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2610.25078v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2610.25078v1",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2610.25858v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2610.25858v1",
@@ -5094,6 +5156,12 @@
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2611.34624v2",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2611.34624v2",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2611.35765v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2611.35765v1",
@@ -5103,6 +5171,12 @@
       "url": "https://arxiv.org/pdf/2611.36706v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2611.36706v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.36706v2",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2611.36706v2",
       "status": "reachable"
     },
     {
@@ -5166,6 +5240,12 @@
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2612.02741v2",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.02741v2",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2612.02770v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2612.02770v1",
@@ -5175,6 +5255,12 @@
       "url": "https://arxiv.org/pdf/2612.03069v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2612.03069v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.03069v2",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.03069v2",
       "status": "reachable"
     },
     {
@@ -5202,9 +5288,33 @@
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2612.06756v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.06756v1",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2612.06775v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2612.06775v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.06827v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.06827v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.06911v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.06911v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.11333v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.11333v1",
       "status": "reachable"
     },
     {
@@ -5269,9 +5379,8 @@
     },
     {
       "url": "https://dev.mysql.com/doc/refman/8.4/en/select.html",
-      "http_status": 200,
-      "final_url": "https://dev.mysql.com/doc/refman/8.4/en/select.html",
-      "status": "reachable"
+      "http_status": 403,
+      "status": "restricted-or-transient"
     },
     {
       "url": "https://discovery.ucl.ac.uk/id/eprint/10045895/",
@@ -5409,6 +5518,30 @@
       "url": "https://github.com/AgibotTech/LIFE/blob/a63e763c515136a5090f9fb251f7b72f702ad93a/sss_bench/data/LICENSE",
       "http_status": 200,
       "final_url": "https://github.com/AgibotTech/LIFE/blob/a63e763c515136a5090f9fb251f7b72f702ad93a/sss_bench/data/LICENSE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Alexios-hub/StreamAPD",
+      "http_status": 200,
+      "final_url": "https://github.com/Alexios-hub/StreamAPD",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/LICENSE",
+      "http_status": 200,
+      "final_url": "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/LICENSE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/README.md",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/pyproject.toml",
+      "http_status": 200,
+      "final_url": "https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/pyproject.toml",
       "status": "reachable"
     },
     {
@@ -5850,6 +5983,24 @@
       "status": "reachable"
     },
     {
+      "url": "https://github.com/Litong-Liu/MemRSI",
+      "http_status": 200,
+      "final_url": "https://github.com/Litong-Liu/MemRSI",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Litong-Liu/MemRSI/blob/c294fbe0f6236469a53ce9d9f27b3901942e189d/LICENSE",
+      "http_status": 200,
+      "final_url": "https://github.com/Litong-Liu/MemRSI/blob/c294fbe0f6236469a53ce9d9f27b3901942e189d/LICENSE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Litong-Liu/MemRSI/blob/c294fbe0f6236469a53ce9d9f27b3901942e189d/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/Litong-Liu/MemRSI/blob/c294fbe0f6236469a53ce9d9f27b3901942e189d/README.md",
+      "status": "reachable"
+    },
+    {
       "url": "https://github.com/Makr-Xie/MemComposer",
       "http_status": 200,
       "final_url": "https://github.com/Makr-Xie/MemComposer",
@@ -5934,6 +6085,30 @@
       "status": "reachable"
     },
     {
+      "url": "https://github.com/Nemophilist117/CoMem",
+      "http_status": 200,
+      "final_url": "https://github.com/Nemophilist117/CoMem",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/README.md",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/docs/sources_and_licenses.md",
+      "http_status": 200,
+      "final_url": "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/docs/sources_and_licenses.md",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/requirements.txt",
+      "http_status": 200,
+      "final_url": "https://github.com/Nemophilist117/CoMem/blob/00ac915438aba24bd8e597167daa7e75aeb3612b/requirements.txt",
+      "status": "reachable"
+    },
+    {
       "url": "https://github.com/NousResearch/hermes-agent",
       "http_status": 200,
       "final_url": "https://github.com/NousResearch/hermes-agent",
@@ -6015,6 +6190,24 @@
       "url": "https://github.com/Solvro/ml-wojtek-ued",
       "http_status": 200,
       "final_url": "https://github.com/Solvro/ml-wojtek-ued",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/SuJQ0722/CoEvo-RSI",
+      "http_status": 200,
+      "final_url": "https://github.com/SuJQ0722/CoEvo-RSI",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/SuJQ0722/CoEvo-RSI/blob/b9928a973af68781f0ea7fccfbb8a6ee7af0f3f1/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/SuJQ0722/CoEvo-RSI/blob/b9928a973af68781f0ea7fccfbb8a6ee7af0f3f1/README.md",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/SuJQ0722/CoEvo-RSI/blob/b9928a973af68781f0ea7fccfbb8a6ee7af0f3f1/pyproject.toml",
+      "http_status": 200,
+      "final_url": "https://github.com/SuJQ0722/CoEvo-RSI/blob/b9928a973af68781f0ea7fccfbb8a6ee7af0f3f1/pyproject.toml",
       "status": "reachable"
     },
     {
@@ -7380,9 +7573,21 @@
       "status": "reachable"
     },
     {
+      "url": "https://huggingface.co/datasets/duvi-ai/cogarch-runs",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/duvi-ai/cogarch-runs",
+      "status": "reachable"
+    },
+    {
       "url": "https://huggingface.co/datasets/hexuan21/MemoryTax-Res",
       "http_status": 200,
       "final_url": "https://huggingface.co/datasets/hexuan21/MemoryTax-Res",
+      "status": "reachable"
+    },
+    {
+      "url": "https://huggingface.co/duvi-ai/cogarch-adapters",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/duvi-ai/cogarch-adapters",
       "status": "reachable"
     },
     {
@@ -7430,14 +7635,14 @@
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=30cd5343-a192-45ff-82a0-aa01b94a2dfa",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=8eada308-6311-4540-96b2-41ded95c96f1",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=0ab3e271-808a-4da8-8585-037bff3d1602",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=8dda85e4-6e8e-48a0-9fc5-8a47d06396ac",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -8092,21 +8297,21 @@
     {
       "url": "https://www.nature.com/articles/nature24270",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=6264c647-0a66-4db1-b35f-cd2469f3d478",
+      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=1491f3da-c724-4c4a-a05c-0593784a9d8d",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=e760d84c-46e1-4caf-aa52-9da1c1bf6b20",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=42312a43-8a5a-408f-9d1c-3cf113e99a17",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=995bf72f-b4b3-4d56-bae2-21870b67a913",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=a889f9f1-a69f-453c-8568-27f19e437939",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -8120,21 +8325,21 @@
     {
       "url": "https://www.nature.com/articles/s41586-025-08661-4",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=7927e590-ae06-4b3c-ad30-425f28f8efd1",
+      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=63dc0d05-b492-471b-b6cd-3c809f28b645",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=8f7e3933-da57-42f8-851d-328c83288068",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=cf851136-c81b-4d8f-a024-e9c7ac8cd9bf",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=7bf11a80-a781-463c-a734-7df3870bea19",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=50832cc3-3f79-469f-b87c-428f9c45945c",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },

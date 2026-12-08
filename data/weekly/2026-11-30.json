@@ -157,5 +157,15 @@
   ],
   "older_paper": null,
   "study_question": "Take one failure from a task stream. If you keep the next task fixed, how would you tell whether an earlier observation, a learned recovery action, or extra inference calls caused the improvement?",
-  "corrections": []
+  "corrections": [
+    {
+      "date": "2026-12-09",
+      "note": "CogArch v2, submitted December 7 after the covered week, links the final adapters and run records. The adapters are from the last of five training cycles. The paper also supplies a commit identifier and hash for the preregistration, which the authors offer on request. The original pick described the v1 artifact check.",
+      "sources": [
+        "https://arxiv.org/pdf/2612.02741v2",
+        "https://huggingface.co/duvi-ai/cogarch-adapters",
+        "https://huggingface.co/datasets/duvi-ai/cogarch-runs"
+      ]
+    }
+  ]
 }
