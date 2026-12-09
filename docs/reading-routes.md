@@ -113,6 +113,8 @@ Which parts of an agent can be optimized, and who performs that optimization?
 
 14. **[HarnessFlow: MCTS-Guided Harness Optimization for LLM Agents](papers.md#harnessflow)** — Compare fixed tree-search control with the executable harnesses it optimizes, including search and deployment costs.
 
+15. **[HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench)** — Compare initial and revised executor programs on tasks from unseen papers. Check how much of the gain comes from producing the required files.
+
 
 **Study exercise:** Make an editable/fixed component table. Include proposer, search space, selector, evaluation set, and stopping rule.
 
@@ -266,6 +268,8 @@ What experiment would convince you that an agent learned something useful?
 18. **[The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements](papers.md#resolution-hypothesis)** — Separate proposer headroom from selection reliability and compare search variance with repeated evaluation noise; retain posterior and grader-repair assumptions.
 
 19. **[Beneath the Surface: What We Overlook When We Talk About Agent Evolution](papers.md#beneath-surface-agent-evolution)** — Separate average success, covered tasks, regressions, component interactions and search replication.
+
+20. **[When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation)** — Hold the candidate answers fixed and vary only the selector to measure how many correct answers it overlooks.
 
 
 **Study exercise:** Draft a matched frozen baseline, a held-out family split, a budget ledger, and one intervention that could falsify your preferred mechanism.

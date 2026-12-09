@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Measuring gains from feedback
+
+- Added HER-Bench and Retrospective Verifier Distillation. The catalog now contains 259 works, including 29 benchmarks.
+- Corrected the SC2SE evaluation against v3. After correction, skills improved mean accuracy by 0.4 percentage points over the no-skill procedure, with a paired 95% interval spanning zero.
+
 ## 2026-12-09 — Model–harness co-evolution and memory control
 
 - Added five works, including two independently authored papers named CoEvo-RSI. The catalog now contains 257 works and 28 benchmarks.

@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -44,6 +44,39 @@
   },
   "papers": [
     {
+      "id": "retrospective-verifier-distillation",
+      "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+      "short_name": "Retrospective Verifier Distillation",
+      "date": "2026-12-08",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "The arXiv authors report AAAI 2027 acceptance. A primary venue record was not verified.",
+      "url": "https://arxiv.org/abs/2612.12902",
+      "sources": [
+        "https://arxiv.org/abs/2612.12902",
+        "https://arxiv.org/pdf/2612.12902v1"
+      ],
+      "code_url": null,
+      "code_note": "The inspected preprint describes model snapshots, task splits and replay checks. A public implementation linked by the authors was not verified.",
+      "topics": [
+        "model-training",
+        "evaluation",
+        "continual-learning"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "After the solver commits to a trajectory on a development task, tests and recorded state changes label candidate claims when the evidence is decisive. Candidate pairs from the same pool supervise the verifier.",
+      "mechanism": "The solver stays fixed while a ranking adapter learns which candidate to select. Each proposed update must clear a fresh development slice. Replaying different selectors on identical held-out candidates measures how many available correct answers each recovers.",
+      "evaluation": "Across five seeds, selection accuracy on fixed pools improved over pairwise prompting from 40.1% to 44.8% on AppWorld and from 58.9% to 63.0% on LiveCodeBench. On SWE-bench Verified it rose from 33.6% to 34.4%, a difference that did not meet the adjusted significance threshold.",
+      "limitations": "The verifier can recover a correct candidate only when the solver generated one. Training relies on claims that tests or state records can adjudicate. In a separate adaptation comparison the methods generated different candidate pools and used different compute budgets.",
+      "review_depth": "full-text",
+      "checked": "2026-12-10"
+    },
+    {
       "id": "streamapd",
       "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
       "short_name": "StreamAPD",
@@ -80,6 +113,44 @@
       "limitations": "Most of the reported gain comes from the teacher procedure. Distillation adds 0.76 points over its score. Latency was measured on one serving setup, and excludes teacher-data generation and training. Some metrics use a model judge. Streaming inference does not itself update the weights.",
       "review_depth": "full-text",
       "checked": "2026-12-09"
+    },
+    {
+      "id": "her-bench",
+      "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+      "short_name": "HER-Bench",
+      "date": "2026-12-06",
+      "year": 2026,
+      "kind": "benchmark",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.09903",
+      "sources": [
+        "https://arxiv.org/abs/2612.09903",
+        "https://arxiv.org/pdf/2612.09903v1",
+        "https://github.com/kekekawaii2839/her-bench",
+        "https://github.com/kekekawaii2839/her-bench/blob/e70c669350837a13a50714f6a825f81179afa4e6/README.md",
+        "https://github.com/kekekawaii2839/her-bench/blob/e70c669350837a13a50714f6a825f81179afa4e6/LICENSE"
+      ],
+      "code_url": "https://github.com/kekekawaii2839/her-bench",
+      "code_note": "The MIT-licensed benchmark repository documents Python 3.10+, Docker, model access and a separate task-data release. The release documentation was inspected. No tasks were run.",
+      "topics": [
+        "workflows",
+        "architecture",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "agent-code",
+        "workflows"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Development-task outputs, execution traces, scores and public judge feedback inform the builder. Held-out results and private grading references are withheld from it.",
+      "mechanism": "A builder starts from an interface specification and writes one program that directs a fixed executor model. It can revise any earlier program over four rounds and selects one version for all research tasks. The builder itself stays fixed.",
+      "evaluation": "The split uses 98 development tasks from 22 papers and 66 held-out tasks from 15 other papers. All seven builders selected programs that improved held-out scores. Their mean rose from 0.54 to 2.08 out of 4. Three initial programs scored zero.",
+      "limitations": "Missing required deliverables score zero, so fixing file or interface failures can move the score substantially. The judge assessed each version once per task. The sources are public-code ICLR 2025 papers with CPU-feasible tasks, and evolved harnesses generally used more inference.",
+      "review_depth": "full-text",
+      "checked": "2026-12-10"
     },
     {
       "id": "harness-sensitivity-audit",
@@ -344,7 +415,8 @@
         "https://github.com/TicusFFF/SC2SE",
         "https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/README.md",
         "https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt",
-        "https://arxiv.org/pdf/2612.03069v2"
+        "https://arxiv.org/pdf/2612.03069v2",
+        "https://arxiv.org/pdf/2612.03069v3"
       ],
       "code_url": "https://github.com/TicusFFF/SC2SE",
       "code_note": "The paper-linked repository provides the runner, library-update pipeline and requirements for model APIs and Python tool execution. The inspected root contains third-party notices but no project-wide license file. Historical runs were not reproduced.",
@@ -361,8 +433,8 @@
       "persistence": "both",
       "learning_signal": "Model-generated checks and attempted corrections supply candidate skills. A calibration agent assesses whether each skill can guide a solver before it sees an answer. Ground-truth answers are reserved for scoring.",
       "mechanism": "With model weights fixed, agents solve problems, check intermediate steps and revise a reusable library of guidance. Subsequent rounds use the library for their first answers and can then correct those answers again. The main experiment repeats this process on the same problem pool.",
-      "evaluation": "Across four models and five math datasets, accuracy averaged 42.2% for the initial answers, 47.1% for initial answers with learned skills and 64.6% after further correction. In a separate fixed-library test on AIME 2026 and HMMT February 2026, the library improved initial accuracy by 6.35 percentage points on each of two tested models.",
-      "limitations": "The same-pool final gain combines skill reuse with repeated verification and additional compute. On DeepSeek Flash, the full method averaged 138.29 model calls per problem versus six for Self-Refine. The independently implemented no-skill corrector outscored the full system on GPT Luna (52.4% versus 48.2%).",
+      "evaluation": "Across four models and five math datasets, v3 reports 42.2% accuracy on initial answers, 46.2% on initial answers with learned skills and 62.2% after further correction. In a separate test on AIME 2026 and HMMT February 2026, a fixed library improved initial accuracy by 6.35 percentage points on each of two tested models.",
+      "limitations": "After correction on the original problem pool, the independently implemented no-skill reference reached 61.8%. The four-model mean advantage with skills was 0.4 percentage points (95% CI −2.6 to 3.5). On DeepSeek Flash the full procedure averaged 138.29 model calls per problem versus six for Self-Refine.",
       "review_depth": "full-text",
       "checked": "2026-12-07"
     },
@@ -10862,6 +10934,10 @@
         {
           "paper": "harnessflow",
           "why": "Compare fixed tree-search control with the executable harnesses it optimizes, including search and deployment costs."
+        },
+        {
+          "paper": "her-bench",
+          "why": "Compare initial and revised executor programs on tasks from unseen papers. Check how much of the gain comes from producing the required files."
         }
       ],
       "exercise": "Make an editable/fixed component table. Include proposer, search space, selector, evaluation set, and stopping rule."
@@ -11130,6 +11206,10 @@
         {
           "paper": "beneath-surface-agent-evolution",
           "why": "Separate average success, covered tasks, regressions, component interactions and search replication."
+        },
+        {
+          "paper": "retrospective-verifier-distillation",
+          "why": "Hold the candidate answers fixed and vary only the selector to measure how many correct answers it overlooks."
         }
       ],
       "exercise": "Draft a matched frozen baseline, a held-out family split, a budget ledger, and one intervention that could falsify your preferred mechanism."

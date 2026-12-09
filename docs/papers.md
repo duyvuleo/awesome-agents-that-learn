@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-257 unique works. Catalog updated: 2026-12-09; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+259 unique works. Catalog updated: 2026-12-10; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,7 +13,9 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | **Retrospective Verifier Distillation**<br>[When Solver Progress Outruns Selection in Self-Evolving Agents](https://arxiv.org/abs/2612.12902) | The solver stays fixed while a ranking adapter learns which candidate to select. Each proposed update must clear a fresh development slice. Replaying different selectors… | Model weights | preprint · full-text | [Notes](#retrospective-verifier-distillation) |
 | 2026-12-07 | **StreamAPD**<br>[StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](https://arxiv.org/abs/2612.11333) | Offline distillation updates the language model and two decision tokens while freezing the visual encoder and projector. At inference the resulting model can decide when… | Model weights | preprint · full-text | [Notes](#streamapd) · [Code](https://github.com/Alexios-hub/StreamAPD) |
+| 2026-12-06 | **HER-Bench**<br>[HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](https://arxiv.org/abs/2612.09903) | A builder starts from an interface specification and writes one program that directs a fixed executor model. It can revise any earlier program over four rounds and… | Agent code, Workflows | preprint · full-text | [Notes](#her-bench) · [Code](https://github.com/kekekawaii2839/her-bench) |
 | 2026-12-04 | **Harness Sensitivity Audit**<br>[What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](https://arxiv.org/abs/2612.06911) | The audit changes one harness setting at a time and reads execution traces alongside the final score. It asks whether a change exceeds baseline rerun variability and… | Analysis / no retained update | preprint · full-text | [Notes](#harness-sensitivity-audit) |
 | 2026-12-04 | **Evolving Belief Memory**<br>[EBM: Evolving Belief Memory for Continual Learning Agents](https://arxiv.org/abs/2612.06712) | Before each task a proposer and validator update an external belief state. A frozen solver can use these beliefs and its interaction history. The authors also replay… | Memory | preprint · full-text | [Notes](#evolving-belief-memory) |
 | 2026-12-04 | **Embodied RSI Evidence Survey**<br>[Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](https://arxiv.org/abs/2612.06775) | It compares changes to policies, skill libraries, curricula, training code and hardware. Its proposed test gives fresh learners the original or revised learning… | Analysis / no retained update | preprint · full-text | [Notes](#embodied-rsi-evidence-survey) |
@@ -273,6 +275,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## Full annotations
 
+<a id="retrospective-verifier-distillation"></a>
+
+## When Solver Progress Outruns Selection in Self-Evolving Agents
+
+**2026-12-08 · preprint · The arXiv authors report AAAI 2027 acceptance. A primary venue record was not verified. · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.12902)
+
+**Mechanism.** The solver stays fixed while a ranking adapter learns which candidate to select. Each proposed update must clear a fresh development slice. Replaying different selectors on identical held-out candidates measures how many available correct answers each recovers.
+
+**What changes:** Model weights. **Persistence:** across-tasks. **Learning signal:** After the solver commits to a trajectory on a development task, tests and recorded state changes label candidate claims when the evidence is decisive. Candidate pairs from the same pool supervise the verifier.
+
+**Evaluation.** Across five seeds, selection accuracy on fixed pools improved over pairwise prompting from 40.1% to 44.8% on AppWorld and from 58.9% to 63.0% on LiveCodeBench. On SWE-bench Verified it rose from 33.6% to 34.4%, a difference that did not meet the adjusted significance threshold.
+
+**Boundary.** The verifier can recover a correct candidate only when the solver generated one. Training relies on claims that tests or state records can adjudicate. In a separate adaptation comparison the methods generated different candidate pools and used different compute budgets.
+
+**Code / data.** The inspected preprint describes model snapshots, task splits and replay checks. A public implementation linked by the authors was not verified.
+
+**Topics:** model-training, evaluation, continual-learning. **Reviewed:** full-text · 2026-12-10.
+
+[Source 1](https://arxiv.org/abs/2612.12902) · [Source 2](https://arxiv.org/pdf/2612.12902v1)
+
 <a id="streamapd"></a>
 
 ## StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation
@@ -294,6 +318,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** model-training, applications, evaluation. **Reviewed:** full-text · 2026-12-09.
 
 [Source 1](https://arxiv.org/abs/2612.11333) · [Source 2](https://arxiv.org/pdf/2612.11333v1) · [Source 3](https://alexios-hub.github.io/StreamAPD-Page) · [Source 4](https://github.com/Alexios-hub/StreamAPD) · [Source 5](https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/README.md) · [Source 6](https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/LICENSE) · [Source 7](https://github.com/Alexios-hub/StreamAPD/blob/a6741695a9e54fdc7cd176d950f9db72fe93fc8d/pyproject.toml)
+
+<a id="her-bench"></a>
+
+## HER-Bench: Can Agents Build and Evolve a Research Agent Harness?
+
+**2026-12-06 · preprint · core · benchmark**
+
+[Primary source](https://arxiv.org/abs/2612.09903)
+
+**Mechanism.** A builder starts from an interface specification and writes one program that directs a fixed executor model. It can revise any earlier program over four rounds and selects one version for all research tasks. The builder itself stays fixed.
+
+**What changes:** Agent code, Workflows. **Persistence:** across-tasks. **Learning signal:** Development-task outputs, execution traces, scores and public judge feedback inform the builder. Held-out results and private grading references are withheld from it.
+
+**Evaluation.** The split uses 98 development tasks from 22 papers and 66 held-out tasks from 15 other papers. All seven builders selected programs that improved held-out scores. Their mean rose from 0.54 to 2.08 out of 4. Three initial programs scored zero.
+
+**Boundary.** Missing required deliverables score zero, so fixing file or interface failures can move the score substantially. The judge assessed each version once per task. The sources are public-code ICLR 2025 papers with CPU-feasible tasks, and evolved harnesses generally used more inference.
+
+**Code / data.** [Official artifact](https://github.com/kekekawaii2839/her-bench) — The MIT-licensed benchmark repository documents Python 3.10+, Docker, model access and a separate task-data release. The release documentation was inspected. No tasks were run.
+
+**Topics:** workflows, architecture, evaluation, applications. **Reviewed:** full-text · 2026-12-10.
+
+[Source 1](https://arxiv.org/abs/2612.09903) · [Source 2](https://arxiv.org/pdf/2612.09903v1) · [Source 3](https://github.com/kekekawaii2839/her-bench) · [Source 4](https://github.com/kekekawaii2839/her-bench/blob/e70c669350837a13a50714f6a825f81179afa4e6/README.md) · [Source 5](https://github.com/kekekawaii2839/her-bench/blob/e70c669350837a13a50714f6a825f81179afa4e6/LICENSE)
 
 <a id="harness-sensitivity-audit"></a>
 
@@ -461,15 +507,15 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 **What changes:** Skills, Prompts / context. **Persistence:** both. **Learning signal:** Model-generated checks and attempted corrections supply candidate skills. A calibration agent assesses whether each skill can guide a solver before it sees an answer. Ground-truth answers are reserved for scoring.
 
-**Evaluation.** Across four models and five math datasets, accuracy averaged 42.2% for the initial answers, 47.1% for initial answers with learned skills and 64.6% after further correction. In a separate fixed-library test on AIME 2026 and HMMT February 2026, the library improved initial accuracy by 6.35 percentage points on each of two tested models.
+**Evaluation.** Across four models and five math datasets, v3 reports 42.2% accuracy on initial answers, 46.2% on initial answers with learned skills and 62.2% after further correction. In a separate test on AIME 2026 and HMMT February 2026, a fixed library improved initial accuracy by 6.35 percentage points on each of two tested models.
 
-**Boundary.** The same-pool final gain combines skill reuse with repeated verification and additional compute. On DeepSeek Flash, the full method averaged 138.29 model calls per problem versus six for Self-Refine. The independently implemented no-skill corrector outscored the full system on GPT Luna (52.4% versus 48.2%).
+**Boundary.** After correction on the original problem pool, the independently implemented no-skill reference reached 61.8%. The four-model mean advantage with skills was 0.4 percentage points (95% CI −2.6 to 3.5). On DeepSeek Flash the full procedure averaged 138.29 model calls per problem versus six for Self-Refine.
 
 **Code / data.** [Official artifact](https://github.com/TicusFFF/SC2SE) — The paper-linked repository provides the runner, library-update pipeline and requirements for model APIs and Python tool execution. The inspected root contains third-party notices but no project-wide license file. Historical runs were not reproduced.
 
 **Topics:** skills, prompts, evaluation. **Reviewed:** full-text · 2026-12-07.
 
-[Source 1](https://arxiv.org/abs/2612.03069) · [Source 2](https://arxiv.org/pdf/2612.03069v1) · [Source 3](https://github.com/TicusFFF/SC2SE) · [Source 4](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/README.md) · [Source 5](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt) · [Source 6](https://arxiv.org/pdf/2612.03069v2)
+[Source 1](https://arxiv.org/abs/2612.03069) · [Source 2](https://arxiv.org/pdf/2612.03069v1) · [Source 3](https://github.com/TicusFFF/SC2SE) · [Source 4](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/README.md) · [Source 5](https://github.com/TicusFFF/SC2SE/blob/ee13c955d62d6f3a5b934b5df2e237f9b344ffe7/requirements.txt) · [Source 6](https://arxiv.org/pdf/2612.03069v2) · [Source 7](https://arxiv.org/pdf/2612.03069v3)
 
 <a id="embodievo"></a>
 

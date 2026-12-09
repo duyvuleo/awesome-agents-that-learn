@@ -322,7 +322,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="workflows"></a>
 
-## Workflow improvement (47)
+## Workflow improvement (48)
+- 2026-12-06 — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench) · core · preprint
 - 2026-12-04 — [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](papers.md#harness-sensitivity-audit) · adjacent · preprint
 - 2026-12-04 — [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers.md#coevo-rsi-wu) · core · preprint
 - 2026-12-01 — [VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo) · core · preprint
@@ -373,7 +374,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="architecture"></a>
 
-## Agent architecture (58)
+## Agent architecture (59)
+- 2026-12-06 — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench) · core · preprint
 - 2026-12-03 — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](papers.md#waiting-for-godel) · core · preprint
 - 2026-12-01 — [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](papers.md#cogarch) · core · preprint
 - 2026-11-25 — [HoMe: Toward Practical Harness Optimization of Memory Systems for Personal Assistants](papers.md#home-memory-harness) · core · preprint
@@ -435,7 +437,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="model-training"></a>
 
-## Learning in model weights (85)
+## Learning in model weights (86)
+- 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation) · core · preprint
 - 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
 - 2026-12-04 — [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers.md#coevo-rsi-wu) · core · preprint
 - 2026-12-01 — [ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch) · core · preprint
@@ -553,7 +556,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="continual-learning"></a>
 
-## Continual and lifelong learning (72)
+## Continual and lifelong learning (73)
+- 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation) · core · preprint
 - 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory) · core · preprint
 - 2026-12-04 — [Beyond Source Records: Benchmarking Memory Control in LLM Agents](papers.md#comem-memory-control) · core · preprint
 - 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic) · core · preprint
@@ -673,8 +677,10 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="evaluation"></a>
 
-## Evaluation and negative results (167)
+## Evaluation and negative results (169)
+- 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation) · core · preprint
 - 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
+- 2026-12-06 — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench) · core · preprint
 - 2026-12-04 — [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](papers.md#harness-sensitivity-audit) · adjacent · preprint
 - 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory) · core · preprint
 - 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](papers.md#embodied-rsi-evidence-survey) · core · preprint
@@ -872,8 +878,9 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="applications"></a>
 
-## Applied learning agents (74)
+## Applied learning agents (75)
 - 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
+- 2026-12-06 — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench) · core · preprint
 - 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](papers.md#embodied-rsi-evidence-survey) · core · preprint
 - 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic) · core · preprint
 - 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint

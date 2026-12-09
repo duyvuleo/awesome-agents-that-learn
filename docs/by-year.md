@@ -3,7 +3,9 @@
 # Papers by year
 [Overview](../README.md) · [Full annotations](papers.md)
 ## 2026
+- 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation)
 - 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd)
+- 2026-12-06 — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench)
 - 2026-12-04 — [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](papers.md#harness-sensitivity-audit)
 - 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory)
 - 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](papers.md#embodied-rsi-evidence-survey)

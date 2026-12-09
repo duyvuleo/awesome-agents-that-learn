@@ -183,6 +183,10 @@
       {
         "paper": "harnessflow",
         "why": "Compare fixed tree-search control with the executable harnesses it optimizes, including search and deployment costs."
+      },
+      {
+        "paper": "her-bench",
+        "why": "Compare initial and revised executor programs on tasks from unseen papers. Check how much of the gain comes from producing the required files."
       }
     ],
     "exercise": "Make an editable/fixed component table. Include proposer, search space, selector, evaluation set, and stopping rule."
@@ -451,6 +455,10 @@
       {
         "paper": "beneath-surface-agent-evolution",
         "why": "Separate average success, covered tasks, regressions, component interactions and search replication."
+      },
+      {
+        "paper": "retrospective-verifier-distillation",
+        "why": "Hold the candidate answers fixed and vary only the selector to measure how many correct answers it overlooks."
       }
     ],
     "exercise": "Draft a matched frozen baseline, a held-out family split, a budget ledger, and one intervention that could falsify your preferred mechanism."
