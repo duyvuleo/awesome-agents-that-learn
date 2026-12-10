@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-11 — Reusing experience without losing earlier capabilities
+
+- Added Forth-and-Back, EvoSkillQA, SOMem and Robot Daily Exam. The catalog contains 263 works, including 30 benchmarks.
+- Updated three reading routes with comparisons of failure attribution, skill regressions and cross-day workspace resets.
+
 ## 2026-12-10 — Measuring gains from feedback
 
 - Added HER-Bench and Retrospective Verifier Distillation. The catalog now contains 259 works, including 29 benchmarks.

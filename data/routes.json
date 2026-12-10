@@ -119,6 +119,10 @@
       {
         "paper": "embodied-harness",
         "why": "Trace robot feedback into reusable memory and operational guidance; require refinement/test separation, reset rules and matched retries before attributing held-out transfer or a better improver."
+      },
+      {
+        "paper": "forth-and-back",
+        "why": "Compare whole-trajectory reflection with backward failure attribution. Ask whether downstream success identifies the step that caused the error."
       }
     ],
     "exercise": "For three methods, write the stored artifact, admission rule, retrieval rule, revision rule, and evidence that reuse helps."
@@ -459,6 +463,10 @@
       {
         "paper": "retrospective-verifier-distillation",
         "why": "Hold the candidate answers fixed and vary only the selector to measure how many correct answers it overlooks."
+      },
+      {
+        "paper": "robot-daily-exam",
+        "why": "Compare user feedback with simulated world state, then use the nightly reset to test what the workspace contributes."
       }
     ],
     "exercise": "Draft a matched frozen baseline, a held-out family split, a budget ledger, and one intervention that could falsify your preferred mechanism."
@@ -547,6 +555,10 @@
       {
         "paper": "continual-orchestration-bench",
         "why": "Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy."
+      },
+      {
+        "paper": "evoskillqa",
+        "why": "Track immediate repairs and regressions on previously working queries separately when a shared skill changes."
       }
     ],
     "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."

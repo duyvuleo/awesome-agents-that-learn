@@ -58,7 +58,10 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="memory"></a>
 
-## Memory and experience (114)
+## Memory and experience (117)
+- 2026-12-09 — [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers.md#robot-daily-exam) · core · preprint
+- 2026-12-08 — [Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](papers.md#somem-schema-memory) · core · preprint
+- 2026-12-08 — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](papers.md#forth-and-back) · core · preprint
 - 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory) · core · preprint
 - 2026-12-04 — [Beyond Source Records: Benchmarking Memory Control in LLM Agents](papers.md#comem-memory-control) · core · preprint
 - 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic) · core · preprint
@@ -176,7 +179,10 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="skills"></a>
 
-## Skill acquisition and reuse (66)
+## Skill acquisition and reuse (69)
+- 2026-12-09 — [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers.md#robot-daily-exam) · core · preprint
+- 2026-12-08 — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](papers.md#forth-and-back) · core · preprint
+- 2026-12-08 — [EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](papers.md#evoskillqa) · core · preprint
 - 2026-12-02 — [Learning Reusable Skills from Self-Correction for Mathematical Reasoning](papers.md#sc2se) · core · preprint
 - 2026-12-02 — [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](papers.md#embodievo) · core · preprint
 - 2026-11-29 — [Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench) · core · preprint
@@ -437,7 +443,8 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="model-training"></a>
 
-## Learning in model weights (86)
+## Learning in model weights (87)
+- 2026-12-08 — [Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](papers.md#somem-schema-memory) · core · preprint
 - 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation) · core · preprint
 - 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
 - 2026-12-04 — [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers.md#coevo-rsi-wu) · core · preprint
@@ -556,8 +563,10 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="continual-learning"></a>
 
-## Continual and lifelong learning (73)
+## Continual and lifelong learning (75)
+- 2026-12-09 — [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers.md#robot-daily-exam) · core · preprint
 - 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation) · core · preprint
+- 2026-12-08 — [EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](papers.md#evoskillqa) · core · preprint
 - 2026-12-04 — [EBM: Evolving Belief Memory for Continual Learning Agents](papers.md#evolving-belief-memory) · core · preprint
 - 2026-12-04 — [Beyond Source Records: Benchmarking Memory Control in LLM Agents](papers.md#comem-memory-control) · core · preprint
 - 2026-12-03 — [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](papers.md#pass-critic) · core · preprint
@@ -677,8 +686,11 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="evaluation"></a>
 
-## Evaluation and negative results (169)
+## Evaluation and negative results (172)
+- 2026-12-09 — [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers.md#robot-daily-exam) · core · preprint
+- 2026-12-08 — [Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](papers.md#somem-schema-memory) · core · preprint
 - 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation) · core · preprint
+- 2026-12-08 — [EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](papers.md#evoskillqa) · core · preprint
 - 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
 - 2026-12-06 — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench) · core · preprint
 - 2026-12-04 — [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](papers.md#harness-sensitivity-audit) · adjacent · preprint
@@ -878,7 +890,10 @@ A work may appear in several topics; counts here are not additive.
 
 <a id="applications"></a>
 
-## Applied learning agents (75)
+## Applied learning agents (78)
+- 2026-12-09 — [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers.md#robot-daily-exam) · core · preprint
+- 2026-12-08 — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](papers.md#forth-and-back) · core · preprint
+- 2026-12-08 — [EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](papers.md#evoskillqa) · core · preprint
 - 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd) · core · preprint
 - 2026-12-06 — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench) · core · preprint
 - 2026-12-04 — [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](papers.md#embodied-rsi-evidence-survey) · core · preprint

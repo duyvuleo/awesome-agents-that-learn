@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09T22:11:42.814957+00:00",
+  "checked_at_utc": "2026-12-10T22:32:01.703734+00:00",
   "scope": "all-catalog-and-weekly-sources",
   "limitations": "HTTP success and title matching do not validate scientific claims, code completeness, licensing, or reproducibility. Restricted/transient and inconclusive responses require manual review.",
   "results": [
@@ -2864,12 +2864,52 @@
       "title_check": "match"
     },
     {
+      "url": "https://arxiv.org/abs/2612.12383",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.12383",
+      "status": "reachable",
+      "expected_title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+      "observed_title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12580",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.12580",
+      "status": "reachable",
+      "expected_title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+      "observed_title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
       "url": "https://arxiv.org/abs/2612.12902",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2612.12902",
       "status": "reachable",
       "expected_title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
       "observed_title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13341",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.13341",
+      "status": "reachable",
+      "expected_title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+      "observed_title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+      "title_similarity": 1.0,
+      "title_check": "match"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15352",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.15352",
+      "status": "reachable",
+      "expected_title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "observed_title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
       "title_similarity": 1.0,
       "title_check": "match"
     },
@@ -5350,9 +5390,33 @@
       "status": "reachable"
     },
     {
+      "url": "https://arxiv.org/pdf/2612.12383v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.12383v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.12580v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.12580v1",
+      "status": "reachable"
+    },
+    {
       "url": "https://arxiv.org/pdf/2612.12902v1",
       "http_status": 200,
       "final_url": "https://arxiv.org/pdf/2612.12902v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.13341v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.13341v1",
+      "status": "reachable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.15352v1",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/pdf/2612.15352v1",
       "status": "reachable"
     },
     {
@@ -7246,6 +7310,24 @@
       "status": "reachable"
     },
     {
+      "url": "https://github.com/plusnli/Forth-and-Back",
+      "http_status": 200,
+      "final_url": "https://github.com/plusnli/Forth-and-Back",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/plusnli/Forth-and-Back/blob/4eba0647e763327bd954f60f2335955d776e46ff/LICENSE",
+      "http_status": 200,
+      "final_url": "https://github.com/plusnli/Forth-and-Back/blob/4eba0647e763327bd954f60f2335955d776e46ff/LICENSE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/plusnli/Forth-and-Back/blob/4eba0647e763327bd954f60f2335955d776e46ff/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/plusnli/Forth-and-Back/blob/4eba0647e763327bd954f60f2335955d776e46ff/README.md",
+      "status": "reachable"
+    },
+    {
       "url": "https://github.com/qiancheng0/CREATOR",
       "http_status": 200,
       "final_url": "https://github.com/qiancheng0/CREATOR",
@@ -7405,6 +7487,24 @@
       "url": "https://github.com/taowangcheng/Skill-Infinity",
       "http_status": 200,
       "final_url": "https://github.com/taowangcheng/Skill-Infinity",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/tapeo-ai/robot-daily-exam",
+      "http_status": 200,
+      "final_url": "https://github.com/tapeo-ai/robot-daily-exam",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/LICENSE",
+      "http_status": 200,
+      "final_url": "https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/LICENSE",
+      "status": "reachable"
+    },
+    {
+      "url": "https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/README.md",
+      "http_status": 200,
+      "final_url": "https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/README.md",
       "status": "reachable"
     },
     {
@@ -7692,14 +7792,14 @@
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=eb49948c-52bd-467f-8775-e94ba18f8d0c",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-32274-0_1?error=cookies_not_supported&code=94aaa005-5ee4-4d18-84d0-04dc1b3a3a71",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7",
       "http_status": 200,
-      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=a10c86a6-548b-438f-a7d6-0c228a2635f5",
+      "final_url": "https://link.springer.com/chapter/10.1007/978-3-540-68677-4_7?error=cookies_not_supported&code=a40a333e-c3de-48af-990f-1d0664407bca",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -8354,21 +8454,21 @@
     {
       "url": "https://www.nature.com/articles/nature24270",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=8572e4d7-8409-4ef0-b080-668166457948",
+      "final_url": "https://www.nature.com/articles/nature24270?error=cookies_not_supported&code=cf986a87-58cc-4814-a741-894ce756f600",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=2c8d93c2-5a19-4301-b41e-411776e24157",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y?error=cookies_not_supported&code=d8df7b2a-3b05-4fb4-ab5a-bad9713f5977",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-024-07566-y.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=3d3d81be-a178-4a0b-a439-1facde610a59",
+      "final_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf?error=cookies_not_supported&code=2df2e6f5-5667-4d66-8078-7e8882d19dc5",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
@@ -8382,21 +8482,21 @@
     {
       "url": "https://www.nature.com/articles/s41586-025-08661-4",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=e14a95ab-579d-4895-91e4-cddc428a1387",
+      "final_url": "https://www.nature.com/articles/s41586-025-08661-4?error=cookies_not_supported&code=89a26d77-3c61-4519-9a48-e80e5d82f305",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=f7c0d823-a673-4bed-a690-0e601e3b2aa8",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3?error=cookies_not_supported&code=59173144-8dd2-4daf-9d97-bbcc494ce6d5",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },
     {
       "url": "https://www.nature.com/articles/s41586-025-08905-3.pdf",
       "http_status": 200,
-      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=94da4206-62a7-424e-bd00-a61e360ba093",
+      "final_url": "https://www.nature.com/articles/s41586-025-08905-3.pdf?error=cookies_not_supported&code=dca465a2-b743-4fde-ab00-efe4f5670a05",
       "status": "restricted-or-transient",
       "note": "Redirected to an access gate; source content was not verified."
     },

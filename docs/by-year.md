@@ -3,7 +3,11 @@
 # Papers by year
 [Overview](../README.md) · [Full annotations](papers.md)
 ## 2026
+- 2026-12-09 — [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers.md#robot-daily-exam)
+- 2026-12-08 — [Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](papers.md#somem-schema-memory)
 - 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation)
+- 2026-12-08 — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](papers.md#forth-and-back)
+- 2026-12-08 — [EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](papers.md#evoskillqa)
 - 2026-12-07 — [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](papers.md#streamapd)
 - 2026-12-06 — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](papers.md#her-bench)
 - 2026-12-04 — [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](papers.md#harness-sensitivity-audit)

@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -44,6 +44,79 @@
   },
   "papers": [
     {
+      "id": "robot-daily-exam",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "short_name": "Robot Daily Exam",
+      "date": "2026-12-09",
+      "year": 2026,
+      "kind": "benchmark",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.15352",
+      "sources": [
+        "https://arxiv.org/abs/2612.15352",
+        "https://arxiv.org/pdf/2612.15352v1",
+        "https://github.com/tapeo-ai/robot-daily-exam",
+        "https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/README.md",
+        "https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/LICENSE"
+      ],
+      "code_url": "https://github.com/tapeo-ai/robot-daily-exam",
+      "code_note": "The MIT-licensed repository documents Harbor tasks, three simulator container images and model access. Its README distinguishes third-party scene and rendering licenses. Documentation and release metadata were inspected without running the benchmark.",
+      "topics": [
+        "memory",
+        "skills",
+        "continual-learning",
+        "applications",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "memory",
+        "skills"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Agents observe simulator state through sensors and receive feedback from simulated users. A separate verifier scores completion against the underlying world state.",
+      "mechanism": "Within a simulated workday ten requests share one physical scene. The scene and chat reset overnight, but saved workplace notes and reusable control code can carry experience across ten workdays. A nightly workspace reset tests the contribution of those files.",
+      "evaluation": "The main evaluation spans six MuJoCo workplaces. In the navigation-assisted condition for Restaurant and Supermarket, keeping the workspace raised mean scores from 40.9% to 43.6% for GPT-6.2 Astra and from 11.4% to 24.5% for DeepSeek V4.1 Flash. User-simulator and state-based completion judgments differed on 410 of 960 evaluated workdays.",
+      "limitations": "The memory ablation covers two models and two workplaces with navigation assistance. Resetting the whole workspace cannot isolate the separate effects of notes and control code. The study reports simulation results, with no hardware trial.",
+      "review_depth": "full-text",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "somem-schema-memory",
+      "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+      "short_name": "SOMem",
+      "date": "2026-12-08",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.12580",
+      "sources": [
+        "https://arxiv.org/abs/2612.12580",
+        "https://arxiv.org/pdf/2612.12580v1"
+      ],
+      "code_url": null,
+      "code_note": "The preprint promises resources upon acceptance. An author-released implementation was not verified.",
+      "topics": [
+        "memory",
+        "model-training",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "memory",
+        "model-weights"
+      ],
+      "persistence": "both",
+      "learning_signal": "An offline training reward assesses the answers supported by intermediate memory states and the organization of those states. At inference, new dialogue chunks supply evidence for edits.",
+      "mechanism": "A trained policy organizes claims under directories and attributes, records their versions and relations, and periodically reviews the structure. Superseded claims remain available. Policy weights transfer across dialogues while each conversation accumulates its own memory.",
+      "evaluation": "On BEAM-100K the Qwen3-4B policy scored 62.84 across ten abilities, versus 54.83 for the same pipeline with the untrained backbone and 55.45 for A-Mem. At one million tokens SOMem scored 55.88 versus 55.49 for A-Mem. The study also tests LoCoMo.",
+      "limitations": "At 100K, knowledge-update scores fell from 57.50 for the untrained pipeline to 50.00 after training despite the overall gain. Evaluation covers English text dialogues, and training uses simulated trajectories.",
+      "review_depth": "full-text",
+      "checked": "2026-12-11"
+    },
+    {
       "id": "retrospective-verifier-distillation",
       "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
       "short_name": "Retrospective Verifier Distillation",
@@ -75,6 +148,77 @@
       "limitations": "The verifier can recover a correct candidate only when the solver generated one. Training relies on claims that tests or state records can adjudicate. In a separate adaptation comparison the methods generated different candidate pools and used different compute budgets.",
       "review_depth": "full-text",
       "checked": "2026-12-10"
+    },
+    {
+      "id": "forth-and-back",
+      "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+      "short_name": "Forth-and-Back",
+      "date": "2026-12-08",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.12383",
+      "sources": [
+        "https://arxiv.org/abs/2612.12383",
+        "https://arxiv.org/pdf/2612.12383v1",
+        "https://github.com/plusnli/Forth-and-Back",
+        "https://github.com/plusnli/Forth-and-Back/blob/4eba0647e763327bd954f60f2335955d776e46ff/README.md",
+        "https://github.com/plusnli/Forth-and-Back/blob/4eba0647e763327bd954f60f2335955d776e46ff/LICENSE"
+      ],
+      "code_url": null,
+      "code_note": "The author-linked repository contained a README announcing a future release and an Apache-2.0 license at the inspected commit. An implementation and runnable requirements were unavailable there.",
+      "topics": [
+        "skills",
+        "memory",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "skills",
+        "memory"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Successful runs supply examples of reusable actions. After a failed run the agent inspects execution steps in reverse against unmet requirements.",
+      "mechanism": "The agent turns successful action sequences into executable skills. For failures, it identifies an earlier step to blame, then repairs a faulty skill or records advice about when to invoke it or use a primitive action. Later tasks can retrieve both skills and advice.",
+      "evaluation": "On 764 single-site WebArena-verified tasks, GPT-4.1 averaged 39.4% success across five domains with backward attribution, versus 33.5% with whole-trajectory attribution and 35.7% with binary search. The study also evaluates AppWorld and frozen libraries on held-out tasks.",
+      "limitations": "The online stream has a fixed order and separate libraries per website. Success on later tasks measures the utility of the advice. The authors lacked step-level reference labels to establish whether the inferred cause was correct.",
+      "review_depth": "full-text",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "evoskillqa",
+      "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+      "short_name": "EvoSkillQA",
+      "date": "2026-12-08",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.13341",
+      "sources": [
+        "https://arxiv.org/abs/2612.13341",
+        "https://arxiv.org/pdf/2612.13341v1"
+      ],
+      "code_url": null,
+      "code_note": "The paper describes restricted access to raw support queries. A public implementation or row-level evaluation release was not verified.",
+      "topics": [
+        "skills",
+        "continual-learning",
+        "evaluation",
+        "applications"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "skills"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Answer failures prompt proposed edits. Replay tests measure trigger repair, transfer within the failure family and regressions on previously successful, neighboring and general queries.",
+      "mechanism": "Candidate edits add instructions or exclusions to a skill, or reorganize library entries. The system tests each candidate in isolation before committing it to the shared library. An edit can fix its triggering query and still be rejected.",
+      "evaluation": "Across 120 matched repairs and three seeds, whole-skill rewriting fixed more triggers (96.67% versus 94.72%), but historical regression fell from 10.58% with rewriting to 5.10% with EvoSkillQA. On 400 frozen, human-reviewed support queries, answer pass rose from 82% with static skills to 94%.",
+      "limitations": "The main repair study targets 40 high-coverage skills in one industrial domain. The longitudinal comparison repeats one event stream with three seeds. A separate 20,000-query audit used a machine judge and reported 19,872 completed pairs.",
+      "review_depth": "full-text",
+      "checked": "2026-12-11"
     },
     {
       "id": "streamapd",
@@ -10870,6 +11014,10 @@
         {
           "paper": "embodied-harness",
           "why": "Trace robot feedback into reusable memory and operational guidance; require refinement/test separation, reset rules and matched retries before attributing held-out transfer or a better improver."
+        },
+        {
+          "paper": "forth-and-back",
+          "why": "Compare whole-trajectory reflection with backward failure attribution. Ask whether downstream success identifies the step that caused the error."
         }
       ],
       "exercise": "For three methods, write the stored artifact, admission rule, retrieval rule, revision rule, and evidence that reuse helps."
@@ -11210,6 +11358,10 @@
         {
           "paper": "retrospective-verifier-distillation",
           "why": "Hold the candidate answers fixed and vary only the selector to measure how many correct answers it overlooks."
+        },
+        {
+          "paper": "robot-daily-exam",
+          "why": "Compare user feedback with simulated world state, then use the nightly reset to test what the workspace contributes."
         }
       ],
       "exercise": "Draft a matched frozen baseline, a held-out family split, a budget ledger, and one intervention that could falsify your preferred mechanism."
@@ -11298,6 +11450,10 @@
         {
           "paper": "continual-orchestration-bench",
           "why": "Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy."
+        },
+        {
+          "paper": "evoskillqa",
+          "why": "Track immediate repairs and regressions on previously working queries separately when a shared skill changes."
         }
       ],
       "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."

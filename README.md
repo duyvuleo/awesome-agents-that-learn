@@ -10,9 +10,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome/blob/main/awesome.md)
 [![Validate catalog](https://github.com/duyvuleo/awesome-agents-that-learn/actions/workflows/validate-and-publish.yml/badge.svg?branch=main)](https://github.com/duyvuleo/awesome-agents-that-learn/actions/workflows/validate-and-publish.yml)
 [![License: CC0 1.0](https://img.shields.io/badge/License-CC0%201.0-315da7?style=flat-square)](LICENSE)
-[![Research works: 259](https://img.shields.io/badge/Research%20works-259-315da7?style=flat-square)](docs/papers.md)
+[![Research works: 263](https://img.shields.io/badge/Research%20works-263-315da7?style=flat-square)](docs/papers.md)
 [![Systems & frameworks: 26](https://img.shields.io/badge/Systems%20%26%20frameworks-26-0f766e?style=flat-square)](docs/systems.md)
-[![Benchmark papers: 29](https://img.shields.io/badge/Benchmark%20papers-29-b45309?style=flat-square)](docs/benchmarks.md)
+[![Benchmark papers: 30](https://img.shields.io/badge/Benchmark%20papers-30-b45309?style=flat-square)](docs/benchmarks.md)
 
 **A research guide to self-learning, self-improving, and self-evolving AI agents.**
 
@@ -20,9 +20,9 @@ How do agents turn experience into something useful on the next task? This colle
 
 [Explore the collection](https://duyvuleo.github.io/awesome-agents-that-learn/) · [Start reading](docs/reading-routes.md) · [Browse papers](docs/papers.md) · [Compare systems](docs/systems.md) · [Compare benchmarks](docs/benchmarks.md)
 
-**259 research works** (223 papers, 7 surveys, 29 benchmark papers) · **26 systems and frameworks** · **8 reading routes**
+**263 research works** (226 papers, 7 surveys, 30 benchmark papers) · **26 systems and frameworks** · **8 reading routes**
 
-Source review: **2026-12-10**. For research works, 259 entries include inspection of selected full-text sections and 0 are based on primary abstracts/metadata. Systems are separate project-documentation/source inspections. No linked research code was executed and no published result was independently reproduced for this release.
+Source review: **2026-12-11**. For research works, 263 entries include inspection of selected full-text sections and 0 are based on primary abstracts/metadata. Systems are separate project-documentation/source inspections. No linked research code was executed and no published result was independently reproduced for this release.
 
 ## Top Papers of the Week
 

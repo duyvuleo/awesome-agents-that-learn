@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-259 unique works. Catalog updated: 2026-12-10; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+263 unique works. Catalog updated: 2026-12-11; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,7 +13,11 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | **Robot Daily Exam**<br>[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) | Within a simulated workday ten requests share one physical scene. The scene and chat reset overnight, but saved workplace notes and reusable control code can carry… | Memory, Skills | preprint · full-text | [Notes](#robot-daily-exam) · [Code](https://github.com/tapeo-ai/robot-daily-exam) |
+| 2026-12-08 | **SOMem**<br>[Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](https://arxiv.org/abs/2612.12580) | A trained policy organizes claims under directories and attributes, records their versions and relations, and periodically reviews the structure. Superseded claims… | Memory, Model weights | preprint · full-text | [Notes](#somem-schema-memory) |
 | 2026-12-08 | **Retrospective Verifier Distillation**<br>[When Solver Progress Outruns Selection in Self-Evolving Agents](https://arxiv.org/abs/2612.12902) | The solver stays fixed while a ranking adapter learns which candidate to select. Each proposed update must clear a fresh development slice. Replaying different selectors… | Model weights | preprint · full-text | [Notes](#retrospective-verifier-distillation) |
+| 2026-12-08 | **Forth-and-Back**<br>[Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383) | The agent turns successful action sequences into executable skills. For failures, it identifies an earlier step to blame, then repairs a faulty skill or records advice… | Skills, Memory | preprint · full-text | [Notes](#forth-and-back) |
+| 2026-12-08 | **EvoSkillQA**<br>[EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](https://arxiv.org/abs/2612.13341) | Candidate edits add instructions or exclusions to a skill, or reorganize library entries. The system tests each candidate in isolation before committing it to the shared… | Skills | preprint · full-text | [Notes](#evoskillqa) |
 | 2026-12-07 | **StreamAPD**<br>[StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](https://arxiv.org/abs/2612.11333) | Offline distillation updates the language model and two decision tokens while freezing the visual encoder and projector. At inference the resulting model can decide when… | Model weights | preprint · full-text | [Notes](#streamapd) · [Code](https://github.com/Alexios-hub/StreamAPD) |
 | 2026-12-06 | **HER-Bench**<br>[HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](https://arxiv.org/abs/2612.09903) | A builder starts from an interface specification and writes one program that directs a fixed executor model. It can revise any earlier program over four rounds and… | Agent code, Workflows | preprint · full-text | [Notes](#her-bench) · [Code](https://github.com/kekekawaii2839/her-bench) |
 | 2026-12-04 | **Harness Sensitivity Audit**<br>[What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](https://arxiv.org/abs/2612.06911) | The audit changes one harness setting at a time and reads execution traces alongside the final score. It asks whether a change exceeds baseline rerun variability and… | Analysis / no retained update | preprint · full-text | [Notes](#harness-sensitivity-audit) |
@@ -275,6 +279,50 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## Full annotations
 
+<a id="robot-daily-exam"></a>
+
+## Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
+
+**2026-12-09 · preprint · core · benchmark**
+
+[Primary source](https://arxiv.org/abs/2612.15352)
+
+**Mechanism.** Within a simulated workday ten requests share one physical scene. The scene and chat reset overnight, but saved workplace notes and reusable control code can carry experience across ten workdays. A nightly workspace reset tests the contribution of those files.
+
+**What changes:** Memory, Skills. **Persistence:** across-tasks. **Learning signal:** Agents observe simulator state through sensors and receive feedback from simulated users. A separate verifier scores completion against the underlying world state.
+
+**Evaluation.** The main evaluation spans six MuJoCo workplaces. In the navigation-assisted condition for Restaurant and Supermarket, keeping the workspace raised mean scores from 40.9% to 43.6% for GPT-6.2 Astra and from 11.4% to 24.5% for DeepSeek V4.1 Flash. User-simulator and state-based completion judgments differed on 410 of 960 evaluated workdays.
+
+**Boundary.** The memory ablation covers two models and two workplaces with navigation assistance. Resetting the whole workspace cannot isolate the separate effects of notes and control code. The study reports simulation results, with no hardware trial.
+
+**Code / data.** [Official artifact](https://github.com/tapeo-ai/robot-daily-exam) — The MIT-licensed repository documents Harbor tasks, three simulator container images and model access. Its README distinguishes third-party scene and rendering licenses. Documentation and release metadata were inspected without running the benchmark.
+
+**Topics:** memory, skills, continual-learning, applications, evaluation. **Reviewed:** full-text · 2026-12-11.
+
+[Source 1](https://arxiv.org/abs/2612.15352) · [Source 2](https://arxiv.org/pdf/2612.15352v1) · [Source 3](https://github.com/tapeo-ai/robot-daily-exam) · [Source 4](https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/README.md) · [Source 5](https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/LICENSE)
+
+<a id="somem-schema-memory"></a>
+
+## Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents
+
+**2026-12-08 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.12580)
+
+**Mechanism.** A trained policy organizes claims under directories and attributes, records their versions and relations, and periodically reviews the structure. Superseded claims remain available. Policy weights transfer across dialogues while each conversation accumulates its own memory.
+
+**What changes:** Memory, Model weights. **Persistence:** both. **Learning signal:** An offline training reward assesses the answers supported by intermediate memory states and the organization of those states. At inference, new dialogue chunks supply evidence for edits.
+
+**Evaluation.** On BEAM-100K the Qwen3-4B policy scored 62.84 across ten abilities, versus 54.83 for the same pipeline with the untrained backbone and 55.45 for A-Mem. At one million tokens SOMem scored 55.88 versus 55.49 for A-Mem. The study also tests LoCoMo.
+
+**Boundary.** At 100K, knowledge-update scores fell from 57.50 for the untrained pipeline to 50.00 after training despite the overall gain. Evaluation covers English text dialogues, and training uses simulated trajectories.
+
+**Code / data.** The preprint promises resources upon acceptance. An author-released implementation was not verified.
+
+**Topics:** memory, model-training, evaluation. **Reviewed:** full-text · 2026-12-11.
+
+[Source 1](https://arxiv.org/abs/2612.12580) · [Source 2](https://arxiv.org/pdf/2612.12580v1)
+
 <a id="retrospective-verifier-distillation"></a>
 
 ## When Solver Progress Outruns Selection in Self-Evolving Agents
@@ -296,6 +344,50 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** model-training, evaluation, continual-learning. **Reviewed:** full-text · 2026-12-10.
 
 [Source 1](https://arxiv.org/abs/2612.12902) · [Source 2](https://arxiv.org/pdf/2612.12902v1)
+
+<a id="forth-and-back"></a>
+
+## Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution
+
+**2026-12-08 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.12383)
+
+**Mechanism.** The agent turns successful action sequences into executable skills. For failures, it identifies an earlier step to blame, then repairs a faulty skill or records advice about when to invoke it or use a primitive action. Later tasks can retrieve both skills and advice.
+
+**What changes:** Skills, Memory. **Persistence:** across-tasks. **Learning signal:** Successful runs supply examples of reusable actions. After a failed run the agent inspects execution steps in reverse against unmet requirements.
+
+**Evaluation.** On 764 single-site WebArena-verified tasks, GPT-4.1 averaged 39.4% success across five domains with backward attribution, versus 33.5% with whole-trajectory attribution and 35.7% with binary search. The study also evaluates AppWorld and frozen libraries on held-out tasks.
+
+**Boundary.** The online stream has a fixed order and separate libraries per website. Success on later tasks measures the utility of the advice. The authors lacked step-level reference labels to establish whether the inferred cause was correct.
+
+**Code / data.** The author-linked repository contained a README announcing a future release and an Apache-2.0 license at the inspected commit. An implementation and runnable requirements were unavailable there.
+
+**Topics:** skills, memory, applications. **Reviewed:** full-text · 2026-12-11.
+
+[Source 1](https://arxiv.org/abs/2612.12383) · [Source 2](https://arxiv.org/pdf/2612.12383v1) · [Source 3](https://github.com/plusnli/Forth-and-Back) · [Source 4](https://github.com/plusnli/Forth-and-Back/blob/4eba0647e763327bd954f60f2335955d776e46ff/README.md) · [Source 5](https://github.com/plusnli/Forth-and-Back/blob/4eba0647e763327bd954f60f2335955d776e46ff/LICENSE)
+
+<a id="evoskillqa"></a>
+
+## EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries
+
+**2026-12-08 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.13341)
+
+**Mechanism.** Candidate edits add instructions or exclusions to a skill, or reorganize library entries. The system tests each candidate in isolation before committing it to the shared library. An edit can fix its triggering query and still be rejected.
+
+**What changes:** Skills. **Persistence:** across-tasks. **Learning signal:** Answer failures prompt proposed edits. Replay tests measure trigger repair, transfer within the failure family and regressions on previously successful, neighboring and general queries.
+
+**Evaluation.** Across 120 matched repairs and three seeds, whole-skill rewriting fixed more triggers (96.67% versus 94.72%), but historical regression fell from 10.58% with rewriting to 5.10% with EvoSkillQA. On 400 frozen, human-reviewed support queries, answer pass rose from 82% with static skills to 94%.
+
+**Boundary.** The main repair study targets 40 high-coverage skills in one industrial domain. The longitudinal comparison repeats one event stream with three seeds. A separate 20,000-query audit used a machine judge and reported 19,872 completed pairs.
+
+**Code / data.** The paper describes restricted access to raw support queries. A public implementation or row-level evaluation release was not verified.
+
+**Topics:** skills, continual-learning, evaluation, applications. **Reviewed:** full-text · 2026-12-11.
+
+[Source 1](https://arxiv.org/abs/2612.13341) · [Source 2](https://arxiv.org/pdf/2612.13341v1)
 
 <a id="streamapd"></a>
 

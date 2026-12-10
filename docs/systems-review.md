@@ -145,3 +145,9 @@ The [MemRSI repository](https://github.com/Litong-Liu/MemRSI/tree/c294fbe0f62364
 ## 2026-12-10 — HER-Bench release
 
 The [HER-Bench README](https://github.com/kekekawaii2839/her-bench/blob/e70c669350837a13a50714f6a825f81179afa4e6/README.md) documents a Python 3.10+ package, Docker, model-provider access, task packages distributed separately and a literature library fetched from arXiv. The [license](https://github.com/kekekawaii2839/her-bench/blob/e70c669350837a13a50714f6a825f81179afa4e6/LICENSE) covers the repository under MIT terms. We inspected the release documentation without running benchmark tasks or fetching the dataset.
+
+## 2026-12-11 — Artifact checks for skill reuse and robot learning
+
+The [Forth-and-Back repository snapshot](https://github.com/plusnli/Forth-and-Back/tree/4eba0647e763327bd954f60f2335955d776e46ff) contains a release announcement and an Apache-2.0 license. Its README says the authors are organizing the code. The catalog therefore links the announcement as evidence and leaves the implementation field empty.
+
+The [Robot Daily Exam release](https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/README.md) documents six simulated workplaces packaged as Harbor tasks, three simulator images, and model access. The [MIT license](https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/LICENSE) applies to the repository’s own files. The README gives separate conditions for the scene assets and rendered images. We inspected repository metadata and documentation without downloading the simulator images or running tasks.

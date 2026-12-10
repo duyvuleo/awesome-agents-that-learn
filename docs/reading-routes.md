@@ -76,6 +76,8 @@ How can experience become useful knowledge, a procedure, or a reusable tool?
 
 21. **[Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](papers.md#embodied-harness)** — Trace robot feedback into reusable memory and operational guidance; require refinement/test separation, reset rules and matched retries before attributing held-out transfer or a better improver.
 
+22. **[Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](papers.md#forth-and-back)** — Compare whole-trajectory reflection with backward failure attribution. Ask whether downstream success identifies the step that caused the error.
+
 
 **Study exercise:** For three methods, write the stored artifact, admission rule, retrieval rule, revision rule, and evidence that reuse helps.
 
@@ -271,6 +273,8 @@ What experiment would convince you that an agent learned something useful?
 
 20. **[When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation)** — Hold the candidate answers fixed and vary only the selector to measure how many correct answers it overlooks.
 
+21. **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers.md#robot-daily-exam)** — Compare user feedback with simulated world state, then use the nightly reset to test what the workspace contributes.
+
 
 **Study exercise:** Draft a matched frozen baseline, a held-out family split, a budget ledger, and one intervention that could falsify your preferred mechanism.
 
@@ -319,6 +323,8 @@ Does learning persist when tasks and environments change?
 19. **[Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates](papers.md#lifecycleskillbench)** — Compare first-pass repairs with final behavior after checkpoint restoration. Count independent change events separately from repeated checks on one stream.
 
 20. **[Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench)** — Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy.
+
+21. **[EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](papers.md#evoskillqa)** — Track immediate repairs and regressions on previously working queries separately when a shared skill changes.
 
 
 **Study exercise:** Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score.
