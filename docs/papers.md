@@ -5,7 +5,7 @@
 
 [Overview](../README.md) · [Topics](topics.md) · [Reading routes](reading-routes.md) · [Explorer](https://duyvuleo.github.io/awesome-agents-that-learn/)
 
-263 unique works. Catalog updated: 2026-12-11; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
+266 unique works. Catalog updated: 2026-12-14; individual inspection dates are recorded per entry. Dates use first linked preprint submission when available; venue status is recorded separately. Full-text means selected relevant sections were inspected, not a complete peer review. No paper's results were independently reproduced for this collection.
 
 ## Paper index
 
@@ -13,7 +13,10 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 | Source date | Paper / research work | Learning mechanism (preview) | What changes | Source / inspection | Links |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | **Weight-Update Meta-Analysis**<br>[Recursive Self-Improvement of Large Language Models: A Meta-Analysis](https://arxiv.org/abs/2612.14864) | Groups published math and programming results by single-round training, multi-round training and online reinforcement learning. A multilevel analysis accounts for… | Model weights | preprint · full-text | [Notes](#weight-update-meta-analysis) |
 | 2026-12-09 | **Robot Daily Exam**<br>[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) | Within a simulated workday ten requests share one physical scene. The scene and chat reset overnight, but saved workplace notes and reusable control code can carry… | Memory, Skills | preprint · full-text | [Notes](#robot-daily-exam) · [Code](https://github.com/tapeo-ai/robot-daily-exam) |
+| 2026-12-09 | **PACE Embodied Replay**<br>[Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](https://arxiv.org/abs/2612.14682) | The coding agent examines reaching, grasping and placing failures and can implement changes to training. The study tests a diagnosis-guided replay rule that samples… | Model weights | preprint · full-text | [Notes](#pace-embodied-replay) |
+| 2026-12-09 | **HarnessWorld**<br>[HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.15249) | A fixed proposer suggests changes to the agent program. A learned model forecasts behavior and scores along short edit sequences. Only the first edit on the selected… | Agent code, Model weights | preprint · full-text | [Notes](#harnessworld) |
 | 2026-12-08 | **SOMem**<br>[Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](https://arxiv.org/abs/2612.12580) | A trained policy organizes claims under directories and attributes, records their versions and relations, and periodically reviews the structure. Superseded claims… | Memory, Model weights | preprint · full-text | [Notes](#somem-schema-memory) |
 | 2026-12-08 | **Retrospective Verifier Distillation**<br>[When Solver Progress Outruns Selection in Self-Evolving Agents](https://arxiv.org/abs/2612.12902) | The solver stays fixed while a ranking adapter learns which candidate to select. Each proposed update must clear a fresh development slice. Replaying different selectors… | Model weights | preprint · full-text | [Notes](#retrospective-verifier-distillation) |
 | 2026-12-08 | **Forth-and-Back**<br>[Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383) | The agent turns successful action sequences into executable skills. For failures, it identifies an earlier step to blame, then repairs a faulty skill or records advice… | Skills, Memory | preprint · full-text | [Notes](#forth-and-back) |
@@ -279,6 +282,28 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 
 ## Full annotations
 
+<a id="weight-update-meta-analysis"></a>
+
+## Recursive Self-Improvement of Large Language Models: A Meta-Analysis
+
+**2026-12-09 · preprint · core · survey**
+
+[Primary source](https://arxiv.org/abs/2612.14864)
+
+**Mechanism.** Groups published math and programming results by single-round training, multi-round training and online reinforcement learning. A multilevel analysis accounts for dependent results within studies and examines the increments across reported training rounds.
+
+**What changes:** Model weights. **Persistence:** not-applicable. **Learning signal:** The reviewed training loops use selected model outputs or rewards. The review pools changes in benchmark accuracy on the same items before and after training.
+
+**Evaluation.** Among 720 outcome series from 55 studies, the 269 multi-round series from 25 studies had a mean before-and-after log odds ratio of 0.35 (95% CI 0.24 to 0.45). The prediction interval was −0.35 to 1.04. In series reporting three rounds, later increments were smaller.
+
+**Boundary.** The search frame required the abstract to name a verifiable benchmark. Screening and extraction used one model family without a human audit. Few comparisons matched compute, and the before-and-after estimates include the effects of extra training.
+
+**Code / data.** The preprint describes search materials, extraction records and analysis scripts. A separate public artifact was not verified.
+
+**Topics:** surveys, model-training, recursive-improvement, evaluation. **Reviewed:** full-text · 2026-12-14.
+
+[Source 1](https://arxiv.org/abs/2612.14864) · [Source 2](https://arxiv.org/pdf/2612.14864v1)
+
 <a id="robot-daily-exam"></a>
 
 ## Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
@@ -300,6 +325,50 @@ Scan the table, then follow **Notes** for the full mechanism, evaluation boundar
 **Topics:** memory, skills, continual-learning, applications, evaluation. **Reviewed:** full-text · 2026-12-11.
 
 [Source 1](https://arxiv.org/abs/2612.15352) · [Source 2](https://arxiv.org/pdf/2612.15352v1) · [Source 3](https://github.com/tapeo-ai/robot-daily-exam) · [Source 4](https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/README.md) · [Source 5](https://github.com/tapeo-ai/robot-daily-exam/blob/97a381a01ce398979ee573a61b05dd87454312b7/LICENSE)
+
+<a id="pace-embodied-replay"></a>
+
+## Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners
+
+**2026-12-09 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.14682)
+
+**Mechanism.** The coding agent examines reaching, grasping and placing failures and can implement changes to training. The study tests a diagnosis-guided replay rule that samples earlier demonstrations by manipulation phase while learning the fourth task in a LIBERO-Spatial sequence.
+
+**What changes:** Model weights. **Persistence:** across-tasks. **Learning signal:** Simulator observations identify the manipulation phase where old skills fail. Counterfactual probes and paired rollouts from the same start states guide and check the policy update.
+
+**Evaluation.** Phase-indexed replay solved 46/50 new-task episodes versus 43/50 for uniform replay. Across all four tasks it solved 151/200 versus 150/200. Of the 68 old episodes solved by both the start policy and uniform replay but lost under naive fine-tuning, phase-indexed replay retained 53.
+
+**Boundary.** The four tasks share a simulated manipulation setting and the per-state comparison uses fixed starting states. Uniform replay preserved more of the original successes overall. The evidence does not establish transfer to a different robot or a longer task stream.
+
+**Code / data.** An official runnable artifact for this paper was not verified.
+
+**Topics:** continual-learning, model-training, applications, evaluation. **Reviewed:** full-text · 2026-12-14.
+
+[Source 1](https://arxiv.org/abs/2612.14682) · [Source 2](https://arxiv.org/pdf/2612.14682v1)
+
+<a id="harnessworld"></a>
+
+## HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses
+
+**2026-12-09 · preprint · core · paper**
+
+[Primary source](https://arxiv.org/abs/2612.15249)
+
+**Mechanism.** A fixed proposer suggests changes to the agent program. A learned model forecasts behavior and scores along short edit sequences. Only the first edit on the selected path is tested. Experience updates a low-rank adapter on the predictor while the task model and proposer stay fixed.
+
+**What changes:** Agent code, Model weights. **Persistence:** across-tasks. **Learning signal:** Observed transitions after evaluating an edit supervise a world model, including edits that fail acceptance. Scores on both development splits determine which harness persists.
+
+**Evaluation.** On AppWorld the retained harness scored 63.6% overall versus 61.9% when every candidate was tested, using 3,234 versus 8,634 scored executions. On ScienceWorld the respective scores were 49.5 and 48.6. On an unseen AppWorld split HarnessWorld scored 58.9% versus 41.1% for a frozen one-step predictor on the 27B backbone.
+
+**Boundary.** Both splits in the headline average influence acceptance, and full evaluation scored higher on the validation split of each benchmark. The separate unseen AppWorld comparison omits the full-evaluation baseline. Compute depends on the tested proposal budget and lookahead depth.
+
+**Code / data.** A separately released author implementation was not verified.
+
+**Topics:** workflows, architecture, model-training, recursive-improvement, evaluation. **Reviewed:** full-text · 2026-12-14.
+
+[Source 1](https://arxiv.org/abs/2612.15249) · [Source 2](https://arxiv.org/pdf/2612.15249v1)
 
 <a id="somem-schema-memory"></a>
 

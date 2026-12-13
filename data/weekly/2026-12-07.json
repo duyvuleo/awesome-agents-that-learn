@@ -1,0 +1,124 @@
+{
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "published_on": "2026-12-14",
+  "title": "What does another round of learning buy?",
+  "takeaway": "A training round, a harness edit and a replay update each look different once compute, selection data and earlier successes are accounted for.",
+  "introduction": "When an agent improves after an update, what should it be compared with? A synthesis of training studies follows gains across successive rounds. A harness optimizer measures how many real executions a learned predictor saves. A robot-learning study returns to the same starting states to reveal which earlier successes an update preserves. Read together, the three papers show how the choice of comparison changes the claim that a result can support.",
+  "picks": [
+    {
+      "paper_id": "weight-update-meta-analysis",
+      "why_now": "This review puts the size and variability of reported training gains on a common scale.",
+      "problem": "Discrete rounds differ in number across studies, so final scores alone give little indication of what another round buys.",
+      "mechanism": "The authors compare each model before and after its loop on the same benchmark items and account for multiple outcomes from the same study.",
+      "evidence": "The estimated mean change for multi-round training was 0.35 in log odds. The 95% prediction interval included losses. On series observed through round three, the estimated increments shrank.",
+      "limitation": "Few studies matched total compute. The screening frame favored papers naming benchmarks in their abstracts, and the extraction still awaits a human audit.",
+      "citation": {
+        "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+        "short_name": "Weight-Update Meta-Analysis",
+        "date": "2026-12-09",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2612.14864",
+        "review_depth": "full-text",
+        "checked": "2026-12-14",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2612.14864v1",
+            "version": "arXiv v1",
+            "sections": "Sections on eligibility, extraction, uncertainty and limitations, Tables 2–5 and the balanced three-round analysis."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-12-09",
+        "occurred_at": "2026-12-09T12:10:15Z",
+        "source": "https://arxiv.org/abs/2612.14864"
+      },
+      "connections": [
+        {
+          "paper_id": "star",
+          "short_name": "STaR",
+          "why": "Trace how a single study selects model-generated reasoning for training before interpreting pooled results across different loops."
+        }
+      ]
+    },
+    {
+      "paper_id": "harnessworld",
+      "why_now": "The authors measure how many real task runs a learned predictor can save when choosing the next harness edit.",
+      "problem": "An edit with a modest immediate gain might enable a better subsequent edit. Trying every path consumes task executions.",
+      "mechanism": "A predictor ranks sequences of edits, then the system executes the first edit on its preferred path. Even a rejected edit can teach the predictor whether its forecast was accurate.",
+      "evidence": "AppWorld executions fell from 8,634 to 3,234 and GPU hours from 162.6 to 90.7 against evaluating every candidate. Overall completion rose from 61.9% to 63.6%.",
+      "limitation": "The main AppWorld average includes the validation tasks used to accept edits. Table 7 reports an unseen AppWorld test, but its comparators omit exhaustive evaluation.",
+      "citation": {
+        "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+        "short_name": "HarnessWorld",
+        "date": "2026-12-09",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2612.15249",
+        "review_depth": "full-text",
+        "checked": "2026-12-14",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2612.15249v1",
+            "version": "arXiv v1",
+            "sections": "Methods, acceptance rule, Tables 1–3 and 5, Appendix D and Table 7 on the separate unseen test."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-12-10",
+        "occurred_at": "2026-12-09T16:27:07Z",
+        "source": "https://arxiv.org/abs/2612.15249"
+      },
+      "connections": [
+        {
+          "paper_id": "her-bench",
+          "short_name": "HER-Bench",
+          "why": "Compare what evidence the builder can see when it selects a program and which tasks are reserved for final evaluation."
+        }
+      ]
+    },
+    {
+      "paper_id": "pace-embodied-replay",
+      "why_now": "This study shows how a new-task gain can coexist with losses on exactly the episodes a robot once solved.",
+      "problem": "A falling training loss can hide a change in which object a policy grasps. Overall success can also hide which earlier skills were lost.",
+      "mechanism": "The authors localize failures by movement phase and compare candidate policies from matched start states. A replay rule samples old demonstrations according to the phase at risk.",
+      "evidence": "Phase-indexed replay solved three more of 50 new-task episodes than uniform replay. It retained 53 of 68 selected old successes that uniform replay preserved and naive fine-tuning lost. Across all 200 episodes the two replay rules differed by one success.",
+      "limitation": "The evidence covers four related simulated tasks. An edit that recovered four remaining failures also broke five previously retained successes.",
+      "citation": {
+        "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+        "short_name": "PACE Embodied Replay",
+        "date": "2026-12-09",
+        "status": "preprint",
+        "url": "https://arxiv.org/abs/2612.14682",
+        "review_depth": "full-text",
+        "checked": "2026-12-14",
+        "reviewed_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2612.14682v1",
+            "version": "arXiv v1",
+            "sections": "Sections III–VI, Table I, phase-indexed replay, matched initial states, counterfactual probes and retained-episode denominators."
+          }
+        ]
+      },
+      "event": {
+        "kind": "new",
+        "date": "2026-12-09",
+        "occurred_at": "2026-12-09T09:55:32Z",
+        "source": "https://arxiv.org/abs/2612.14682"
+      },
+      "connections": [
+        {
+          "paper_id": "robot-daily-exam",
+          "short_name": "Robot Daily Exam",
+          "why": "Compare carrying notes across simulated days with changing policy weights and testing retention from the same initial states."
+        }
+      ]
+    }
+  ],
+  "older_paper": null,
+  "study_question": "With a fixed budget for the next update, which tasks would you reserve for selection, which would you keep unseen, and which earlier successes would you replay to detect a regression?",
+  "corrections": []
+}

@@ -152,6 +152,8 @@ Where does supervision come from when a model helps generate its own training da
 
 13. **[ReBranch: Self-Evolving Agents through Retrospective Branching](papers.md#rebranch)** — Compare ordinary execution with learning a recovery action from a failed history. Count the added branch interactions and the gain when no revision is allowed.
 
+14. **[Recursive Self-Improvement of Large Language Models: A Meta-Analysis](papers.md#weight-update-meta-analysis)** — Check the prediction interval and matched-round results before attributing an average gain to recursive training.
+
 
 **Study exercise:** For each loop, label which information is human-provided, pretrained, environment-verified, or model-judged.
 
@@ -223,6 +225,8 @@ Does a method change only the solver, or also the process that improves it?
 18. **[VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](papers.md#videocoevo)** — Trace how a change to diagnostic guidance is evaluated through the solver edits it produces. Compare fixed-policy accuracy and inference cost.
 
 19. **[RSIBench-Infra: Can Agents Optimize Training and Inference Infrastructure at Production Scale?](papers.md#rsibench-infra)** — Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries.
+
+20. **[HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](papers.md#harnessworld)** — Trace which observed edits train the selector and which validation scores influence the retained program.
 
 
 **Study exercise:** Draw the solver, proposer, selector, and evaluator separately. Highlight what can change and what evidence would demonstrate improvement of the improver.
@@ -325,6 +329,8 @@ Does learning persist when tasks and environments change?
 20. **[Benchmarking Continual Learning in Orchestration Agents](papers.md#continual-orchestration-bench)** — Ask whether a stored workflow still helps when its rules change. Compare ordinary retrieval with the control that knows the family and current policy.
 
 21. **[EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries](papers.md#evoskillqa)** — Track immediate repairs and regressions on previously working queries separately when a shared skill changes.
+
+22. **[Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](papers.md#pace-embodied-replay)** — Compare retained successes from matched start states under phase-indexed and uniform replay.
 
 
 **Study exercise:** Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score.

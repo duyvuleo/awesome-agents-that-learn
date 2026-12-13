@@ -251,6 +251,10 @@
       {
         "paper": "rebranch",
         "why": "Compare ordinary execution with learning a recovery action from a failed history. Count the added branch interactions and the gain when no revision is allowed."
+      },
+      {
+        "paper": "weight-update-meta-analysis",
+        "why": "Check the prediction interval and matched-round results before attributing an average gain to recursive training."
       }
     ],
     "exercise": "For each loop, label which information is human-provided, pretrained, environment-verified, or model-judged."
@@ -375,6 +379,10 @@
       {
         "paper": "rsibench-infra",
         "why": "Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries."
+      },
+      {
+        "paper": "harnessworld",
+        "why": "Trace which observed edits train the selector and which validation scores influence the retained program."
       }
     ],
     "exercise": "Draw the solver, proposer, selector, and evaluator separately. Highlight what can change and what evidence would demonstrate improvement of the improver."
@@ -559,6 +567,10 @@
       {
         "paper": "evoskillqa",
         "why": "Track immediate repairs and regressions on previously working queries separately when a shared skill changes."
+      },
+      {
+        "paper": "pace-embodied-replay",
+        "why": "Compare retained successes from matched start states under phase-indexed and uniform replay."
       }
     ],
     "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."

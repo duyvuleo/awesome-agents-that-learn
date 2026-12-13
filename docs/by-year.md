@@ -3,7 +3,10 @@
 # Papers by year
 [Overview](../README.md) · [Full annotations](papers.md)
 ## 2026
+- 2026-12-09 — [Recursive Self-Improvement of Large Language Models: A Meta-Analysis](papers.md#weight-update-meta-analysis)
 - 2026-12-09 — [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers.md#robot-daily-exam)
+- 2026-12-09 — [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](papers.md#pace-embodied-replay)
+- 2026-12-09 — [HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](papers.md#harnessworld)
 - 2026-12-08 — [Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](papers.md#somem-schema-memory)
 - 2026-12-08 — [When Solver Progress Outruns Selection in Self-Evolving Agents](papers.md#retrospective-verifier-distillation)
 - 2026-12-08 — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](papers.md#forth-and-back)

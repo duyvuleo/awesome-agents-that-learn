@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — What does another round of learning buy?
+
+- Published the [December 7–13 weekly issue](docs/weekly/2026-12-07.md).
+- Added three works on weight-updating training loops, harness selection and retention in simulated robot learning. The catalog now contains 266 works, including eight surveys and 30 benchmarks.
+
 ## 2026-12-11 — Reusing experience without losing earlier capabilities
 
 - Added Forth-and-Back, EvoSkillQA, SOMem and Robot Daily Exam. The catalog contains 263 works, including 30 benchmarks.

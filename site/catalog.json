@@ -4,7 +4,7 @@
     "subtitle": "A research guide to self-learning, self-improving, and self-evolving AI agents.",
     "repository": "https://github.com/duyvuleo/awesome-agents-that-learn",
     "site": "https://duyvuleo.github.io/awesome-agents-that-learn/",
-    "updated": "2026-12-11",
+    "updated": "2026-12-14",
     "schema_version": 2,
     "topics": {
       "foundations": "Foundations and boundaries",
@@ -44,6 +44,40 @@
   },
   "papers": [
     {
+      "id": "weight-update-meta-analysis",
+      "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+      "short_name": "Weight-Update Meta-Analysis",
+      "date": "2026-12-09",
+      "year": 2026,
+      "kind": "survey",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.14864",
+      "sources": [
+        "https://arxiv.org/abs/2612.14864",
+        "https://arxiv.org/pdf/2612.14864v1"
+      ],
+      "code_url": null,
+      "code_note": "The preprint describes search materials, extraction records and analysis scripts. A separate public artifact was not verified.",
+      "topics": [
+        "surveys",
+        "model-training",
+        "recursive-improvement",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights"
+      ],
+      "persistence": "not-applicable",
+      "learning_signal": "The reviewed training loops use selected model outputs or rewards. The review pools changes in benchmark accuracy on the same items before and after training.",
+      "mechanism": "Groups published math and programming results by single-round training, multi-round training and online reinforcement learning. A multilevel analysis accounts for dependent results within studies and examines the increments across reported training rounds.",
+      "evaluation": "Among 720 outcome series from 55 studies, the 269 multi-round series from 25 studies had a mean before-and-after log odds ratio of 0.35 (95% CI 0.24 to 0.45). The prediction interval was −0.35 to 1.04. In series reporting three rounds, later increments were smaller.",
+      "limitations": "The search frame required the abstract to name a verifiable benchmark. Screening and extraction used one model family without a human audit. Few comparisons matched compute, and the before-and-after estimates include the effects of extra training.",
+      "review_depth": "full-text",
+      "checked": "2026-12-14"
+    },
+    {
       "id": "robot-daily-exam",
       "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
       "short_name": "Robot Daily Exam",
@@ -81,6 +115,76 @@
       "limitations": "The memory ablation covers two models and two workplaces with navigation assistance. Resetting the whole workspace cannot isolate the separate effects of notes and control code. The study reports simulation results, with no hardware trial.",
       "review_depth": "full-text",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "pace-embodied-replay",
+      "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+      "short_name": "PACE Embodied Replay",
+      "date": "2026-12-09",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.14682",
+      "sources": [
+        "https://arxiv.org/abs/2612.14682",
+        "https://arxiv.org/pdf/2612.14682v1"
+      ],
+      "code_url": null,
+      "code_note": "An official runnable artifact for this paper was not verified.",
+      "topics": [
+        "continual-learning",
+        "model-training",
+        "applications",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "model-weights"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Simulator observations identify the manipulation phase where old skills fail. Counterfactual probes and paired rollouts from the same start states guide and check the policy update.",
+      "mechanism": "The coding agent examines reaching, grasping and placing failures and can implement changes to training. The study tests a diagnosis-guided replay rule that samples earlier demonstrations by manipulation phase while learning the fourth task in a LIBERO-Spatial sequence.",
+      "evaluation": "Phase-indexed replay solved 46/50 new-task episodes versus 43/50 for uniform replay. Across all four tasks it solved 151/200 versus 150/200. Of the 68 old episodes solved by both the start policy and uniform replay but lost under naive fine-tuning, phase-indexed replay retained 53.",
+      "limitations": "The four tasks share a simulated manipulation setting and the per-state comparison uses fixed starting states. Uniform replay preserved more of the original successes overall. The evidence does not establish transfer to a different robot or a longer task stream.",
+      "review_depth": "full-text",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "harnessworld",
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "short_name": "HarnessWorld",
+      "date": "2026-12-09",
+      "year": 2026,
+      "kind": "paper",
+      "status": "preprint",
+      "venue": "",
+      "url": "https://arxiv.org/abs/2612.15249",
+      "sources": [
+        "https://arxiv.org/abs/2612.15249",
+        "https://arxiv.org/pdf/2612.15249v1"
+      ],
+      "code_url": null,
+      "code_note": "A separately released author implementation was not verified.",
+      "topics": [
+        "workflows",
+        "architecture",
+        "model-training",
+        "recursive-improvement",
+        "evaluation"
+      ],
+      "scope": "core",
+      "update_targets": [
+        "agent-code",
+        "model-weights"
+      ],
+      "persistence": "across-tasks",
+      "learning_signal": "Observed transitions after evaluating an edit supervise a world model, including edits that fail acceptance. Scores on both development splits determine which harness persists.",
+      "mechanism": "A fixed proposer suggests changes to the agent program. A learned model forecasts behavior and scores along short edit sequences. Only the first edit on the selected path is tested. Experience updates a low-rank adapter on the predictor while the task model and proposer stay fixed.",
+      "evaluation": "On AppWorld the retained harness scored 63.6% overall versus 61.9% when every candidate was tested, using 3,234 versus 8,634 scored executions. On ScienceWorld the respective scores were 49.5 and 48.6. On an unseen AppWorld split HarnessWorld scored 58.9% versus 41.1% for a frozen one-step predictor on the 27B backbone.",
+      "limitations": "Both splits in the headline average influence acceptance, and full evaluation scored higher on the validation split of each benchmark. The separate unseen AppWorld comparison omits the full-evaluation baseline. Compute depends on the tested proposal budget and lookahead depth.",
+      "review_depth": "full-text",
+      "checked": "2026-12-14"
     },
     {
       "id": "somem-schema-memory",
@@ -11146,6 +11250,10 @@
         {
           "paper": "rebranch",
           "why": "Compare ordinary execution with learning a recovery action from a failed history. Count the added branch interactions and the gain when no revision is allowed."
+        },
+        {
+          "paper": "weight-update-meta-analysis",
+          "why": "Check the prediction interval and matched-round results before attributing an average gain to recursive training."
         }
       ],
       "exercise": "For each loop, label which information is human-provided, pretrained, environment-verified, or model-judged."
@@ -11270,6 +11378,10 @@
         {
           "paper": "rsibench-infra",
           "why": "Separate quality-gated infrastructure speedups from demonstrated learning of an agent or improver; inspect workload, timing and analytical-ceiling boundaries."
+        },
+        {
+          "paper": "harnessworld",
+          "why": "Trace which observed edits train the selector and which validation scores influence the retained program."
         }
       ],
       "exercise": "Draw the solver, proposer, selector, and evaluator separately. Highlight what can change and what evidence would demonstrate improvement of the improver."
@@ -11454,6 +11566,10 @@
         {
           "paper": "evoskillqa",
           "why": "Track immediate repairs and regressions on previously working queries separately when a shared skill changes."
+        },
+        {
+          "paper": "pace-embodied-replay",
+          "why": "Compare retained successes from matched start states under phase-indexed and uniform replay."
         }
       ],
       "exercise": "Specify separate measures for factual memory, procedural transfer, backward retention, cost, and safety drift. Do not collapse them into one score."
